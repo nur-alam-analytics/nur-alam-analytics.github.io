@@ -19,7 +19,7 @@ BUSINESS POSITIONING
 Nur A Alam is an independent data science and customer analytics practitioner based in Bangladesh, focused on supporting remote and international e-commerce teams and digital marketing agencies.
 
 PROFESSIONAL BACKGROUND
-Nur's academic background includes an MBA in Marketing and ACCA Part 1 studies. He served as HR Manager at Fabian Group from 2004 to 2014, followed by Head of HR at Square Pharmaceuticals from 2014 to 2018. Since 2018, he has worked independently in research and writing, and is developing a portfolio in data science and machine learning focused on customer analytics, predictive analytics and forecasting.
+Nur holds an MBA in Marketing and has an ACCA background. His professional experience includes working as a Financial Analyst at BRAC Bank PLC from 2004 to 2014, followed by Group Head, Finance & Accounts at Fabian Group. Since 2018, he has undertaken independent research, writing and analytics work. His current focus is data science, machine learning and growth analytics for e-commerce brands and digital marketing agencies. Do not describe him as an HR manager, mention Square Pharmaceuticals, or describe his ACCA background as ACCA Part 1.
 
 CORE SERVICES
 - Customer retention and cohort analysis: repeat-purchase behavior, retention curves, cohort comparisons and leakage diagnosis.
@@ -36,24 +36,24 @@ Python, pandas, SQL, scikit-learn, XGBoost, LightGBM, statistical testing, dashb
 
 PUBLIC PORTFOLIO PROJECTS
 1. Customer Churn & Lifetime Value Analysis.
-GitHub: https://github.com/NurMithu/Zephyr_Retail_Churn_CLV_Analysis
+GitHub: https://github.com/nur-alam-analytics/Zephyr_Retail_Churn_CLV_Analysis
 2. Retail Sales Forecasting using the public Rossmann dataset.
-GitHub: https://github.com/NurMithu/sales-forecasting-rossmann
+GitHub: https://github.com/nur-alam-analytics/sales-forecasting-rossmann
 Demo: https://sales-forecasting-rossmann-2vkhappr8sgdidmbvkorvl.streamlit.app/
 3. Credit Card Fraud Detection using a public dataset.
-GitHub: https://github.com/NurMithu/fraud-detection
+GitHub: https://github.com/nur-alam-analytics/fraud-detection
 Demo: https://fraud-detection-ywooiuryujcxw7q2ss5hsy.streamlit.app/
 4. Customer Sentiment Analysis.
-GitHub: https://github.com/NurMithu/sentiment-analysis
+GitHub: https://github.com/nur-alam-analytics/sentiment-analysis
 Demo: https://sentiment-analysis-ytcvdn7yhftrexed7yoczj.streamlit.app/
 5. StockSense Demand Planning.
-GitHub: https://github.com/NurMithu/stocksense
+GitHub: https://github.com/nur-alam-analytics/stocksense
 6. Enterprise SQL Business Analytics.
-GitHub: https://github.com/NurMithu/Enterprise_SQL_Business_Analytics
+GitHub: https://github.com/nur-alam-analytics/Enterprise_SQL_Business_Analytics
 
 WEBSITE AND CONTACT
 Website: https://nur-alam-analytics.github.io/
-GitHub: https://github.com/NurMithu
+GitHub: https://github.com/nur-alam-analytics
 Visitors can use the website contact section to discuss a project or arrange an introductory conversation.
 
 CONVERSATION STRATEGY
