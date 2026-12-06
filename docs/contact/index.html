@@ -138,6 +138,7 @@
 <div class="lead-field full"><label for="lead-description">Project description *</label><textarea id="lead-description" name="Project description" required minlength="20" maxlength="5000" placeholder="What business question are you trying to answer? What data do you have, and what would a useful outcome look like?"></textarea></div>
 <label class="lead-consent"><input type="checkbox" name="Contact consent" value="I agree to be contacted about this enquiry." required><span>I agree that my information may be used to respond to this project enquiry. I understand it will not be sold or used for unrelated marketing.</span></label>
 <button class="contact-button lead-submit" type="submit">Send project enquiry <span aria-hidden="true">↗</span></button>
+<p class="lead-form-note lead-form-status" role="status" aria-live="polite"></p>
 <p class="lead-form-note">Fields marked * are required. Your details will be sent securely to the site owner's configured email service. Please use a business email where possible.</p>
 </form>
 </div>
@@ -252,30 +253,38 @@
   const form = document.querySelector('.lead-form');
   if (!form) return;
 
-  const flag = 'analyticsLeadFormSubmitted';
+  const button = form.querySelector('button[type="submit"]');
+  const status = form.querySelector('.lead-form-status');
 
-  form.addEventListener('submit', function () {
-    try { sessionStorage.setItem(flag, '1'); } catch (e) {}
-  });
+  form.addEventListener('submit', async function (event) {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
 
-  // Clear the submitted values as the browser leaves for the form response.
-  window.addEventListener('pagehide', function () {
+    const originalButtonText = button.textContent;
+    button.disabled = true;
+    button.textContent = 'Sending...';
+    status.textContent = '';
+
     try {
-      if (sessionStorage.getItem(flag) === '1') form.reset();
-    } catch (e) {}
-  });
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+      const result = await response.json();
 
-  // Some browsers restore bfcache form values after pageshow. Reset on the
-  // next task so the restored values cannot reappear over the cleared form.
-  window.addEventListener('pageshow', function () {
-    try {
-      if (sessionStorage.getItem(flag) === '1') {
-        window.setTimeout(function () {
-          form.reset();
-          sessionStorage.removeItem(flag);
-        }, 0);
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || 'The form could not be sent. Please try again.');
       }
-    } catch (e) {}
+
+      form.reset();
+      status.textContent = 'Thank you. Your enquiry has been sent successfully. The form is now clear.';
+    } catch (error) {
+      status.textContent = error.message || 'Something went wrong. Please try again, or email nuraalamctg@gmail.com.';
+    } finally {
+      button.disabled = false;
+      button.textContent = originalButtonText;
+    }
   });
 })();
 </script>
