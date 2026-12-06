@@ -183,3 +183,26 @@ body.home-page .footer-inner small{color:#6f6f6f;font-size:11px}
  body.home-page *::before,
  body.home-page *::after{animation:none!important;transition:none!important}
 }
+
+/* Keep homepage type scale authoritative over legacy shared hero rules. */
+body.home-page .hero h1{
+  font-size:clamp(44px,5vw,64px)!important;
+  line-height:1.08!important;
+  letter-spacing:-.045em!important;
+}
+body.home-page .hero-lede{
+  font-size:16px!important;
+  line-height:1.62!important;
+}
+body.home-page .section-lede{
+  font-size:16px!important;
+  line-height:1.6!important;
+}
+@media(max-width:700px){
+  body.home-page .hero h1{
+    font-size:clamp(38px,10vw,48px)!important;
+    line-height:1.1!important;
+  }
+  body.home-page .hero-lede{font-size:15px!important;line-height:1.6!important}
+  body.home-page .section-lede{font-size:15px!important}
+}
