@@ -14256,3 +14256,38 @@ body.home-page .site-footer .footer-inner{
   body.home-page .metrics>div{padding:16px!important}
   body.home-page .comparison-row{padding:14px 12px!important;gap:12px!important}
 }
+
+
+/* HOMEPAGE CTA refinement — concise copy and compact Carbon-style controls. */
+body.home-page .site-header .header-cta{
+  min-height:40px!important;
+  height:40px!important;
+  padding:0 14px!important;
+  gap:7px!important;
+  font:600 13px/18px "IBM Plex Sans",Arial,sans-serif!important;
+  letter-spacing:0!important;
+}
+body.home-page .hero-actions .button-primary,
+body.home-page .closing .button-primary,
+body.home-page a.button-primary{
+  min-height:44px!important;
+  height:44px!important;
+  padding:0 16px!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:8px!important;
+  font:600 14px/20px "IBM Plex Sans",Arial,sans-serif!important;
+  letter-spacing:0!important;
+  white-space:nowrap!important;
+}
+@media(max-width:600px){
+  body.home-page .site-header .header-cta{
+    min-height:38px!important;height:38px!important;padding:0 10px!important;font-size:12px!important
+  }
+  body.home-page .hero-actions .button-primary,
+  body.home-page .closing .button-primary,
+  body.home-page a.button-primary{
+    min-height:42px!important;height:42px!important;padding:0 13px!important;font-size:13px!important
+  }
+}
