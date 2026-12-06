@@ -531,3 +531,48 @@ body:has(.hero-layout) .hero-copy .metrics{grid-template-columns:repeat(4,minmax
     box-shadow:none!important;
   }
 }
+
+
+/* IBM Carbon editorial foundation for service and project detail pages.
+   This is intentionally appended after legacy page styling so older
+   Manrope/Inter declarations cannot override the shared design language. */
+:root{
+  --display-font:"IBM Plex Sans",Arial,sans-serif;
+  --body-font:"IBM Plex Sans",Arial,sans-serif;
+  --data-font:"IBM Plex Mono",monospace;
+}
+body,
+body :is(p,li,dt,dd,label,input,select,textarea,button),
+body :is(h1,h2,h3,h4,h5,h6,.brand,.eyebrow,.back,.action,.metric,.decision-story){
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+}
+body :is(code,pre,.metric span,.codehead,.eyebrow,.decision-story-label){
+  font-family:"IBM Plex Mono",monospace!important;
+}
+body :is(h1,h2,h3,h4,h5,h6){
+  font-weight:600!important;
+  letter-spacing:-.025em!important;
+}
+body .eyebrow,
+body .decision-story-label{
+  color:#0043CE!important;
+  font-size:11px!important;
+  font-weight:600!important;
+  letter-spacing:.08em!important;
+}
+body .metric span,
+body .note,
+body .foot{
+  color:#525252!important;
+}
+body :is(.metric,.visual,.workflow-visual,.decision-story,.callout,.codebox,.note,.links a){
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+body :is(.metric,.visual,.workflow-visual,.decision-story,.callout){
+  border-color:#D1D1D1;
+}
+body :is(a,button,input,select,textarea):focus-visible{
+  outline:2px solid #0F62FE!important;
+  outline-offset:2px!important;
+}
