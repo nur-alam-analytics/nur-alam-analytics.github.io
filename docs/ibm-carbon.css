@@ -13592,3 +13592,81 @@ body.home-page .brand-grid .brand-wordmark{color:#262626!important;font:600 15px
  body.home-page .brand-grid .brand-logo-image{flex-basis:36px!important;width:36px!important;height:36px!important;max-width:36px!important;max-height:36px!important}
  body.home-page .brand-grid .brand-wordmark{font-size:13px!important}
 }
+
+
+/* HOMEPAGE READABILITY AND STABLE INTERACTIONS — 2026-12-06 */
+body.home-page .hero-lede{
+  color:#393939!important;
+  font:400 17px/27px "IBM Plex Sans",Arial,sans-serif!important;
+  max-width:680px!important;
+}
+body.home-page .evidence-copy,
+body.home-page .evidence-copy p{
+  color:#393939!important;
+  font:400 16px/26px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page .section-lede,
+body.home-page .section-intro>p:not(.eyebrow){
+  color:#525252!important;
+  font:400 16px/25px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page :is(.problem-grid p,.work-card p,.engagement-card p,.engagement-card li,.free-tool-card p){
+  color:#525252!important;
+  font:400 15px/24px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page :is(.work-index,.engagement-index,.free-tool-card>span,.problem-grid>a>span){
+  color:#525252!important;
+  font:500 12px/18px "IBM Plex Mono",monospace!important;
+}
+body.home-page :is(.work-proof span,.work-proof strong){
+  color:#393939!important;
+}
+body.home-page .work-proof span{
+  font:400 13px/19px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page .work-proof strong{
+  font:600 22px/28px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page .faq-list summary{
+  color:#161616!important;
+  font:500 16px/25px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page .faq-list details p{
+  color:#525252!important;
+  font:400 15px/24px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page .brand-grid .brand-wordmark{
+  color:#262626!important;
+  font:600 15px/21px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page .footer-inner p,
+body.home-page .footer-links a{
+  color:#525252!important;
+  font:400 13px/20px "IBM Plex Sans",Arial,sans-serif!important;
+}
+/* Keep all homepage cards still: only a restrained border-colour cue on hover. */
+body.home-page :is(.problem-grid>a,.work-card,.engagement-card,.free-tool-card){
+  transform:none!important;
+  transition:border-color .16s ease,background-color .16s ease!important;
+}
+body.home-page :is(.problem-grid>a,.work-card,.engagement-card,.free-tool-card):hover{
+  transform:none!important;
+  box-shadow:none!important;
+}
+body.home-page .work-card:hover,
+body.home-page .engagement-card:hover,
+body.home-page .free-tool-card:hover,
+body.home-page .problem-grid>a:hover{
+  border-color:#8d8d8d!important;
+}
+@media(max-width:600px){
+  body.home-page .hero-lede{font-size:16px!important;line-height:25px!important}
+  body.home-page :is(.problem-grid p,.work-card p,.engagement-card p,.engagement-card li,.free-tool-card p){
+    font-size:15px!important;line-height:24px!important;
+  }
+  body.home-page .brand-grid .brand-wordmark{font-size:13px!important;line-height:18px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page *{scroll-behavior:auto!important}
+  body.home-page :is(.problem-grid>a,.work-card,.engagement-card,.free-tool-card){transition:none!important}
+}
