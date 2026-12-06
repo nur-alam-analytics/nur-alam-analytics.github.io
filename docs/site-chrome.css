@@ -300,66 +300,132 @@ html body header.site-header nav#primary-nav > a.active{
 }
 
 
-/* Global typography system: consistent hierarchy across every public page. */
+/* Global typography system: one consistent, editorial hierarchy across the public site. */
+:root{
+ --type-sans:"IBM Plex Sans",Arial,sans-serif;
+ --type-serif:"IBM Plex Serif",Georgia,serif;
+ --type-mono:"IBM Plex Mono",monospace;
+ --type-ink:#161616;
+ --type-muted:#525252;
+}
 html body{
- font-family:"IBM Plex Sans",Arial,sans-serif!important;
+ font-family:var(--type-sans)!important;
  font-size:16px!important;
- line-height:1.7!important;
  font-weight:400!important;
+ line-height:1.7!important;
  letter-spacing:0!important;
+ color:var(--type-ink);
+ -webkit-font-smoothing:antialiased;
+ text-rendering:optimizeLegibility;
+}
+html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{
+ font-family:var(--type-sans)!important;
+ color:var(--type-ink);
+ font-style:normal!important;
+ text-transform:none;
 }
 html body h1{
- font-family:"IBM Plex Sans",Arial,sans-serif!important;
- font-size:clamp(34px,4vw,44px)!important;
- line-height:1.12!important;
+ font-size:clamp(40px,4.6vw,64px)!important;
  font-weight:600!important;
- letter-spacing:-.035em!important;
+ line-height:1.08!important;
+ letter-spacing:-.045em!important;
 }
 html body h2{
- font-family:"IBM Plex Sans",Arial,sans-serif!important;
- font-size:30px!important;
- line-height:1.2!important;
+ font-size:clamp(30px,3.2vw,42px)!important;
  font-weight:600!important;
- letter-spacing:-.025em!important;
+ line-height:1.14!important;
+ letter-spacing:-.035em!important;
 }
 html body h3{
- font-family:"IBM Plex Sans",Arial,sans-serif!important;
- font-size:22px!important;
- line-height:1.3!important;
+ font-size:clamp(20px,2vw,24px)!important;
  font-weight:600!important;
- letter-spacing:-.015em!important;
+ line-height:1.28!important;
+ letter-spacing:-.02em!important;
 }
-html body h4{
- font-family:"IBM Plex Sans",Arial,sans-serif!important;
- font-size:18px!important;
- line-height:1.35!important;
- font-weight:600!important;
+html body h4{font-size:18px!important;font-weight:600!important;line-height:1.35!important;letter-spacing:-.01em!important}
+html body h5,html body h6{font-size:15px!important;font-weight:600!important;line-height:1.4!important;letter-spacing:0!important}
+html body p,html body li{
+ font-family:var(--type-sans)!important;
+ font-size:16px!important;
+ font-weight:400;
+ line-height:1.72!important;
  letter-spacing:0!important;
 }
-html body p,html body li{
- font-family:"IBM Plex Sans",Arial,sans-serif!important;
- font-size:16px!important;
+html body p strong,html body li strong{font-weight:600!important}
+html body .eyebrow,
+html body .section-kicker,
+html body .section-label,
+html body .meta,
+html body .metadata,
+html body .cs-card-top,
+html body .cs-kicker,
+html body .report-index,
+html body .card-number,
+html body .work-index,
+html body .offer-no,
+html body .quote-topic{
+ font-family:var(--type-mono)!important;
+ font-size:10px!important;
+ font-weight:500!important;
+ line-height:1.55!important;
+ letter-spacing:.075em!important;
+}
+html body .eyebrow,html body .section-kicker{font-size:11px!important;letter-spacing:.09em!important}
+html body .hero-lede,html body .services-hero .hero-lede,html body .cs-lede{
+ font-size:18px!important;
  line-height:1.7!important;
 }
-html body small,html body .eyebrow,html body .section-kicker,html body .meta,html body .metadata{
- font-family:"IBM Plex Sans",Arial,sans-serif!important;
- font-size:13px!important;
- line-height:1.5!important;
+html body .section-lede,html body .brand-showcase-intro{
+ font-size:17px!important;
+ line-height:1.7!important;
 }
-html body button,html body .button,html body a.button,html body input,html body select,html body textarea{
- font-family:"IBM Plex Sans",Arial,sans-serif!important;
+html body blockquote,html body .quote-card blockquote{
+ font-family:var(--type-serif)!important;
+ font-size:20px!important;
+ font-weight:600!important;
+ line-height:1.55!important;
+ letter-spacing:-.015em!important;
+}
+html body small{font-size:12px!important;line-height:1.6!important}
+html body label{font-size:13px!important;line-height:1.5!important}
+html body button,html body input,html body select,html body textarea{
+ font-family:var(--type-sans)!important;
  font-size:14px!important;
- line-height:1.35!important;
+ line-height:1.4!important;
 }
-html body label{
- font-family:"IBM Plex Sans",Arial,sans-serif!important;
- font-size:13px!important;
- line-height:1.5!important;
+html body :is(a,button).button-primary,
+html body :is(a,button).cs-button,
+html body :is(a,button).contact-button,
+html body :is(a,button).primary,
+html body :is(a,button).btn-primary,
+html body :is(a,button).book,
+html body :is(a,button).action,
+html body .header-cta{
+ font-family:var(--type-sans)!important;
+ font-size:14px!important;
+ font-weight:600!important;
+ line-height:1.3!important;
+ letter-spacing:0!important;
 }
+html body .primary-nav a{font-family:var(--type-sans)!important;font-size:13px!important;font-weight:500!important;letter-spacing:0!important}
+html body .wordmark{font-family:var(--type-sans)!important;letter-spacing:-.025em!important}
+html body .hero h1{font-size:clamp(46px,5.3vw,76px)!important;line-height:1.04!important;letter-spacing:-.055em!important}
+html body .section-intro h2,
+html body .work-heading h2{font-size:clamp(32px,3.6vw,48px)!important;line-height:1.12!important}
+html body .cs-card h3{font-size:23px!important;line-height:1.22!important}
+html body .brand-showcase-heading h2{font-size:clamp(30px,3.5vw,44px)!important;line-height:1.12!important}
 @media(max-width:700px){
- html body h1{font-size:34px!important;line-height:1.15!important}
- html body h2{font-size:26px!important;line-height:1.22!important}
+ html body{font-size:15px!important}
+ html body h1{font-size:clamp(34px,9vw,44px)!important;line-height:1.12!important}
+ html body h2{font-size:clamp(27px,7vw,34px)!important;line-height:1.18!important}
  html body h3{font-size:20px!important;line-height:1.3!important}
- html body h4{font-size:17px!important;line-height:1.35!important}
  html body p,html body li{font-size:15px!important;line-height:1.7!important}
+ html body .hero h1{font-size:clamp(40px,10.5vw,56px)!important;line-height:1.06!important}
+ html body .hero-lede,html body .services-hero .hero-lede,html body .cs-lede{font-size:16px!important}
+ html body .section-lede,html body .brand-showcase-intro{font-size:15px!important}
+ html body blockquote,html body .quote-card blockquote{font-size:18px!important}
+ html body .section-intro h2,html body .work-heading h2{font-size:clamp(29px,8vw,38px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ html body{scroll-behavior:auto!important}
 }
