@@ -14345,3 +14345,11 @@ body.home-page .hero-actions{align-items:center!important}
   }
   body.home-page .hero-actions{align-items:flex-start!important}
 }
+
+
+/* HOMEPAGE OUTER CANVAS — remove the grey side gutters. */
+html:has(body.home-page),
+body.home-page,
+body.home-page>main#main{
+  background:#ffffff!important;
+}
