@@ -505,3 +505,65 @@ input,select,textarea{font-family:var(--body-font)!important;border-radius:0!imp
 .filter[aria-pressed="true"],.filter.active{background:var(--cds-blue-90)!important;color:#fff!important;border-color:var(--cds-blue-90)!important}
 @media(max-width:700px){.container{width:min(100% - 32px,1080px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+
+/* --------------------------------------------------------------------------
+   IBM Carbon consistency pass — shared rules for every public page.
+   Loaded after page-specific styles so navigation, typography, controls and
+   surfaces remain visually consistent without changing page content.
+   -------------------------------------------------------------------------- */
+:root{
+  --site-carbon-blue:#0F62FE;
+  --site-carbon-blue-hover:#0043CE;
+  --site-carbon-ink:#161616;
+  --site-carbon-text:#393939;
+  --site-carbon-muted:#525252;
+  --site-carbon-border:#D1D1D1;
+  --site-carbon-surface:#FFFFFF;
+  --site-carbon-subtle:#F4F4F4;
+}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{
+  color:var(--site-carbon-ink)!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+h1,h2,h3,h4,h5,h6{
+  color:var(--site-carbon-ink);
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-weight:600;
+  letter-spacing:-.035em;
+  text-wrap:balance;
+}
+p,li,dd,dt{ text-wrap:pretty }
+p{color:var(--site-carbon-muted)}
+a{transition:color .16s ease,background-color .16s ease,border-color .16s ease}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:2px solid var(--site-carbon-blue)!important;
+  outline-offset:3px!important;
+}
+button,.button,.btn,.primary,.button-primary,.btn-primary,.action:not(.secondary),
+.header-cta,.nav-cta,.contact-button,.cs-button{
+  border-radius:0!important;
+  box-shadow:none!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-weight:600!important;
+}
+input,select,textarea{
+  border-radius:0!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+}
+table{border-collapse:collapse}
+th{font-weight:600}
+pre,code,kbd,samp{
+  font-family:"IBM Plex Mono",monospace!important;
+}
+.card,.panel,.tile,.service-card,.project-card,.work-card,.audience-card,
+.archive-card,.tool-card,.resource-card,.faq-card,.testimonial-card,
+.metric,.visual,.toc,.callout,.note{
+  box-shadow:none!important;
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
