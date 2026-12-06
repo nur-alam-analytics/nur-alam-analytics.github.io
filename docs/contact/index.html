@@ -75,6 +75,25 @@
 .contact-footer small{color:#a8a8a8}
 @media(max-width:800px){.fit-grid,.engage-grid{grid-template-columns:1fr}.cred-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.fit-steps{grid-template-columns:1fr}.contact-options{grid-template-columns:1fr}}
 @media(max-width:600px){.contact-wrap{width:min(100% - 36px,1160px)}.contact-hero{padding:58px 0 44px}.contact-section{padding:52px 0}.contact-hero .intro{font-size:17px}.fit-card{padding:24px}.testimonial{padding:24px}.after-grid,.engage-points{grid-template-columns:1fr}.cred-item{padding:18px 14px}.cred-item strong{font-size:23px}}
+
+.lead-form-section{background:#f4f4f4}
+.lead-form-layout{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:38px;align-items:start}
+.lead-form-intro{position:sticky;top:28px}
+.lead-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding:30px;background:#fff;border:1px solid #d8d8d8}
+.lead-field{display:grid;gap:7px}
+.lead-field.full{grid-column:1/-1}
+.lead-field label{font-size:13px;font-weight:600;color:#262626}
+.lead-field input,.lead-field select,.lead-field textarea{width:100%;min-height:48px;padding:12px 13px;border:1px solid #a8a8a8;border-radius:2px;background:#fff;color:#161616;font:400 15px/1.5 'IBM Plex Sans',sans-serif}
+.lead-field textarea{min-height:140px;resize:vertical}
+.lead-field input:focus,.lead-field select:focus,.lead-field textarea:focus{outline:2px solid #0f62fe;outline-offset:2px}
+.lead-consent{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;color:#525252;font-size:13px;line-height:1.6}
+.lead-consent input{margin-top:4px;accent-color:#0f62fe}
+.lead-submit{grid-column:1/-1;width:100%;cursor:pointer;font:600 15px 'IBM Plex Sans',sans-serif}
+.lead-form-note{grid-column:1/-1;margin:0;color:#6f6f6f;font-size:12px;line-height:1.6}
+.lead-honeypot{position:absolute!important;left:-5000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+@media(max-width:800px){.lead-form-layout{grid-template-columns:1fr}.lead-form-intro{position:static}}
+@media(max-width:600px){.lead-form{grid-template-columns:1fr;padding:22px}.lead-field.full,.lead-consent,.lead-submit,.lead-form-note{grid-column:1}}
+
 </style>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="/site-chrome.css?v=20261206-type-9">
@@ -94,6 +113,33 @@
 <h1>Book a free 20-minute analytics fit review</h1>
 <p class="intro">Bring one business question. We will discuss what you want to understand, what data you have and whether a focused analytics project is a sensible next step. This is a conversation, not an automated store scan or sales audit.</p>
 <p class="intro">Best fit: US Shopify and DTC brands, and digital marketing agencies supporting them.</p>
+</div></section>
+
+
+<section class="contact-section lead-form-section"><div class="contact-wrap">
+<div class="lead-form-layout">
+<div class="lead-form-intro">
+<p class="contact-eyebrow">START A PROJECT ENQUIRY</p>
+<h2>Discuss your analytics project</h2>
+<p class="contact-lead">Tell me a little about your business and the decision you want to improve. Your enquiry will be sent directly to my email. I will review the details and respond personally.</p>
+<p class="contact-note">Please do not include passwords, payment details, customer personal data, or other sensitive information in this form.</p>
+</div>
+<form class="lead-form" action="https://formsubmit.co/zarictg@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New analytics project enquiry from your website">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" class="lead-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="lead-field"><label for="lead-name">Full name *</label><input id="lead-name" name="Full name" type="text" autocomplete="name" required maxlength="120" placeholder="Your full name"></div>
+<div class="lead-field"><label for="lead-email">Business email *</label><input id="lead-email" name="email" type="email" autocomplete="email" required maxlength="160" placeholder="you@company.com"></div>
+<div class="lead-field"><label for="lead-company">Company name *</label><input id="lead-company" name="Company name" type="text" autocomplete="organization" required maxlength="160" placeholder="Your company"></div>
+<div class="lead-field"><label for="lead-website">Website / Shopify store</label><input id="lead-website" name="Website or Shopify store" type="url" autocomplete="url" maxlength="300" placeholder="https://yourstore.com"></div>
+<div class="lead-field full"><label for="lead-service">What do you need help with? *</label><select id="lead-service" name="Service required" required><option value="" selected disabled>Select a service</option><option>Customer analytics and segmentation</option><option>Customer lifetime value (CLV)</option><option>Churn prediction and retention</option><option>Marketing and acquisition analytics</option><option>Demand forecasting</option><option>SQL and business intelligence</option><option>Other analytics requirements</option></select></div>
+<div class="lead-field"><label for="lead-budget">Estimated project budget</label><select id="lead-budget" name="Estimated project budget"><option value="" selected>Prefer to discuss</option><option>Under $500</option><option>$500–$1,000</option><option>$1,000–$2,500</option><option>$2,500–$5,000</option><option>$5,000+</option></select></div>
+<div class="lead-field full"><label for="lead-description">Project description *</label><textarea id="lead-description" name="Project description" required minlength="20" maxlength="5000" placeholder="What business question are you trying to answer? What data do you have, and what would a useful outcome look like?"></textarea></div>
+<label class="lead-consent"><input type="checkbox" name="Contact consent" value="I agree to be contacted about this enquiry." required><span>I agree that my information may be used to respond to this project enquiry. I understand it will not be sold or used for unrelated marketing.</span></label>
+<button class="contact-button lead-submit" type="submit">Send project enquiry <span aria-hidden="true">↗</span></button>
+<p class="lead-form-note">Fields marked * are required. Your details will be sent securely to the site owner's configured email service. Please use a business email where possible.</p>
+</form>
+</div>
 </div></section>
 
 <section class="contact-section"><div class="contact-wrap">
