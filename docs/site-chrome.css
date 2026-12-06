@@ -621,3 +621,118 @@ html body .growth-chat-lead-privacy{
 @media(prefers-reduced-motion:reduce){
   .site-header .primary-nav a{transition:none!important}
 }
+
+
+/* IBM Carbon editorial layer for insight articles.
+   Replaces legacy rounded, gradient and system-font treatments without changing layout. */
+body:has(main.shell.layout){
+  background:#F4F4F4!important;
+  color:#161616!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+}
+body:has(main.shell.layout)::before{display:none!important}
+body:has(main.shell.layout) .article-head .category{
+  color:#525252!important;
+  font:600 11px/1.5 "IBM Plex Mono",monospace!important;
+  letter-spacing:.08em!important;
+}
+body:has(main.shell.layout) .article-head h1,
+body:has(main.shell.layout) .prose h2,
+body:has(main.shell.layout) .prose h3{
+  color:#161616!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-weight:600!important;
+  letter-spacing:-.035em!important;
+  text-wrap:balance;
+}
+body:has(main.shell.layout) .article-head .dek,
+body:has(main.shell.layout) .article-head .byline,
+body:has(main.shell.layout) .crumb,
+body:has(main.shell.layout) .prose{
+  color:#393939!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+}
+body:has(main.shell.layout) .article-head .byline,
+body:has(main.shell.layout) .crumb{
+  font-size:13px!important;
+}
+body:has(main.shell.layout) .cover,
+body:has(main.shell.layout) .stat,
+body:has(main.shell.layout) .toc,
+body:has(main.shell.layout) .formula,
+body:has(main.shell.layout) .note,
+body:has(main.shell.layout) .prose table.example-table,
+body:has(main.shell.layout) .share a,
+body:has(main.shell.layout) .cta,
+body:has(main.shell.layout) .related{
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+body:has(main.shell.layout) .cover{
+  padding:16px!important;
+  background:#F4F4F4!important;
+  border:1px solid #D1D1D1!important;
+}
+body:has(main.shell.layout) .stat,
+body:has(main.shell.layout) .toc,
+body:has(main.shell.layout) .formula{
+  background:#FFFFFF!important;
+  border:1px solid #D1D1D1!important;
+}
+body:has(main.shell.layout) .stat b{color:#0043CE!important}
+body:has(main.shell.layout) .stat span,
+body:has(main.shell.layout) .toc a{color:#525252!important}
+body:has(main.shell.layout) .note{
+  background:#EDF5FF!important;
+  border:1px solid #D1D1D1!important;
+  border-left:3px solid #0F62FE!important;
+  color:#393939!important;
+}
+body:has(main.shell.layout) .formula{
+  color:#161616!important;
+  font:500 14px/1.7 "IBM Plex Mono",monospace!important;
+}
+body:has(main.shell.layout) .prose a,
+body:has(main.shell.layout) .crumb a,
+body:has(main.shell.layout) .related a{
+  color:#0043CE!important;
+}
+body:has(main.shell.layout) .prose table.example-table{
+  background:#FFFFFF!important;
+  border:1px solid #D1D1D1!important;
+}
+body:has(main.shell.layout) .prose table.example-table th{
+  background:#E0E0E0!important;
+  color:#161616!important;
+}
+body:has(main.shell.layout) .prose table.example-table td{
+  background:#FFFFFF!important;
+  color:#393939!important;
+}
+body:has(main.shell.layout) .cta{
+  background:#001D6C!important;
+  border:1px solid #001141!important;
+  color:#FFFFFF!important;
+}
+body:has(main.shell.layout) .cta h2,
+body:has(main.shell.layout) .cta h3{color:#FFFFFF!important}
+body:has(main.shell.layout) .cta p{color:#D0E2FF!important}
+body:has(main.shell.layout) .cta a.primary{
+  background:#FFFFFF!important;
+  border:1px solid #FFFFFF!important;
+  color:#0043CE!important;
+}
+body:has(main.shell.layout) .share a{
+  background:#FFFFFF!important;
+  border:1px solid #8D8D8D!important;
+  color:#0043CE!important;
+}
+body:has(main.shell.layout) footer{
+  color:#525252!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+}
+@media(max-width:700px){
+  body:has(main.shell.layout) .cover{padding:10px!important}
+  body:has(main.shell.layout) .article-head .dek{font-size:17px!important}
+  body:has(main.shell.layout) .cta{padding:22px!important}
+}
