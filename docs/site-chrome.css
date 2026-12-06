@@ -567,3 +567,29 @@ pre,code,kbd,samp{
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
+
+
+/* WCAG AA text-contrast correction for small metadata on light surfaces.
+   Dark-surface text is intentionally excluded and retains its light palette. */
+html body .filter-chip:not(.active) span,
+html body .service-card small,
+html body .filter-status,
+html body .lab-metric small,
+html body .lab-visuals figcaption,
+html body .range-control small,
+html body .contribution-heading span,
+html body .coefficient-disclaimer,
+html body .preset-note,
+html body .repro-footnote,
+html body .driver-insights span,
+html body .evaluation-kpis span,
+html body .threshold-summary>div>span,
+html body .evaluation-footnote,
+html body .importance-figure figcaption,
+html body .importance-copy small,
+html body .decision-story-grid article>span,
+html body #case-studies .evidence-note .evidence-index,
+html body .toolkit-section .repo-card .repo-links a::after,
+html body .additional-copy>span{
+  color:#525252!important;
+}
