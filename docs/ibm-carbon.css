@@ -14291,3 +14291,23 @@ body.home-page a.button-primary{
     min-height:42px!important;height:42px!important;padding:0 13px!important;font-size:13px!important
   }
 }
+
+
+/* Keep the primary booking CTA compact in the hero and closing section too. */
+body.home-page a.button-primary,
+body.home-page .hero-actions>a.button-primary,
+body.home-page .closing a.button-primary{
+  min-height:40px!important;
+  height:40px!important;
+  padding:0 14px!important;
+  font-size:13px!important;
+  line-height:18px!important;
+  font-weight:600!important;
+  white-space:nowrap!important;
+}
+body.home-page .site-header .header-cta{
+  min-height:38px!important;
+  height:38px!important;
+  padding:0 12px!important;
+  font-size:12px!important;
+}
