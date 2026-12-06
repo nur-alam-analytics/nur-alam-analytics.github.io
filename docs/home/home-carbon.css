@@ -430,3 +430,22 @@ body.home-page :is(.problem-grid a:hover,.work-card:hover,.audience-card:hover,.
     transition:none!important;
   }
 }
+
+/* Remove legacy decorative devices that sit outside the Carbon visual language. */
+body.home-page .site-header{
+  background:#fff!important;
+  border-bottom:1px solid var(--home-border)!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
+}
+body.home-page .hero::before,
+body.home-page .closing::after,
+body.home-page .work-card::after{
+  display:none!important;
+  content:none!important;
+}
+body.home-page .video-frame,
+body.home-page .hero-signature,
+body.home-page .hero-media .hero-signature{
+  box-shadow:none!important;
+}
