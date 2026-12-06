@@ -13657,6 +13657,7 @@ body.home-page .footer-inner{width:min(var(--home-max),calc(100% - (var(--home-g
   body.home-page .hero h1{font-size:clamp(42px,5vw,54px)!important}
   body.home-page .hero-lede{font-size:17px!important;line-height:26px!important}
   body.home-page .primary-nav{display:none!important}
+  body.home-page .primary-nav.is-open{display:flex!important}
   body.home-page .menu-toggle{display:flex!important}
   body.home-page .header-cta{margin-left:auto!important}
   body.home-page .problem-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
