@@ -62,6 +62,20 @@ a{color:inherit}
 .tool-aside .action:hover{background:var(--blue-dark)}
 .meta-tags{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 20px}
 .meta-tags span{padding:5px 8px;border:1px solid #c6c6c6;color:#393939;font:500 10px/1.4 "IBM Plex Mono",monospace;letter-spacing:.035em}
+
+.reports-section{padding:58px 0 68px;border-top:1px solid var(--line);background:#fff;scroll-margin-top:100px}
+.reports-intro{max-width:820px;margin:0 0 26px;color:#393939;font-size:16px}
+.reports-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.report-card{padding:22px;border:1px solid var(--line);display:flex;flex-direction:column;min-height:180px;background:#fff}
+.report-index{font:600 10px/1.5 "IBM Plex Mono",monospace;letter-spacing:.08em;color:var(--blue)}
+.report-card h3{margin:10px 0 8px;font-size:20px;line-height:1.25;letter-spacing:-.025em}
+.report-card p{margin:0 0 18px;color:var(--muted);font-size:14px;line-height:1.55}
+.report-card a{margin-top:auto;align-self:flex-start;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}
+.report-card a:hover{text-decoration:underline;text-underline-offset:3px}
+.reports-disclosure{margin-top:20px;padding:16px 18px;background:#edf5ff;border-left:3px solid var(--blue);color:#393939;font-size:13px;line-height:1.6}
+.reports-disclosure strong{display:block;margin-bottom:4px}
+@media(max-width:600px){.reports-grid{grid-template-columns:1fr}.reports-section{padding:40px 0}}
+
 .closing{margin:64px 0 76px;padding:clamp(26px,4vw,46px);background:var(--pale);border-left:4px solid var(--blue);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center}
 .closing h2{max-width:700px;margin:0 0 10px;font-size:clamp(25px,3vw,36px);line-height:1.15;letter-spacing:-.04em}
 .closing p{max-width:760px;margin:0;color:#393939}
@@ -132,6 +146,26 @@ a{color:inherit}
 <ul class="feature-list"><li><strong>Aligned definitions:</strong> Built-in metric definitions and calculation guidance so growth, finance and operations measure the same things.</li><li><strong>Period-over-period accountability:</strong> Structured columns for current period, previous period and target benchmarks.</li><li><strong>Action &amp; hygiene tracking:</strong> Dedicated fields for decision owner, next action and data-quality notes so blind spots are visible.</li></ul></div>
 <aside class="tool-aside"><div class="meta-tags"><span>CSV TEMPLATE</span><span>OPERATING SCORECARD</span><span>FREE DOWNLOAD</span><span>NO SIGN-UP</span></div><p>Download the scorecard and adapt it to your monthly commercial review.</p><a class="action" href="/resources/ecommerce-monthly-review-template.csv" download>Download the free template ↓</a></aside>
 </div></section>
+
+<section class="reports-section" id="sample-reports" aria-labelledby="reports-heading">
+<div class="shell">
+<div class="section-kicker">ILLUSTRATIVE DELIVERABLES · 07 REPORTS</div>
+<h2 class="section-heading" id="reports-heading">Explore the sample analytics reports</h2>
+<p class="reports-intro">See how commercial questions become structured analysis, clear findings and practical next steps. Each report demonstrates a different part of an e-commerce analytics engagement.</p>
+<div class="reports-grid">
+<article class="report-card"><span class="report-index">SAMPLE REPORT 01 / 07</span><h3>Customer Churn &amp; Retention Analysis</h3><p>Identify customers showing signs of lapse and prioritize retention review.</p><a href="mailto:zarictg@gmail.com?subject=Request%20for%20Sample%20Report%2001">Request this PDF ↗</a></article>
+<article class="report-card"><span class="report-index">SAMPLE REPORT 02 / 07</span><h3>Customer Lifetime Value &amp; Segmentation</h3><p>Understand customer value, buying patterns and acquisition-channel differences.</p><a href="mailto:zarictg@gmail.com?subject=Request%20for%20Sample%20Report%2002">Request this PDF ↗</a></article>
+<article class="report-card"><span class="report-index">SAMPLE REPORT 03 / 07</span><h3>Demand Forecasting &amp; Reorder Planning</h3><p>Compare demand forecasts, reorder points and inventory trade-offs.</p><a href="mailto:zarictg@gmail.com?subject=Request%20for%20Sample%20Report%2003">Request this PDF ↗</a></article>
+<article class="report-card"><span class="report-index">SAMPLE REPORT 04 / 07</span><h3>Promotion &amp; Discount Impact Analysis</h3><p>Evaluate sales lift, discount cost, margin impact and post-promotion effects.</p><a href="mailto:zarictg@gmail.com?subject=Request%20for%20Sample%20Report%2004">Request this PDF ↗</a></article>
+<article class="report-card"><span class="report-index">SAMPLE REPORT 05 / 07</span><h3>Sales Data Quality &amp; Reporting Audit</h3><p>Check data reliability, reconciliation gaps and the effect of defects on reporting.</p><a href="mailto:zarictg@gmail.com?subject=Request%20for%20Sample%20Report%2005">Request this PDF ↗</a></article>
+<article class="report-card"><span class="report-index">SAMPLE REPORT 06 / 07</span><h3>E-commerce KPI Dashboard &amp; Reporting</h3><p>Bring key store measures, performance drivers and watch items into one view.</p><a href="mailto:zarictg@gmail.com?subject=Request%20for%20Sample%20Report%2006">Request this PDF ↗</a></article>
+<article class="report-card"><span class="report-index">SAMPLE REPORT 07 / 07</span><h3>Marketing Channel &amp; Campaign Performance</h3><p>Connect campaign performance with store orders, contribution and payback.</p><a href="mailto:zarictg@gmail.com?subject=Request%20for%20Sample%20Report%2007">Request this PDF ↗</a></article>
+</div>
+<div class="reports-disclosure"><strong>About these examples</strong>All seven reports use synthetic data and fictional business scenarios. They are illustrative portfolio samples, not client engagements or actual business results.</div>
+<p style="margin:22px 0 0"><a href="/sample-reports/" style="color:var(--blue);font-weight:600;text-decoration:none">View the full sample reports page ↗</a></p>
+</div>
+</section>
+
 <section class="closing shell">
 <div><div class="section-kicker">FROM SCENARIO TO EVIDENCE</div><h2>Scenarios test your assumptions. Your store data tests reality.</h2><p>A calculator shows what could happen under your inputs. If a number surprises you, or exposes a real question about repeat-purchase drop-offs, channel payback or customer profitability, I can help audit the underlying Shopify, marketing and inventory data to see what the evidence actually supports.</p><p class="closing-note">Free · 20 minutes · Direct conversation with Nur A Alam · No obligation</p></div>
 <div class="closing-actions"><a href="/contact/">Discuss the question behind your numbers ↗</a><a class="secondary" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7">Book a Free 20-Minute Analytics Fit Review ↗</a></div>
