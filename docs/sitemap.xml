@@ -1,226 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://nur-alam-analytics.github.io/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/90-day-retention-playbook/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/acquisition-channel-contribution-margin/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/acquisition-channel-profitability-analysis/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/black-friday-cohort-analysis/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/cac-payback-customer-profitability/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/catboost-customer-lifetime-value-profitability/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/causal-machine-learning-price-promotion-profit/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/cohort-retention/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/customer-cost-to-serve-profitability/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/customer-lifetime-profitability-patterns/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/customer-lifetime-value-model-validation/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/discount-dependency-analysis/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/ecommerce-returns-profitability-analysis/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/ecommerce-sql-data-quality-checks/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/email-sms-incremental-revenue/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/geo-experiment-incrementality-guide/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/inventory-availability-demand-analysis/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/involuntary-churn-payment-recovery/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/lightgbm-demand-forecasting-inventory-profitability/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/ltv-cac/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/paid-media-incrementality-test/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/post-purchase-price-drop-returns/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/predict-churn-before-discounting/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/product-affinity-analysis-sql/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/profit-based-retention-campaign-targeting/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/repeat-purchase-benchmark-context/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/retention-experiment-holdout-design/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/return-experience-customer-retention/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/returned-inventory-recovery-value/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/rfm-segmentation/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/rfm-to-klaviyo-segments/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/subscription-cohort-retention-analysis/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/support-signals-customer-retention/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/time-to-second-purchase-analysis/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/xgboost-customer-churn-prediction/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/xgboost-ecommerce-delivery-delay-risk/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/insights/xgboost-ecommerce-return-risk/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/projects/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/services/</loc>
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/projects/customer-churn-clv/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/projects/customer-sentiment/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/projects/enterprise-sql-analytics/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/projects/fraud-detection/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/projects/retail-sales-forecasting/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/projects/stocksense-demand-planning/</loc>
-
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/services/ecommerce-customer-retention/</loc>
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/services/customer-lifetime-value-analytics/</loc>
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/services/demand-forecasting-inventory-planning/</loc>
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/services/marketing-analytics-commercial-performance/</loc>
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/services/business-intelligence-sql-analytics/</loc>
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/services/customer-analytics-segmentation/</loc>
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/services/customer-churn-prediction-retention/</loc>
-  </url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/services/customer-acquisition-attribution-analytics/</loc>
-  </url>
+  <url><loc>https://nur-alam-analytics.github.io/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/about/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/contact/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/faq/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/home/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/90-day-retention-playbook/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/acquisition-channel-contribution-margin/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/acquisition-channel-profitability-analysis/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/black-friday-cohort-analysis/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/cac-payback-customer-profitability/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/catboost-customer-lifetime-value-profitability/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/causal-machine-learning-price-promotion-profit/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/cohort-retention/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/customer-cost-to-serve-profitability/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/customer-lifetime-profitability-patterns/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/customer-lifetime-value-model-validation/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/discount-dependency-analysis/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/ecommerce-returns-profitability-analysis/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/ecommerce-sql-data-quality-checks/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/email-sms-incremental-revenue/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/geo-experiment-incrementality-guide/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/inventory-availability-demand-analysis/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/involuntary-churn-payment-recovery/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/lightgbm-demand-forecasting-inventory-profitability/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/ltv-cac/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/paid-media-incrementality-test/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/post-purchase-price-drop-returns/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/predict-churn-before-discounting/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/product-affinity-analysis-sql/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/profit-based-retention-campaign-targeting/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/repeat-purchase-benchmark-context/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/retention-experiment-holdout-design/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/return-experience-customer-retention/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/returned-inventory-recovery-value/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/rfm-segmentation/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/rfm-to-klaviyo-segments/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/subscription-cohort-retention-analysis/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/support-signals-customer-retention/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/time-to-second-purchase-analysis/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/xgboost-customer-churn-prediction/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/xgboost-ecommerce-delivery-delay-risk/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/insights/xgboost-ecommerce-return-risk/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/projects/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/projects/customer-churn-clv/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/projects/customer-sentiment/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/projects/enterprise-sql-analytics/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/projects/fraud-detection/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/projects/retail-sales-forecasting/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/projects/stocksense-demand-planning/</loc></url>
   <url><loc>https://nur-alam-analytics.github.io/resources/</loc></url>
-  <url><loc>https://nur-alam-analytics.github.io/tools/channel-profitability/</loc></url>
-  <url><loc>https://nur-alam-analytics.github.io/tools/retention-opportunity/</loc></url>
-  <url><loc>https://nur-alam-analytics.github.io/tools/customer-profitability/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/sample-reports/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/services/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/services/business-intelligence-sql-analytics/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/services/customer-acquisition-attribution-analytics/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/services/customer-analytics-segmentation/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/services/customer-churn-prediction-retention/</loc></url>
   <url><loc>https://nur-alam-analytics.github.io/services/customer-feedback-sentiment-analytics/</loc></url>
-  <url>
-    <loc>https://nur-alam-analytics.github.io/services/product-pricing-promotion-profitability/</loc>
-  </url>
-  <url><loc>https://nur-alam-analytics.github.io/about/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nur-alam-analytics.github.io/contact/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nur-alam-analytics.github.io/faq/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://nur-alam-analytics.github.io/sample-reports/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nur-alam-analytics.github.io/services/customer-lifetime-value-analytics/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/services/demand-forecasting-inventory-planning/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/services/ecommerce-customer-retention/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/services/marketing-analytics-commercial-performance/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/services/product-pricing-promotion-profitability/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/tools/channel-profitability/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/tools/customer-profitability/</loc></url>
+  <url><loc>https://nur-alam-analytics.github.io/tools/retention-opportunity/</loc></url>
 </urlset>
