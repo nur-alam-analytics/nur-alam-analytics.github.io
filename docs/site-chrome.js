@@ -1,5 +1,5 @@
 // Load IBM Carbon on pages that do not already include it.
-(()=>{const href='/ibm-carbon.css?v=20261206-carbon-1';const existing=document.querySelector('link[rel="stylesheet"][href*="/ibm-carbon.css"],link[data-ibm-carbon]');if(!existing){const link=document.createElement('link');link.rel='stylesheet';link.href=href;link.dataset.ibmCarbon='true';document.head.appendChild(link)}})();
+(()=>{const href='/ibm-carbon.css?v=20261206-shared-nav-1';const existing=document.querySelector('link[rel="stylesheet"][href*="/ibm-carbon.css"],link[data-ibm-carbon]');if(!existing){const link=document.createElement('link');link.rel='stylesheet';link.href=href;link.dataset.ibmCarbon='true';document.head.appendChild(link)}})();
 
 (()=>{
  const header=document.querySelector('.site-header');
