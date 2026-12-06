@@ -616,3 +616,17 @@ body#top main>.hero p:not(.eyebrow){
 body#top main>.hero .eyebrow{
   color:#525252!important;
 }
+
+
+/* Homepage hero: robust scope for nested wrappers used by responsive layouts. */
+body#top .hero{
+  background:#FFFFFF!important;
+  color:#161616!important;
+  border-color:transparent!important;
+}
+body#top .hero h1,
+body#top .hero h2,
+body#top .hero h3{color:#161616!important}
+body#top .hero h1 span{color:#0043CE!important}
+body#top .hero p:not(.eyebrow){color:#393939!important}
+body#top .hero .eyebrow{color:#525252!important}
