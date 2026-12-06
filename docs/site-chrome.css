@@ -736,3 +736,153 @@ body:has(main.shell.layout) footer{
   body:has(main.shell.layout) .article-head .dek{font-size:17px!important}
   body:has(main.shell.layout) .cta{padding:22px!important}
 }
+
+
+/* IBM Carbon calculator system: shared visual language across all interactive tools. */
+body:has(main#main-content.wrap){
+  background:#F4F4F4!important;
+  color:#161616!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+}
+main#main-content.wrap{
+  width:min(1120px,calc(100% - 48px))!important;
+  margin:0 auto!important;
+}
+main#main-content.wrap>.hero{
+  padding:clamp(34px,5vw,58px) 0 32px!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+main#main-content.wrap h1,
+main#main-content.wrap h2,
+main#main-content.wrap h3{
+  color:#161616!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-weight:600!important;
+  letter-spacing:-.035em!important;
+}
+main#main-content.wrap .eyebrow,
+main#main-content.wrap .group,
+main#main-content.wrap .group-label{
+  color:#525252!important;
+  font:600 11px/1.5 "IBM Plex Mono",monospace!important;
+  letter-spacing:.07em!important;
+}
+main#main-content.wrap .hero p,
+main#main-content.wrap .intro,
+main#main-content.wrap .help,
+main#main-content.wrap .hint,
+main#main-content.wrap .note,
+main#main-content.wrap .formula,
+main#main-content.wrap footer{
+  color:#525252!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+}
+main#main-content.wrap .panel,
+main#main-content.wrap .result,
+main#main-content.wrap .metric,
+main#main-content.wrap .result-lead,
+main#main-content.wrap .lead-result,
+main#main-content.wrap .next-step{
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+main#main-content.wrap .panel{
+  background:#FFFFFF!important;
+  border:1px solid #D1D1D1!important;
+  padding:clamp(18px,2.5vw,26px)!important;
+}
+main#main-content.wrap input,
+main#main-content.wrap select,
+main#main-content.wrap textarea{
+  min-height:42px;
+  border:1px solid #8D8D8D!important;
+  border-radius:0!important;
+  background:#FFFFFF!important;
+  color:#161616!important;
+  font:400 14px/1.4 "IBM Plex Sans",Arial,sans-serif!important;
+}
+main#main-content.wrap input:focus,
+main#main-content.wrap select:focus,
+main#main-content.wrap textarea:focus{
+  outline:2px solid #0F62FE!important;
+  outline-offset:1px!important;
+  border-color:#0F62FE!important;
+}
+main#main-content.wrap label{
+  color:#161616!important;
+  font:600 13px/1.45 "IBM Plex Sans",Arial,sans-serif!important;
+}
+main#main-content.wrap .result,
+main#main-content.wrap .metric{
+  background:#FFFFFF!important;
+  border:1px solid #D1D1D1!important;
+  padding:15px!important;
+}
+main#main-content.wrap .result span,
+main#main-content.wrap .metric span,
+main#main-content.wrap .result-lead span,
+main#main-content.wrap .lead-result span{
+  color:#525252!important;
+}
+main#main-content.wrap .result strong,
+main#main-content.wrap .metric strong,
+main#main-content.wrap .result-lead strong,
+main#main-content.wrap .lead-result strong{
+  color:#161616!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-weight:600!important;
+}
+main#main-content.wrap .result-lead,
+main#main-content.wrap .lead-result,
+main#main-content.wrap .winner{
+  background:#EDF5FF!important;
+  border:1px solid #A6C8FF!important;
+}
+main#main-content.wrap .summary,
+main#main-content.wrap .status,
+main#main-content.wrap .interpretation{
+  background:#EDF5FF!important;
+  border:1px solid #D1D1D1!important;
+  border-left:3px solid #0F62FE!important;
+  border-radius:0!important;
+  color:#393939!important;
+}
+main#main-content.wrap .formula{
+  background:#FFFFFF!important;
+  border:1px solid #D1D1D1!important;
+  border-radius:0!important;
+  font-family:"IBM Plex Mono",monospace!important;
+  color:#393939!important;
+}
+main#main-content.wrap table{
+  border-collapse:collapse!important;
+  background:#FFFFFF!important;
+}
+main#main-content.wrap th{
+  background:#E0E0E0!important;
+  color:#161616!important;
+  font-weight:600!important;
+}
+main#main-content.wrap td{
+  background:#FFFFFF!important;
+  color:#393939!important;
+}
+main#main-content.wrap .table-results .best{
+  background:#EDF5FF!important;
+  color:#161616!important;
+}
+main#main-content.wrap .next-step{
+  background:#001D6C!important;
+  border:1px solid #001141!important;
+  color:#FFFFFF!important;
+}
+main#main-content.wrap .next-step h2,
+main#main-content.wrap .next-step p{color:#FFFFFF!important}
+@media(max-width:700px){
+  main#main-content.wrap{width:calc(100% - 32px)!important}
+  main#main-content.wrap>.hero{padding-top:30px!important}
+  main#main-content.wrap .panel{padding:18px!important}
+}
