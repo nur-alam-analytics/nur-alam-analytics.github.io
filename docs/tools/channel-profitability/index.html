@@ -78,9 +78,9 @@ let latest=[];
 function money(n){return new Intl.NumberFormat(undefined,{style:"currency",currency:el("currency").value,maximumFractionDigits:2}).format(n)}
 function read(){
  const rows=[...body.rows].map(fields);
- if(!rows.every(r=>[r.spend,r.customers,r.first,r.repeat,r.repeatContribution].every(Number.isFinite)&&r.spend>=0&&r.customers>0&&r.repeat>=0))throw Error("Enter non-negative amounts, at least one new customer per channel, and valid repeat-order values.");
+ if(!rows.every(r=>[r.spend,r.customers,r.first,r.repeat,r.repeatContribution].every(Number.isFinite)&&r.spend>=0&&Number.isInteger(r.customers)&&r.customers>0&&r.first>=0&&r.repeat>=0&&r.repeatContribution>=0))throw Error("Enter non-negative amounts, a whole-number customer count of at least one per channel, and valid repeat-order values.");
  const months=Number(el("months").value);if(!Number.isInteger(months)||months<1||months>60)throw Error("Choose an observation window from 1 to 60 months.");
- return rows.map(r=>{const cac=r.spend/r.customers;const cohort=r.first+r.repeat*r.repeatContribution;const after=cohort-cac;return {...r,cac,firstAfter:r.first-cac,cohort,after,ratio:cac>0?cohort/cac:null,payback:r.repeatContribution>0?Math.max(0,(cac-r.first)/r.repeatContribution):null,months};});
+ return rows.map(r=>{const cac=r.spend/r.customers;const cohort=r.first+r.repeat*r.repeatContribution;const after=cohort-cac;return {...r,cac,firstAfter:r.first-cac,cohort,after,ratio:cac>0?cohort/cac:null,payback:r.first>=cac?0:r.repeatContribution>0?(cac-r.first)/r.repeatContribution:null,months};});
 }
 function compare(){
  try{
