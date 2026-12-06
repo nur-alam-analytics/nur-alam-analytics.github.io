@@ -13206,3 +13206,488 @@ body.home-page .footer-inner small{
     font-size:32px!important;line-height:40px!important;
   }
 }
+
+
+/* ==========================================================================
+   FINAL HOMEPAGE DESIGN AUDIT — IBM DESIGN LANGUAGE / CARBON
+   One coherent closing layer for homepage spacing, typography, surfaces,
+   borders, actions and responsive behaviour. Uses Carbon palette + 8px rhythm.
+   ========================================================================== */
+body.home-page{
+  --home-max:1312px;
+  --home-gutter:32px;
+  --home-space-1:8px;
+  --home-space-2:16px;
+  --home-space-3:24px;
+  --home-space-4:32px;
+  --home-space-5:48px;
+  --home-space-6:64px;
+  --home-space-7:80px;
+  --home-ink:#161616;
+  --home-text:#393939;
+  --home-muted:#525252;
+  --home-line:#e0e0e0;
+  --home-blue:#0f62fe;
+  --home-blue-hover:#0043ce;
+  --home-blue-active:#002d9c;
+  background:#fff!important;
+  color:var(--home-ink)!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:16px!important;
+  line-height:1.5!important;
+}
+body.home-page :is(.header-inner,.section-wrap,.evidence-inner,.testimonial-inner){
+  width:min(var(--home-max),calc(100% - (var(--home-gutter) * 2)))!important;
+  max-width:var(--home-max)!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+body.home-page .site-header{
+  position:sticky!important;
+  top:0!important;
+  z-index:50!important;
+  min-height:72px!important;
+  background:#fff!important;
+  border:0!important;
+  border-bottom:1px solid var(--home-line)!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
+}
+body.home-page .header-inner{
+  min-height:72px!important;
+  gap:24px!important;
+}
+body.home-page .brand-logo{display:block!important;max-height:38px!important;width:auto!important}
+body.home-page .primary-nav{
+  gap:clamp(12px,1.25vw,20px)!important;
+}
+body.home-page .primary-nav a{
+  min-height:72px!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  padding:0 0 2px!important;
+  border:0!important;
+  border-bottom:2px solid transparent!important;
+  color:#393939!important;
+  font-size:14px!important;
+  line-height:20px!important;
+  font-weight:500!important;
+}
+body.home-page .primary-nav a:hover,
+body.home-page .primary-nav a.active,
+body.home-page .primary-nav a[aria-current="page"]{
+  color:var(--home-blue)!important;
+  border-bottom-color:var(--home-blue)!important;
+}
+body.home-page .header-cta{
+  min-height:48px!important;
+  padding:0 16px!important;
+  background:var(--home-blue)!important;
+  border:1px solid var(--home-blue)!important;
+  border-radius:0!important;
+  color:#fff!important;
+  font-size:14px!important;
+  line-height:20px!important;
+  font-weight:600!important;
+}
+body.home-page .header-cta:hover{
+  background:var(--home-blue-hover)!important;
+  border-color:var(--home-blue-hover)!important;
+}
+
+/* Carbon action colours: Blue 60 primary, Blue 70 hover, Blue 80 active. */
+body.home-page :is(a,button).button-primary,
+body.home-page .hero-actions .button-primary,
+body.home-page .free-review .button-primary,
+body.home-page .closing .button-primary{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:8px!important;
+  min-height:48px!important;
+  padding:0 20px!important;
+  background:var(--home-blue)!important;
+  color:#fff!important;
+  border:1px solid var(--home-blue)!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  text-shadow:none!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:14px!important;
+  line-height:20px!important;
+  font-weight:600!important;
+  text-decoration:none!important;
+  transition:background-color .15s ease,border-color .15s ease!important;
+}
+body.home-page :is(a,button).button-primary:hover,
+body.home-page .hero-actions .button-primary:hover,
+body.home-page .free-review .button-primary:hover,
+body.home-page .closing .button-primary:hover{
+  background:var(--home-blue-hover)!important;
+  border-color:var(--home-blue-hover)!important;
+  color:#fff!important;
+}
+body.home-page :is(a,button).button-primary:active,
+body.home-page .hero-actions .button-primary:active,
+body.home-page .free-review .button-primary:active,
+body.home-page .closing .button-primary:active{
+  background:var(--home-blue-active)!important;
+  border-color:var(--home-blue-active)!important;
+}
+body.home-page :is(a,button):focus-visible{
+  outline:2px solid var(--home-blue)!important;
+  outline-offset:3px!important;
+}
+body.home-page :is(.hero-actions .text-link,.work-heading .text-link,.card-link,.tools-footer a,.guides-footer a){
+  color:var(--home-blue)!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:14px!important;
+  line-height:20px!important;
+  font-weight:600!important;
+  text-decoration:none!important;
+  text-underline-offset:4px!important;
+}
+body.home-page :is(.hero-actions .text-link,.work-heading .text-link,.card-link,.tools-footer a,.guides-footer a):hover{
+  color:var(--home-blue-hover)!important;
+  text-decoration:underline!important;
+}
+
+/* Hero proportions and type: clear, calm, editorial, never over-tight. */
+body.home-page .hero{
+  width:min(var(--home-max),calc(100% - (var(--home-gutter) * 2)))!important;
+  max-width:var(--home-max)!important;
+  min-height:0!important;
+  margin:0 auto!important;
+  padding:80px 0 72px!important;
+  display:grid!important;
+  grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr)!important;
+  align-items:center!important;
+  gap:64px!important;
+  background:#fff!important;
+  border:0!important;
+  border-bottom:1px solid var(--home-line)!important;
+}
+body.home-page .hero-copy{max-width:650px!important}
+body.home-page .hero .eyebrow,
+body.home-page .section-intro .eyebrow,
+body.home-page .comparison-heading .eyebrow{
+  margin:0 0 24px!important;
+  color:#525252!important;
+  font:500 12px/16px "IBM Plex Mono",monospace!important;
+  letter-spacing:.04em!important;
+}
+body.home-page .hero h1{
+  max-width:680px!important;
+  margin:0!important;
+  color:#161616!important;
+  font:300 clamp(48px,4.7vw,64px)/1.15 "IBM Plex Sans",Arial,sans-serif!important;
+  letter-spacing:-.025em!important;
+  text-wrap:balance!important;
+}
+body.home-page .hero h1 span{
+  display:inline!important;
+  margin:0!important;
+  color:var(--home-blue)!important;
+  -webkit-text-fill-color:var(--home-blue)!important;
+  font-weight:300!important;
+  letter-spacing:-.025em!important;
+}
+body.home-page .hero-lede{
+  max-width:590px!important;
+  margin:24px 0 0!important;
+  color:#393939!important;
+  font:400 18px/28px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page .hero-actions{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  align-items:center!important;
+  gap:16px 24px!important;
+  margin:32px 0 0!important;
+}
+body.home-page .hero-proofline{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  gap:8px 24px!important;
+  margin:32px 0 0!important;
+  padding:20px 0 0!important;
+  border-top:1px solid var(--home-line)!important;
+}
+body.home-page .hero-proofline span{
+  color:#525252!important;
+  font:400 13px/20px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page .hero-media{min-width:0!important;width:100%!important}
+body.home-page .video-frame{
+  width:100%!important;
+  aspect-ratio:4/3!important;
+  overflow:hidden!important;
+  background:#f4f4f4!important;
+  border:1px solid #c6c6c6!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+body.home-page .workflow-video{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important}
+body.home-page .hero-signature{
+  display:flex!important;
+  align-items:center!important;
+  gap:16px!important;
+  margin:16px 0 0!important;
+  padding:16px 0 0!important;
+  border:0!important;
+  border-top:1px solid var(--home-line)!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+body.home-page .hero-signature img{width:56px!important;height:56px!important;object-fit:cover!important;border-radius:0!important}
+body.home-page .hero-signature strong{color:#161616!important;font:600 16px/24px "IBM Plex Sans",Arial,sans-serif!important}
+body.home-page .hero-signature span{color:#525252!important;font:400 13px/20px "IBM Plex Sans",Arial,sans-serif!important}
+body.home-page .hero-signature small{color:#6f6f6f!important;font:400 12px/18px "IBM Plex Sans",Arial,sans-serif!important}
+
+/* One 8px-based vertical rhythm across every homepage section. */
+body.home-page :is(.evidence,.audience,.free-review,.testimonial-section,.engagements-section,.free-tools-section,.faq-section){
+  padding-top:80px!important;
+  padding-bottom:80px!important;
+  border-top:1px solid var(--home-line)!important;
+  border-bottom:1px solid var(--home-line)!important;
+}
+body.home-page :is(.problems,.selected-work,.comparison-section,.guides-section){
+  padding-top:80px!important;
+  padding-bottom:80px!important;
+}
+body.home-page .brand-trust-strip{
+  padding:32px 0!important;
+  background:#fff!important;
+  border-top:1px solid var(--home-line)!important;
+  border-bottom:1px solid var(--home-line)!important;
+}
+body.home-page .section-band{background:#f4f4f4!important}
+body.home-page :is(.hero,.problems,.selected-work,.comparison-section,.guides-section){background:#fff!important}
+body.home-page .section-intro{max-width:760px!important}
+body.home-page :is(.section-intro h2,.work-heading h2,.testimonial-heading h2,.comparison-heading h2,.closing h2){
+  max-width:780px!important;
+  margin:0!important;
+  color:#161616!important;
+  font:300 clamp(36px,3.1vw,44px)/1.2 "IBM Plex Sans",Arial,sans-serif!important;
+  letter-spacing:-.02em!important;
+  text-wrap:balance!important;
+}
+body.home-page .section-lede,
+body.home-page .comparison-heading .section-lede{
+  max-width:680px!important;
+  margin:16px 0 0!important;
+  color:#525252!important;
+  font:400 16px/24px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page :is(.audience-grid,.problem-grid,.work-grid,.testimonial-grid,.engagement-grid,.free-tools-grid,.guides-grid){
+  margin-top:32px!important;
+  gap:0!important;
+}
+body.home-page :is(.audience-grid,.problem-grid,.work-grid){
+  border-top:1px solid #c6c6c6!important;
+  border-left:1px solid #c6c6c6!important;
+}
+body.home-page :is(.audience-card,.problem-grid>a,.work-card,.testimonial-card,.engagement-card,.free-tool-card,.guides-grid>a){
+  min-width:0!important;
+  padding:28px!important;
+  background:#fff!important;
+  border:0!important;
+  border-right:1px solid #c6c6c6!important;
+  border-bottom:1px solid #c6c6c6!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  transform:none!important;
+}
+body.home-page :is(.audience-card,.problem-grid>a,.work-card,.testimonial-card,.engagement-card,.free-tool-card,.guides-grid>a):hover{
+  background:#edf5ff!important;
+  border-color:#c6c6c6!important;
+  box-shadow:none!important;
+  transform:none!important;
+}
+body.home-page :is(.audience-card h3,.problem-grid h3,.work-card h3,.testimonial-card h3,.engagement-card h3,.free-tool-card h3,.guides-grid h3){
+  margin:16px 0 12px!important;
+  color:#161616!important;
+  font:400 22px/28px "IBM Plex Sans",Arial,sans-serif!important;
+  letter-spacing:-.01em!important;
+}
+body.home-page :is(.audience-card p,.problem-grid p,.work-card p,.testimonial-card blockquote,.engagement-card p,.engagement-card li,.free-tool-card p,.guides-grid p){
+  color:#525252!important;
+  font:400 15px/24px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page :is(.card-number,.work-index,.problem-grid>a>span,.engagement-index,.testimonial-service,.free-tool-card>span,.guides-grid>a>span){
+  color:#525252!important;
+  font:500 11px/16px "IBM Plex Mono",monospace!important;
+  letter-spacing:.035em!important;
+}
+body.home-page .audience-card{min-height:232px!important}
+body.home-page .problem-grid>a{min-height:220px!important}
+body.home-page .work-card{min-height:330px!important}
+body.home-page .work-card .work-proof{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  gap:12px 24px!important;
+  margin-top:20px!important;
+  padding:16px 0!important;
+  border-top:1px solid var(--home-line)!important;
+  border-bottom:1px solid var(--home-line)!important;
+}
+body.home-page .work-proof span{color:#525252!important;font-size:12px!important;line-height:18px!important}
+body.home-page .work-proof strong{display:block!important;color:#161616!important;font:500 22px/28px "IBM Plex Sans",Arial,sans-serif!important}
+body.home-page :is(.audience-card .card-link,.problem-grid b,.work-card>b,.free-tool-card>b,.guides-grid>b){
+  display:block!important;
+  margin-top:20px!important;
+  color:var(--home-blue)!important;
+  font:600 14px/20px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page .evidence-inner{
+  display:grid!important;
+  grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)!important;
+  align-items:start!important;
+  gap:32px 64px!important;
+}
+body.home-page .metrics{
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:1px!important;
+  margin:0!important;
+  background:#c6c6c6!important;
+  border:1px solid #c6c6c6!important;
+}
+body.home-page .metrics>div{
+  min-width:0!important;
+  min-height:128px!important;
+  padding:20px!important;
+  background:#fff!important;
+}
+body.home-page .metrics strong{
+  color:var(--home-blue)!important;
+  font:300 40px/48px "IBM Plex Sans",Arial,sans-serif!important;
+  letter-spacing:-.02em!important;
+}
+body.home-page .metrics span{color:#525252!important;font:400 13px/20px "IBM Plex Sans",Arial,sans-serif!important}
+body.home-page .evidence-note{grid-column:1/-1!important;margin:0!important;padding-top:16px!important;border-top:1px solid var(--home-line)!important}
+
+/* Purpose-built panels: consistent surfaces, borders and internal spacing. */
+body.home-page .free-review-inner{
+  display:grid!important;
+  grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr)!important;
+  align-items:center!important;
+  gap:48px!important;
+}
+body.home-page .free-review-copy h2{
+  margin:0!important;color:#161616!important;
+  font:300 clamp(34px,3vw,42px)/1.2 "IBM Plex Sans",Arial,sans-serif!important;
+  letter-spacing:-.02em!important;
+}
+body.home-page .free-review-copy>p:not(.eyebrow){max-width:620px!important;color:#525252!important;font-size:16px!important;line-height:24px!important}
+body.home-page .free-review-points{
+  padding:24px!important;
+  background:#fff!important;
+  border:1px solid #c6c6c6!important;
+  border-left:3px solid var(--home-blue)!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+body.home-page .free-review-points>div{display:flex!important;gap:16px!important;padding:12px 0!important;border-bottom:1px solid var(--home-line)!important}
+body.home-page .free-review-points strong{color:var(--home-blue)!important;font:500 12px/20px "IBM Plex Mono",monospace!important}
+body.home-page .free-review-points span{color:#393939!important;font:400 14px/20px "IBM Plex Sans",Arial,sans-serif!important}
+body.home-page .free-review-points p{margin:16px 0 0!important;color:#525252!important;font-size:13px!important;line-height:20px!important}
+body.home-page .testimonial-inner{display:grid!important;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr)!important;gap:48px!important;align-items:start!important}
+body.home-page .testimonial-heading h2{font-size:36px!important}
+body.home-page .testimonial-heading>p:last-child{color:#525252!important;font-size:16px!important;line-height:24px!important}
+body.home-page .testimonial-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important}
+body.home-page .testimonial-card{min-height:220px!important}
+body.home-page .testimonial-card blockquote{margin:0!important}
+body.home-page .engagement-card{display:flex!important;flex-direction:column!important;min-height:440px!important}
+body.home-page .engagement-card.engagement-featured{border-top:3px solid var(--home-blue)!important}
+body.home-page .engagement-card ul{padding-left:18px!important;margin:16px 0!important}
+body.home-page .engagement-card li{margin:0 0 8px!important}
+body.home-page .engagement-output{margin-top:auto!important;padding:16px 0!important;border-top:1px solid var(--home-line)!important}
+body.home-page .engagement-output strong{display:block!important;color:#161616!important;font-size:13px!important}
+body.home-page .engagement-output span{color:#525252!important;font-size:13px!important;line-height:20px!important}
+body.home-page .engagement-card>a{margin-top:16px!important;color:var(--home-blue)!important;font-size:14px!important;font-weight:600!important}
+body.home-page .engagement-note,.comparison-note{margin:20px 0 0!important;color:#6f6f6f!important;font-size:13px!important;line-height:20px!important}
+body.home-page .comparison-table{
+  margin-top:32px!important;
+  border:1px solid #c6c6c6!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  background:#fff!important;
+}
+body.home-page .comparison-row{display:grid!important;grid-template-columns:1.05fr 1fr 1fr 1.15fr!important}
+body.home-page .comparison-row>span,
+body.home-page .comparison-row>strong{
+  padding:16px!important;
+  border-right:1px solid var(--home-line)!important;
+  border-bottom:1px solid var(--home-line)!important;
+  color:#525252!important;
+  font:400 14px/21px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page .comparison-row>strong{color:#161616!important;font-weight:600!important}
+body.home-page .comparison-row.comparison-head{background:#e0e0e0!important}
+body.home-page .comparison-row.comparison-head>span{color:#161616!important;font-weight:600!important}
+body.home-page .tools-footer,.guides-footer{display:flex!important;justify-content:space-between!important;gap:16px!important;margin-top:24px!important;padding-top:16px!important;border-top:1px solid var(--home-line)!important}
+body.home-page .tools-footer span{color:#525252!important;font-size:14px!important}
+body.home-page .faq-inner{display:grid!important;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr)!important;gap:48px!important;align-items:start!important}
+body.home-page .faq-list details{padding:18px 0!important;border:0!important;border-bottom:1px solid #c6c6c6!important;background:transparent!important}
+body.home-page .faq-list summary{color:#161616!important;font:500 16px/24px "IBM Plex Sans",Arial,sans-serif!important}
+body.home-page .faq-list details p{max-width:720px!important;margin:12px 32px 0 0!important;color:#525252!important;font:400 14px/22px "IBM Plex Sans",Arial,sans-serif!important}
+body.home-page .closing{padding:80px 0!important;background:#001d6c!important;color:#fff!important}
+body.home-page .closing-inner{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:48px!important}
+body.home-page .closing h2{color:#fff!important}
+body.home-page .closing p:not(.eyebrow){max-width:640px!important;color:#d0e2ff!important;font-size:16px!important;line-height:24px!important}
+body.home-page .closing .button-primary{flex-shrink:0!important;background:#fff!important;color:#001d6c!important;border-color:#fff!important}
+body.home-page .closing .button-primary:hover{background:#d0e2ff!important;border-color:#d0e2ff!important;color:#001d6c!important}
+body.home-page .site-footer{padding:32px 0!important;background:#fff!important;border-top:1px solid var(--home-line)!important}
+body.home-page .footer-inner{width:min(var(--home-max),calc(100% - (var(--home-gutter) * 2)))!important;margin:auto!important}
+
+/* Responsive grid collapse follows the same spacing and type hierarchy. */
+@media(max-width:1100px){
+  body.home-page .hero{gap:40px!important}
+  body.home-page .primary-nav{gap:10px!important}
+  body.home-page .primary-nav a{font-size:13px!important}
+  body.home-page .header-cta{padding-inline:12px!important;font-size:12px!important}
+  body.home-page .metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  body.home-page .testimonial-inner,body.home-page .faq-inner{grid-template-columns:1fr!important;gap:28px!important}
+  body.home-page .testimonial-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media(max-width:900px){
+  body.home-page :is(.header-inner,.section-wrap,.evidence-inner,.testimonial-inner){width:calc(100% - 48px)!important}
+  body.home-page .hero{grid-template-columns:1fr 1fr!important;gap:28px!important;padding:64px 0!important}
+  body.home-page .hero h1{font-size:clamp(42px,5vw,54px)!important}
+  body.home-page .hero-lede{font-size:17px!important;line-height:26px!important}
+  body.home-page .primary-nav{display:none!important}
+  body.home-page .menu-toggle{display:flex!important}
+  body.home-page .header-cta{margin-left:auto!important}
+  body.home-page .problem-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  body.home-page .testimonial-grid{grid-template-columns:1fr!important}
+}
+@media(max-width:680px){
+  body.home-page{--home-gutter:20px}
+  body.home-page :is(.header-inner,.section-wrap,.evidence-inner,.testimonial-inner){width:calc(100% - 40px)!important}
+  body.home-page .header-inner{min-height:64px!important;gap:8px!important}
+  body.home-page .site-header{min-height:64px!important}
+  body.home-page .brand-logo{max-width:150px!important;max-height:32px!important}
+  body.home-page .header-cta{min-height:40px!important;padding:0 10px!important;font-size:12px!important}
+  body.home-page .hero{width:calc(100% - 40px)!important;grid-template-columns:1fr!important;gap:32px!important;padding:48px 0!important}
+  body.home-page .hero h1{font-size:clamp(40px,10vw,50px)!important;line-height:1.16!important}
+  body.home-page .hero-lede{font-size:17px!important;line-height:25px!important}
+  body.home-page .hero-actions{align-items:stretch!important;flex-direction:column!important;gap:16px!important}
+  body.home-page .hero-actions .button-primary{width:100%!important;text-align:center!important}
+  body.home-page :is(.evidence,.audience,.free-review,.testimonial-section,.engagements-section,.free-tools-section,.faq-section){padding:56px 0!important}
+  body.home-page :is(.problems,.selected-work,.comparison-section,.guides-section){padding:56px 0!important}
+  body.home-page :is(.section-intro h2,.work-heading h2,.testimonial-heading h2,.comparison-heading h2,.closing h2){font-size:32px!important;line-height:40px!important}
+  body.home-page :is(.audience-grid,.problem-grid,.work-grid,.testimonial-grid,.engagement-grid,.free-tools-grid,.guides-grid){grid-template-columns:1fr!important}
+  body.home-page :is(.audience-card,.problem-grid>a,.work-card,.testimonial-card,.engagement-card,.free-tool-card,.guides-grid>a){min-height:0!important;padding:24px!important}
+  body.home-page .metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  body.home-page .evidence-inner,body.home-page .free-review-inner{grid-template-columns:1fr!important;gap:24px!important}
+  body.home-page .comparison-table{overflow-x:auto!important}
+  body.home-page .comparison-row{min-width:680px!important}
+  body.home-page .closing{padding:56px 0!important}
+  body.home-page .closing-inner{align-items:flex-start!important;flex-direction:column!important;gap:24px!important}
+  body.home-page .closing .button-primary{width:100%!important}
+  body.home-page .tools-footer,body.home-page .guides-footer{align-items:flex-start!important;flex-direction:column!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page *,body.home-page *::before,body.home-page *::after{transition:none!important;animation:none!important}
+}
