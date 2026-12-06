@@ -14383,3 +14383,9 @@ body.home-page .hero-proofline span{
   }
   body.home-page .hero-proofline span{white-space:nowrap!important}
 }
+
+
+/* HOMEPAGE VIDEO CONTROL — compact accessible symbol button */
+body.home-page .hero-video-toggle{width:36px;height:36px;min-width:36px;min-height:36px;padding:0;display:inline-flex;align-items:center;justify-content:center;font:600 17px/1 "IBM Plex Sans",Arial,sans-serif;letter-spacing:0;border-radius:2px}
+body.home-page .hero-video-toggle:hover{background:#f4f4f4}
+body.home-page .hero-video-toggle:focus-visible{outline:2px solid #0f62fe;outline-offset:3px}
