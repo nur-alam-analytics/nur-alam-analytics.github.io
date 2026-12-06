@@ -3387,37 +3387,9 @@ body.home-page{
   color:var(--home-ink)!important;
   font-family:"IBM Plex Sans",Arial,sans-serif!important;
 }
-body.home-page .site-header{
-  background:#fff!important;
-  border-bottom:1px solid #e0e0e0!important;
-  box-shadow:none!important;
-  backdrop-filter:none!important;
-}
 body.home-page .header-inner{
   width:min(var(--home-content-width),calc(100% - 64px))!important;
   min-height:72px!important;
-}
-body.home-page .primary-nav a{
-  color:#393939!important;
-  font-size:14px!important;
-  font-weight:500!important;
-  letter-spacing:0!important;
-}
-body.home-page .primary-nav a:hover,
-body.home-page .primary-nav a[aria-current="page"]{
-  color:#0f62fe!important;
-}
-body.home-page .header-cta{
-  min-height:44px!important;
-  padding:0 16px!important;
-  background:#0f62fe!important;
-  border:1px solid #0f62fe!important;
-  color:#fff!important;
-  font-size:14px!important;
-}
-body.home-page .header-cta:hover{
-  background:#0043ce!important;
-  border-color:#0043ce!important;
 }
 
 /* Leadspace: oversized editorial headline, clear two-column grid. */
@@ -3812,20 +3784,11 @@ body.home-page .hero-lede{
   line-height:28px!important;
   font-weight:400!important;
   letter-spacing:0!important;
-}
-body.home-page .hero-actions :is(.button-primary,.text-link),
-body.home-page .header-cta{
+}body.home-page .hero-actions :is(.button-primary,.text-link){
   font-family:"IBM Plex Sans",Arial,sans-serif!important;
   font-size:14px!important;
   line-height:20px!important;
   font-weight:600!important;
-  letter-spacing:0!important;
-}
-body.home-page .primary-nav a{
-  font-family:"IBM Plex Sans",Arial,sans-serif!important;
-  font-size:14px!important;
-  line-height:20px!important;
-  font-weight:500!important;
   letter-spacing:0!important;
 }
 body.home-page :is(.section-intro h2,.work-heading h2,.closing h2,section h2){
@@ -3878,12 +3841,7 @@ body.home-page .hero-signature strong{
   line-height:24px!important;
   font-weight:600!important;
   letter-spacing:0!important;
-}
-body.home-page .hero-signature small,
-body.home-page .media-caption,
-body.home-page .footer-inner p,
-body.home-page .footer-links a,
-body.home-page .footer-inner small{
+}body.home-page .hero-signature small, body.home-page .media-caption{
   font-family:"IBM Plex Sans",Arial,sans-serif!important;
   font-size:12px!important;
   line-height:18px!important;
@@ -3946,58 +3904,11 @@ body.home-page :is(.header-inner,.section-wrap,.evidence-inner,.testimonial-inne
   margin-left:auto!important;
   margin-right:auto!important;
 }
-body.home-page .site-header{
-  position:sticky!important;
-  top:0!important;
-  z-index:50!important;
-  min-height:72px!important;
-  background:#fff!important;
-  border:0!important;
-  border-bottom:1px solid var(--home-line)!important;
-  box-shadow:none!important;
-  backdrop-filter:none!important;
-}
 body.home-page .header-inner{
   min-height:72px!important;
   gap:24px!important;
 }
 body.home-page .brand-logo{display:block!important;max-height:38px!important;width:auto!important}
-body.home-page .primary-nav{
-  gap:clamp(12px,1.25vw,20px)!important;
-}
-body.home-page .primary-nav a{
-  min-height:72px!important;
-  display:inline-flex!important;
-  align-items:center!important;
-  padding:0 0 2px!important;
-  border:0!important;
-  border-bottom:2px solid transparent!important;
-  color:#393939!important;
-  font-size:14px!important;
-  line-height:20px!important;
-  font-weight:500!important;
-}
-body.home-page .primary-nav a:hover,
-body.home-page .primary-nav a.active,
-body.home-page .primary-nav a[aria-current="page"]{
-  color:var(--home-blue)!important;
-  border-bottom-color:var(--home-blue)!important;
-}
-body.home-page .header-cta{
-  min-height:48px!important;
-  padding:0 16px!important;
-  background:var(--home-blue)!important;
-  border:1px solid var(--home-blue)!important;
-  border-radius:0!important;
-  color:#fff!important;
-  font-size:14px!important;
-  line-height:20px!important;
-  font-weight:600!important;
-}
-body.home-page .header-cta:hover{
-  background:var(--home-blue-hover)!important;
-  border-color:var(--home-blue-hover)!important;
-}
 
 /* Carbon action colours: Blue 60 primary, Blue 70 hover, Blue 80 active. */
 body.home-page :is(a,button).button-primary,
@@ -4342,15 +4253,10 @@ body.home-page .closing h2{color:#fff!important}
 body.home-page .closing p:not(.eyebrow){max-width:640px!important;color:#d0e2ff!important;font-size:16px!important;line-height:24px!important}
 body.home-page .closing .button-primary{flex-shrink:0!important;background:#fff!important;color:#001d6c!important;border-color:#fff!important}
 body.home-page .closing .button-primary:hover{background:#d0e2ff!important;border-color:#d0e2ff!important;color:#001d6c!important}
-body.home-page .site-footer{padding:32px 0!important;background:#fff!important;border-top:1px solid var(--home-line)!important}
-body.home-page .footer-inner{width:min(var(--home-max),calc(100% - (var(--home-gutter) * 2)))!important;margin:auto!important}
 
 /* Responsive grid collapse follows the same spacing and type hierarchy. */
 @media(max-width:1100px){
   body.home-page .hero{gap:40px!important}
-  body.home-page .primary-nav{gap:10px!important}
-  body.home-page .primary-nav a{font-size:13px!important}
-  body.home-page .header-cta{padding-inline:12px!important;font-size:12px!important}
   body.home-page .metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important}
   body.home-page .testimonial-inner,body.home-page .faq-inner{grid-template-columns:1fr!important;gap:28px!important}
   body.home-page .testimonial-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
@@ -4360,10 +4266,6 @@ body.home-page .footer-inner{width:min(var(--home-max),calc(100% - (var(--home-g
   body.home-page .hero{grid-template-columns:1fr 1fr!important;gap:28px!important;padding:64px 0!important}
   body.home-page .hero h1{font-size:clamp(42px,5vw,54px)!important}
   body.home-page .hero-lede{font-size:17px!important;line-height:26px!important}
-  body.home-page .primary-nav{display:none!important}
-  body.home-page .primary-nav.is-open{display:flex!important}
-  body.home-page .menu-toggle{display:flex!important}
-  body.home-page .header-cta{margin-left:auto!important}
   body.home-page .problem-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
   body.home-page .testimonial-grid{grid-template-columns:1fr!important}
 }
@@ -4371,9 +4273,7 @@ body.home-page .footer-inner{width:min(var(--home-max),calc(100% - (var(--home-g
   body.home-page{--home-gutter:20px}
   body.home-page :is(.header-inner,.section-wrap,.evidence-inner,.testimonial-inner){width:calc(100% - 40px)!important}
   body.home-page .header-inner{min-height:64px!important;gap:8px!important}
-  body.home-page .site-header{min-height:64px!important}
   body.home-page .brand-logo{max-width:150px!important;max-height:32px!important}
-  body.home-page .header-cta{min-height:40px!important;padding:0 10px!important;font-size:12px!important}
   body.home-page .hero{width:calc(100% - 40px)!important;grid-template-columns:1fr!important;gap:32px!important;padding:48px 0!important}
   body.home-page .hero h1{font-size:clamp(40px,10vw,50px)!important;line-height:1.16!important}
   body.home-page .hero-lede{font-size:17px!important;line-height:25px!important}
@@ -4483,37 +4383,7 @@ body.home-page .footer-inner{width:min(var(--home-max),calc(100% - (var(--home-g
   .site-header .wordmark img.brand-logo{width:148px!important;max-width:148px!important;max-height:42px!important}
   .site-header .header-cta{min-height:40px!important;padding:0 10px!important;font-size:11px!important}
 }
-
-
-/* HOMEPAGE BRAND CONSISTENCY — keep the same visible logo in header and footer. */
-body.home-page footer.site-footer .footer-inner>.wordmark{
-  display:inline-flex!important;
-  align-items:center!important;
-  flex:0 0 auto!important;
-  width:190px!important;
-  min-width:190px!important;
-  color:#161616!important;
-  font-size:0!important;
-  line-height:0!important;
-  text-decoration:none!important;
-}
-body.home-page footer.site-footer .footer-inner>.wordmark img.footer-brand-logo{
-  display:block!important;
-  width:190px!important;
-  max-width:100%!important;
-  height:auto!important;
-  max-height:52px!important;
-  object-fit:contain!important;
-  opacity:1!important;
-  visibility:visible!important;
-}
 @media(max-width:700px){
-  body.home-page footer.site-footer .footer-inner>.wordmark,
-  body.home-page footer.site-footer .footer-inner>.wordmark img.footer-brand-logo{
-    width:170px!important;
-    min-width:170px!important;
-    max-width:170px!important;
-  }
 }
 
 
@@ -4527,68 +4397,6 @@ body.home-page .brand-context-note{
 }
 @media(max-width:700px){
   body.home-page .brand-context-note{width:calc(100% - 40px)!important;text-align:left!important}
-}
-
-
-/* HOMEPAGE REFINEMENT — IBM-inspired grid, logo visibility and profile hierarchy.
-   Built on IBM's essential, engineered layout principles and 8px spatial rhythm. */
-body.home-page .site-header{
-  position:relative!important;
-  min-height:80px!important;
-  background:#fff!important;
-  border-bottom:1px solid #e0e0e0!important;
-}
-body.home-page .site-header .header-inner{
-  width:min(1600px,calc(100% - 96px))!important;
-  min-height:80px!important;
-  margin-inline:auto!important;
-  display:grid!important;
-  grid-template-columns:220px minmax(0,1fr) auto!important;
-  align-items:center!important;
-  column-gap:32px!important;
-}
-body.home-page .site-header .wordmark{
-  display:flex!important;
-  visibility:visible!important;
-  opacity:1!important;
-  width:220px!important;
-  min-width:220px!important;
-  max-width:220px!important;
-  height:60px!important;
-  align-items:center!important;
-  justify-content:flex-start!important;
-  overflow:visible!important;
-}
-body.home-page .site-header .wordmark img.brand-logo{
-  display:block!important;
-  visibility:visible!important;
-  opacity:1!important;
-  width:220px!important;
-  min-width:220px!important;
-  max-width:220px!important;
-  height:auto!important;
-  max-height:60px!important;
-  object-fit:contain!important;
-}
-body.home-page .site-header .primary-nav{
-  display:flex!important;
-  min-width:0!important;
-  width:100%!important;
-  justify-content:center!important;
-  align-items:center!important;
-  gap:clamp(12px,1.15vw,22px)!important;
-}
-body.home-page .site-header .primary-nav>a{
-  min-height:80px!important;
-  padding:0 1px!important;
-  font:500 14px/20px "IBM Plex Sans",Arial,sans-serif!important;
-  white-space:nowrap!important;
-}
-body.home-page .site-header .header-cta{
-  min-height:48px!important;
-  padding:0 18px!important;
-  white-space:nowrap!important;
-  font:600 14px/20px "IBM Plex Sans",Arial,sans-serif!important;
 }
 body.home-page .hero{
   width:min(1600px,calc(100% - 96px))!important;
@@ -4709,25 +4517,9 @@ body.home-page .hero-signature small{
   font:400 12px/18px "IBM Plex Sans",Arial,sans-serif!important;
 }
 @media(max-width:1400px){
-  body.home-page .site-header .header-inner{width:calc(100% - 64px)!important;grid-template-columns:190px minmax(0,1fr) auto!important;column-gap:20px!important}
-  body.home-page .site-header .wordmark,
-  body.home-page .site-header .wordmark img.brand-logo{width:190px!important;min-width:190px!important;max-width:190px!important}
-  body.home-page .site-header .primary-nav{gap:12px!important}
-  body.home-page .site-header .primary-nav>a{font-size:13px!important}
-  body.home-page .site-header .header-cta{padding-inline:14px!important;font-size:13px!important}
   body.home-page .hero{width:calc(100% - 64px)!important;column-gap:40px!important}
 }
 @media(max-width:1120px){
-  body.home-page .site-header .header-inner{display:flex!important;justify-content:space-between!important;width:calc(100% - 48px)!important}
-  body.home-page .site-header .primary-nav{display:none!important}
-  body.home-page .site-header .menu-toggle{display:flex!important}
-  body.home-page .site-header .primary-nav.is-open{
-    display:flex!important;position:absolute!important;top:100%!important;left:0!important;right:0!important;
-    z-index:1001!important;flex-direction:column!important;align-items:stretch!important;gap:0!important;
-    padding:12px 20px 20px!important;background:#fff!important;border:1px solid #e0e0e0!important;
-    box-shadow:0 12px 20px rgba(0,0,0,.08)!important
-  }
-  body.home-page .site-header .primary-nav.is-open>a{width:100%!important;min-height:46px!important;justify-content:flex-start!important;padding:10px 8px!important;border-bottom:1px solid #e0e0e0!important}
 }
 @media(max-width:900px){
   body.home-page .hero{grid-template-columns:1fr!important;width:calc(100% - 48px)!important;row-gap:36px!important;padding:56px 0!important}
@@ -4735,11 +4527,6 @@ body.home-page .hero-signature small{
   body.home-page .hero-media{max-width:760px!important}
 }
 @media(max-width:600px){
-  body.home-page .site-header .header-inner{width:calc(100% - 32px)!important;min-height:68px!important;gap:10px!important}
-  body.home-page .site-header{min-height:68px!important}
-  body.home-page .site-header .wordmark,
-  body.home-page .site-header .wordmark img.brand-logo{width:156px!important;min-width:156px!important;max-width:156px!important;max-height:44px!important}
-  body.home-page .site-header .header-cta{min-height:40px!important;padding:0 9px!important;font-size:11px!important}
   body.home-page .hero{width:calc(100% - 40px)!important;padding:44px 0!important}
   body.home-page .hero h1{font-size:clamp(40px,10vw,48px)!important;line-height:1.12!important}
   body.home-page .hero-lede{font-size:16px!important;line-height:25px!important}
@@ -4926,11 +4713,6 @@ body.home-page .faq-list{
 body.home-page .closing{
   padding-block:var(--home-section-space)!important;
 }
-body.home-page .site-footer .footer-inner{
-  width:min(var(--home-content-width),calc(100% - (var(--home-gutter) * 2)))!important;
-  max-width:var(--home-content-width)!important;
-  margin-inline:auto!important;
-}
 @media(max-width:900px){
   body.home-page .section-band{padding-block:64px!important}
   body.home-page .section-intro{margin-bottom:32px!important}
@@ -4960,17 +4742,6 @@ body.home-page .site-footer .footer-inner{
   body.home-page .metrics>div{padding:16px!important}
   body.home-page .comparison-row{padding:14px 12px!important;gap:12px!important}
 }
-
-
-/* HOMEPAGE CTA refinement — concise copy and compact Carbon-style controls. */
-body.home-page .site-header .header-cta{
-  min-height:40px!important;
-  height:40px!important;
-  padding:0 14px!important;
-  gap:7px!important;
-  font:600 13px/18px "IBM Plex Sans",Arial,sans-serif!important;
-  letter-spacing:0!important;
-}
 body.home-page .hero-actions .button-primary,
 body.home-page .closing .button-primary,
 body.home-page a.button-primary{
@@ -4986,9 +4757,6 @@ body.home-page a.button-primary{
   white-space:nowrap!important;
 }
 @media(max-width:600px){
-  body.home-page .site-header .header-cta{
-    min-height:38px!important;height:38px!important;padding:0 10px!important;font-size:12px!important
-  }
   body.home-page .hero-actions .button-primary,
   body.home-page .closing .button-primary,
   body.home-page a.button-primary{
@@ -5008,20 +4776,7 @@ body.home-page .closing a.button-primary{
   line-height:18px!important;
   font-weight:600!important;
   white-space:nowrap!important;
-}
-body.home-page .site-header .header-cta{
-  min-height:38px!important;
-  height:38px!important;
-  padding:0 12px!important;
-  font-size:12px!important;
-}
-
-
-/* FINAL HOMEPAGE CTA NORMALISATION — same compact scale and wording at every placement. */
-body.home-page .site-header .header-cta,
-body.home-page a.button-primary,
-body.home-page .hero-actions>a.button-primary,
-body.home-page .closing a.button-primary{
+}body.home-page a.button-primary, body.home-page .hero-actions>a.button-primary, body.home-page .closing a.button-primary{
   display:inline-flex!important;
   align-items:center!important;
   justify-content:center!important;
@@ -5040,11 +4795,7 @@ body.home-page .closing a.button-primary{
   white-space:nowrap!important;
 }
 body.home-page .hero-actions{align-items:center!important}
-@media(max-width:680px){
-  body.home-page .site-header .header-cta,
-  body.home-page a.button-primary,
-  body.home-page .hero-actions>a.button-primary,
-  body.home-page .closing a.button-primary{
+@media(max-width:680px){body.home-page a.button-primary, body.home-page .hero-actions>a.button-primary, body.home-page .closing a.button-primary{
     min-height:40px!important;height:40px!important;padding:0 12px!important;font-size:13px!important
   }
   body.home-page .hero-actions{align-items:flex-start!important}
@@ -5261,11 +5012,6 @@ body.home-page .faq-list details p{
 body.home-page .brand-grid .brand-wordmark{
   color:#262626!important;
   font:600 15px/21px "IBM Plex Sans",Arial,sans-serif!important;
-}
-body.home-page .footer-inner p,
-body.home-page .footer-links a{
-  color:#525252!important;
-  font:400 13px/20px "IBM Plex Sans",Arial,sans-serif!important;
 }
 /* Keep all homepage cards still: only a restrained border-colour cue on hover. */
 body.home-page :is(.problem-grid>a,.work-card,.engagement-card,.free-tool-card){
