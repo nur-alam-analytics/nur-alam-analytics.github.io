@@ -3,7 +3,15 @@
 
   var reduceMotion = window.matchMedia &&
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reduceMotion || !("IntersectionObserver" in window)) return;
+  if (reduceMotion) {
+    // CSS cannot stop media playback; pause decorative autoplay video as well.
+    document.querySelectorAll("video[autoplay]").forEach(function (video) {
+      video.pause();
+    });
+    return;
+  }
+
+  if (!("IntersectionObserver" in window)) return;
 
   var root = document.documentElement;
   root.classList.add("motion-enabled");
