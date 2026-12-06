@@ -13811,3 +13811,16 @@ body.home-page footer.site-footer .footer-inner>.wordmark img.footer-brand-logo{
     max-width:170px!important;
   }
 }
+
+
+/* Homepage market-reference strip: separate examples from client endorsements. */
+body.home-page .brand-context-note{
+  width:min(1320px,calc(100% - 80px))!important;
+  margin:10px auto 0!important;
+  color:#6f6f6f!important;
+  font:400 12px/18px "IBM Plex Sans",Arial,sans-serif!important;
+  text-align:center!important;
+}
+@media(max-width:700px){
+  body.home-page .brand-context-note{width:calc(100% - 40px)!important;text-align:left!important}
+}
