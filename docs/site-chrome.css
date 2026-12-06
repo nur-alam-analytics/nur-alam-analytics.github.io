@@ -161,3 +161,39 @@
 .detail-back:hover{color:#002D9C!important;border-bottom-color:#002D9C}
 .detail-back:focus-visible{outline:2px solid #0F62FE!important;outline-offset:3px!important}
 @media(max-width:560px){.detail-back-wrap{width:calc(100% - 32px);padding-top:10px}}
+
+
+/* One shared footer treatment across the public site. */
+footer.site-footer,footer.contact-footer,footer.shell{
+ display:block!important;width:100%!important;margin:0!important;padding:44px 0 28px!important;
+ background:#161616!important;color:#FFFFFF!important;border:0!important;border-top:1px solid #393939!important;
+ font-family:"IBM Plex Sans",Arial,sans-serif!important;
+}
+footer.site-footer .footer-inner,footer.contact-footer .footer-inner,footer.shell .footer-inner{
+ width:min(1160px,calc(100% - 48px))!important;margin:0 auto!important;display:grid!important;
+ grid-template-columns:1fr!important;gap:15px!important;align-items:start!important;
+}
+footer.site-footer .wordmark,footer.contact-footer .wordmark,footer.shell .wordmark{
+ color:#FFFFFF!important;font-size:20px!important;font-weight:600!important;text-decoration:none!important;
+}
+footer.site-footer p,footer.contact-footer p,footer.shell p{
+ max-width:760px!important;margin:0!important;color:#C6C6C6!important;font-size:13px!important;line-height:1.75!important;
+}
+footer.site-footer .footer-links,footer.contact-footer .footer-links,footer.shell .footer-links{
+ display:flex!important;flex-wrap:wrap!important;gap:10px 22px!important;align-items:center!important;margin:0!important;
+}
+footer.site-footer .footer-links a,footer.contact-footer .footer-links a,footer.shell .footer-links a{
+ color:#F4F4F4!important;font-size:12px!important;font-weight:500!important;text-decoration:none!important;
+}
+footer.site-footer .footer-links a:hover,footer.contact-footer .footer-links a:hover,footer.shell .footer-links a:hover{
+ color:#78A9FF!important;text-decoration:underline!important;text-underline-offset:4px!important;
+}
+footer.site-footer small,footer.contact-footer small,footer.shell small{
+ display:block!important;padding-top:15px!important;border-top:1px solid #393939!important;color:#A8A8A8!important;
+ font-size:11px!important;line-height:1.6!important;
+}
+@media(max-width:560px){
+ footer.site-footer,footer.contact-footer,footer.shell{padding:34px 0 22px!important}
+ footer.site-footer .footer-inner,footer.contact-footer .footer-inner,footer.shell .footer-inner{width:calc(100% - 32px)!important;gap:13px!important}
+ footer.site-footer .footer-links,footer.contact-footer .footer-links,footer.shell .footer-links{gap:10px 16px!important}
+}
