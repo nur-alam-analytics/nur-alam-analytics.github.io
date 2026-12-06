@@ -1306,3 +1306,15 @@
     animation:none!important;filter:none!important;transform:none!important;
   }
 }
+
+/* Accessibility finish: readable helper text and form hints on white surfaces.
+   #8D8D8D is decorative-only here; small text uses Carbon Gray 70 for AA contrast. */
+.growth-chat-footnote,
+.growth-chat-optional,
+.growth-chat-lead-privacy,
+.growth-chat-form input::placeholder,
+.growth-chat-form textarea::placeholder,
+.growth-chat-lead-form input::placeholder,
+.growth-chat-lead-form textarea::placeholder{
+  color:#6F6F6F!important;
+}
