@@ -21,7 +21,7 @@ main#main-content > .hero h3 {
 main#main-content > .hero .eyebrow {
   color: #A6C8FF !important;
 }
-main#main-content > .hero > p {
+main#main-content > .hero p {
   color: #D0E2FF !important;
 }
 main#main-content > .hero .metrics {
@@ -129,4 +129,29 @@ footer .foot {
 }
 footer .foot a {
   color: #78A9FF !important;
+}
+
+/* Ensure nested hero copy also remains light on the dark hero surface.
+   Some case studies use .hero-layout > .hero-copy wrappers. */
+main#main-content > .hero .hero-copy p,
+main#main-content > .hero .hero-layout p {
+  color: #D0E2FF !important;
+}
+
+/* Other text panels and contact prompts use readable dark copy on light surfaces. */
+main#main-content .contact-reassurance,
+main#main-content .decision-translation,
+main#main-content .client-next-step {
+  color: #393939 !important;
+}
+main#main-content .section table,
+main#main-content .section th,
+main#main-content .section td {
+  color: #393939 !important;
+}
+main#main-content .section th {
+  background: #E0E0E0 !important;
+}
+main#main-content .section td {
+  background: #FFFFFF !important;
 }
