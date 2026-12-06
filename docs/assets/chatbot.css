@@ -60,12 +60,12 @@
   font:13px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;transition:border-color .2s ease,box-shadow .2s ease
 }
 .growth-chat-form textarea:focus{border-color:#8D8D8D;box-shadow:0 0 0 3px rgba(141,141,141,.12);outline:0}
-.growth-chat-form textarea::placeholder{color:#8D8D8D}
+.growth-chat-form textarea::placeholder{color:#525252}
 .growth-chat-send{display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;border:0;border-radius:14px;background:linear-gradient(145deg,#393939,#262626);color:#FFFFFF;cursor:pointer;box-shadow:0 5px 13px rgba(38,38,38,.16);transition:transform .18s ease,box-shadow .18s ease}
 .growth-chat-send:hover{transform:translateY(-2px);box-shadow:0 8px 17px rgba(38,38,38,.22)}
 .growth-chat-send:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
 .growth-chat-send svg{width:18px;height:18px}
-.growth-chat-footnote{padding:0 15px 12px;background:#FFFFFF;color:#8D8D8D;font-size:10px;line-height:1.45}
+.growth-chat-footnote{padding:0 15px 12px;background:#FFFFFF;color:#525252;font-size:10px;line-height:1.45}
 @media(max-width:600px){
   #growth-chat-launcher{right:15px;bottom:15px;gap:9px;padding:8px 14px 8px 8px;font-size:12px}
   .growth-chat-launcher-icon{flex-basis:36px;width:36px;height:36px}
@@ -179,7 +179,7 @@
 .growth-chat-form textarea:focus{
   border-color:#A8A8A8;box-shadow:0 0 0 3px rgba(168,168,168,.13)
 }
-.growth-chat-form textarea::placeholder{color:#8D8D8D}
+.growth-chat-form textarea::placeholder{color:#525252}
 .growth-chat-send{
   flex-basis:46px;width:46px;height:46px;border-radius:13px;
   background:linear-gradient(145deg,#393939,#262626);
@@ -187,7 +187,7 @@
 }
 .growth-chat-send:hover{transform:translateY(-1px);box-shadow:0 7px 15px rgba(38,38,38,.19)}
 .growth-chat-footnote{
-  padding:1px 16px 13px;background:#FFFFFF;color:#8D8D8D;
+  padding:1px 16px 13px;background:#FFFFFF;color:#525252;
   font-size:10px;line-height:1.5
 }
 @media(max-width:600px){
@@ -222,7 +222,7 @@
   outline:0;border-color:#A8A8A8;box-shadow:0 0 0 3px rgba(168,168,168,.12)
 }
 .growth-chat-lead-form textarea{resize:vertical;min-height:88px}
-.growth-chat-optional{color:#8D8D8D;font-weight:400}
+.growth-chat-optional{color:#525252;font-weight:400}
 .growth-chat-consent{display:flex;align-items:flex-start;gap:8px;color:#6F6F6F;font-size:10px;line-height:1.5}
 .growth-chat-consent input{flex:0 0 auto;margin:2px 0 0;accent-color:#393939}
 .growth-chat-lead-submit{
@@ -233,7 +233,7 @@
 }
 .growth-chat-lead-submit:hover{transform:translateY(-1px)}
 .growth-chat-lead-submit:disabled{opacity:.55;cursor:wait;transform:none}
-.growth-chat-lead-privacy{margin:0;color:#8D8D8D;font-size:9px;line-height:1.4;text-align:center}
+.growth-chat-lead-privacy{margin:0;color:#525252;font-size:9px;line-height:1.4;text-align:center}
 .growth-chat-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
 
 
