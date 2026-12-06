@@ -593,3 +593,26 @@ html body .toolkit-section .repo-card .repo-links a::after,
 html body .additional-copy>span{
   color:#525252!important;
 }
+
+
+/* Homepage hero safeguard: keep the primary landing hero on a light surface.
+   The dark Carbon hero treatment is reserved for explicitly dark CTA sections. */
+body#top main>.hero{
+  background:#FFFFFF!important;
+  color:#161616!important;
+  border-color:transparent!important;
+}
+body#top main>.hero h1,
+body#top main>.hero h2,
+body#top main>.hero h3{
+  color:#161616!important;
+}
+body#top main>.hero h1 span{
+  color:#0043CE!important;
+}
+body#top main>.hero p:not(.eyebrow){
+  color:#393939!important;
+}
+body#top main>.hero .eyebrow{
+  color:#525252!important;
+}
