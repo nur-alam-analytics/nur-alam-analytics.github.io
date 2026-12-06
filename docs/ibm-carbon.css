@@ -2884,10 +2884,7 @@ body:has(.archive-hero) .archive-decision>p{
 /* Hero specialisms: clear three-column eyebrow with a restrained entrance motion.
    Positioned directly above the headline so visitors understand the field before
    reading the proposition. The animation runs once and respects reduced motion. */
-@keyframes hero-specialism-in{
-  from{opacity:0;transform:translateY(8px)}
-  to{opacity:1;transform:translateY(0)}
-}
+
 
 
 
@@ -2895,14 +2892,8 @@ body:has(.archive-hero) .archive-decision>p{
 
 /* Coordinated hero entrance: trigger only when the existing reveal observer
    marks the hero visible. Motion is subtle, staggered, and disabled on request. */
-@keyframes hero-content-rise{
-  from{opacity:0;transform:translateY(12px)}
-  to{opacity:1;transform:translateY(0)}
-}
-@keyframes hero-visual-arrive{
-  from{opacity:.55;transform:translateY(10px) scale(.992)}
-  to{opacity:1;transform:translateY(0) scale(1)}
-}
+
+
 
 
 /* Restrained interaction feedback, without moving the page layout. */
@@ -2912,11 +2903,7 @@ body:has(.archive-hero) .archive-decision>p{
 
 
 /* Final specialisation-label animation: quiet, precise and limited to these three labels. */
-@keyframes specialism-label-enter{
-  0%{opacity:0;transform:translate3d(0,9px,0);filter:blur(2px)}
-  70%{filter:blur(0)}
-  100%{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}
-}
+
 
 
 
@@ -3097,15 +3084,8 @@ body:has(> .top) :is(.metric,.visual,.workflow-visual,.decision-story,.callout,.
 
 
 
-@keyframes crimsonAmbient{
-  0%{transform:translate3d(5%,-2%,0) scale(.94);opacity:.72}
-  100%{transform:translate3d(-8%,5%,0) scale(1.09);opacity:1}
-}
-@keyframes crimsonOrbit{
-  0%{transform:rotate(-22deg) translateX(-1.5%)}
-  50%{transform:rotate(-16deg) translateX(1.5%)}
-  100%{transform:rotate(-22deg) translateX(-1.5%)}
-}
+
+
 #primary-nav a:not(.nav-cta):hover, #primary-nav a:not(.nav-cta):focus-visible, #primary-nav a:not(.nav-cta):active, #primary-nav a:not(.nav-cta).is-active, #primary-nav a:not(.nav-cta)[aria-current="page"]{
   color:#0F62FE!important;
   background:transparent!important;
