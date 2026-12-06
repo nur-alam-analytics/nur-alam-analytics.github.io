@@ -263,3 +263,38 @@ body>footer small{display:block!important;padding-top:15px!important;border-top:
 @media(prefers-reduced-motion:reduce){
  .site-header .primary-nav a,.site-header .primary-nav a::after{transition:none!important;transform:none!important}
 }
+
+
+/* Lock the shared navigation typography so page-specific styles cannot alter it. */
+html body header.site-header nav#primary-nav,
+html body header.site-header nav#primary-nav > a{
+ font-family:"IBM Plex Sans",Arial,sans-serif!important;
+ font-size:13px!important;
+ font-style:normal!important;
+ font-variant:normal!important;
+ font-weight:500!important;
+ line-height:1.2!important;
+ letter-spacing:0!important;
+ text-transform:none!important;
+}
+html body header.site-header nav#primary-nav{
+ display:flex;
+ align-items:center;
+}
+html body header.site-header nav#primary-nav > a{
+ box-sizing:border-box!important;
+ text-decoration:none!important;
+ white-space:nowrap!important;
+}
+html body header.site-header nav#primary-nav > a.active{
+ font-weight:600!important;
+}
+@media(max-width:1120px){
+ html body header.site-header nav#primary-nav.is-open > a{
+  min-height:48px!important;
+  font-size:13px!important;
+  line-height:1.2!important;
+  font-weight:500!important;
+ }
+ html body header.site-header nav#primary-nav.is-open > a.active{font-weight:600!important}
+}
