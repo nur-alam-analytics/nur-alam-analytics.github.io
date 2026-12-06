@@ -896,3 +896,9 @@ body:has(main.about-main) .aportrait{
   border-radius:0!important;
   box-shadow:none!important;
 }
+
+
+/* Shared skip-link and project archive container. */
+.skip-link{position:absolute;left:16px;top:-60px;z-index:1000;padding:10px 14px;background:#161616;color:#FFFFFF!important;font:500 13px/1.4 "IBM Plex Sans",Arial,sans-serif;text-decoration:none!important}
+.skip-link:focus{top:12px}
+body:has(.cs-hero) .container{width:min(1160px,calc(100% - 48px));margin-inline:auto}
