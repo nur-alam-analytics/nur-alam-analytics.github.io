@@ -13,7 +13,7 @@ I help e-commerce and retail businesses turn customer, sales and financial data 
 
 | Project | Focus | Evidence |
 |---|---|---|
-| [Customer Churn & CLV](https://github.com/nur-alam-analytics/Zephyr_Retail_Churn_CLV_Analysis) | Customer risk, value estimation and retention analysis | Exploratory case study; validation limitations and withdrawn metrics are disclosed in the project README |
+| [Customer Churn & Historical Spend](https://github.com/nur-alam-analytics/Zephyr_Retail_Churn_CLV_Analysis) | Customer-risk classification and historical spend analysis | Exploratory case study; no prospective churn horizon or predictive CLV claim; limitations are disclosed in the project README |
 | [Retail Sales Forecasting](https://github.com/nur-alam-analytics/sales-forecasting-rossmann) | Store-level forecasting and promotion analysis | R² 0.926 on the documented time-based holdout |
 | [Fraud Detection](https://github.com/nur-alam-analytics/fraud-detection) | Imbalanced fraud classification | Evaluation protocol and precision/recall trade-offs documented |
 | [Customer Sentiment](https://github.com/nur-alam-analytics/sentiment-analysis) | Text classification and complaint analysis | Macro F1 0.713 |
