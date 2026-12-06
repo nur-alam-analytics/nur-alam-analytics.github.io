@@ -1318,3 +1318,137 @@
 .growth-chat-lead-form textarea::placeholder{
   color:#6F6F6F!important;
 }
+
+
+/* IBM Carbon chatbot finish: one restrained blue/white interaction system. */
+#growth-chat-launcher{
+  border:1px solid #0043CE!important;
+  border-radius:0!important;
+  background:#0043CE!important;
+  color:#FFFFFF!important;
+  box-shadow:none!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-weight:600!important;
+  transform:none!important;
+}
+#growth-chat-launcher:hover{
+  background:#002D9C!important;
+  border-color:#002D9C!important;
+  box-shadow:none!important;
+  transform:none!important;
+}
+.growth-chat-launcher-icon,
+.growth-chat-avatar{
+  border:1px solid #FFFFFF!important;
+  border-radius:0!important;
+  background:#FFFFFF!important;
+  color:#0043CE!important;
+  box-shadow:none!important;
+}
+#growth-chat-panel{
+  border:1px solid #D1D1D1!important;
+  border-radius:0!important;
+  background:#FFFFFF!important;
+  box-shadow:0 8px 24px rgba(22,22,22,.12)!important;
+  color:#161616!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+}
+.growth-chat-header{
+  background:#001D6C!important;
+  border:0!important;
+  border-bottom:1px solid #001141!important;
+  color:#FFFFFF!important;
+}
+.growth-chat-header:after{display:none!important}
+.growth-chat-heading span{color:#D0E2FF!important}
+.growth-chat-heading span:before{background:#24A148!important;box-shadow:none!important}
+.growth-chat-close{
+  border:1px solid #78A9FF!important;
+  border-radius:0!important;
+  background:transparent!important;
+  color:#FFFFFF!important;
+}
+.growth-chat-messages{background:#F4F4F4!important}
+.growth-chat-message,
+.growth-chat-typing,
+.growth-chat-lead-card,
+.growth-chat-error{
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+.growth-chat-message.assistant,
+.growth-chat-typing{
+  border:1px solid #D1D1D1!important;
+  background:#FFFFFF!important;
+  color:#393939!important;
+}
+.growth-chat-message.user{
+  border:1px solid #0043CE!important;
+  background:#0043CE!important;
+  color:#FFFFFF!important;
+}
+.growth-chat-suggestions button{
+  border:1px solid #8D8D8D!important;
+  border-radius:0!important;
+  background:#FFFFFF!important;
+  color:#0043CE!important;
+  box-shadow:none!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+}
+.growth-chat-suggestions button:hover{
+  border-color:#0043CE!important;
+  background:#EDF5FF!important;
+  color:#002D9C!important;
+  box-shadow:none!important;
+  transform:none!important;
+}
+.growth-chat-form{background:#FFFFFF!important}
+.growth-chat-form textarea,
+.growth-chat-lead-form input:not([type="checkbox"]),
+.growth-chat-lead-form textarea{
+  border:1px solid #8D8D8D!important;
+  border-radius:0!important;
+  background:#FFFFFF!important;
+  color:#161616!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  box-shadow:none!important;
+}
+.growth-chat-form textarea:focus,
+.growth-chat-lead-form input:focus,
+.growth-chat-lead-form textarea:focus{
+  outline:2px solid #0F62FE!important;
+  outline-offset:1px!important;
+  border-color:#0F62FE!important;
+  box-shadow:none!important;
+}
+.growth-chat-send,
+.growth-chat-lead-submit{
+  border:1px solid #0043CE!important;
+  border-radius:0!important;
+  background:#0043CE!important;
+  color:#FFFFFF!important;
+  box-shadow:none!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  transform:none!important;
+}
+.growth-chat-send:hover,
+.growth-chat-lead-submit:hover{
+  background:#002D9C!important;
+  border-color:#002D9C!important;
+  box-shadow:none!important;
+  transform:none!important;
+}
+.growth-chat-lead-card{border:1px solid #D1D1D1!important;background:#FFFFFF!important}
+.growth-chat-lead-form>label:not(.growth-chat-consent){color:#393939!important}
+.growth-chat-lead-intro strong{color:#161616!important}
+.growth-chat-lead-intro span,
+.growth-chat-consent,
+.growth-chat-optional,
+.growth-chat-lead-privacy,
+.growth-chat-footnote{color:#525252!important}
+@media(prefers-reduced-motion:reduce){
+  #growth-chat-launcher,
+  .growth-chat-suggestions button,
+  .growth-chat-send,
+  .growth-chat-lead-submit{transition:none!important}
+}
