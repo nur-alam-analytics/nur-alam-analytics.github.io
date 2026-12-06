@@ -44,7 +44,7 @@ I help e-commerce and retail businesses turn customer, sales and financial data 
 
 ## About
 
-I am based in Dhaka, Bangladesh and work remotely with data-driven organisations. My professional background includes financial analysis at BRAC Bank PLC (2004–2014), group finance and accounts leadership at Fabian Group, and independent research, writing and analytics work since 2018. I hold an MBA in Marketing and have an ACCA background. I am also undertaking postgraduate study in data science.
+I am based in Dhaka, Bangladesh and work remotely with data-driven organisations. My professional background includes financial analysis at BRAC Bank PLC (2004–2014), followed by work as Group Head, Finance & Accounts at Fabian Group, and independent research, writing and analytics work since 2018. I hold an MBA in Marketing and have an ACCA background. I am also undertaking postgraduate study in data science.
 
 ## Evidence and transparency
 
