@@ -886,3 +886,12 @@ main#main-content.wrap .next-step p{color:#FFFFFF!important}
   main#main-content.wrap>.hero{padding-top:30px!important}
   main#main-content.wrap .panel{padding:18px!important}
 }
+
+
+/* About page: remove the legacy portrait-card shadow for Carbon's flat surface language. */
+body:has(main.about-main) .aportrait{
+  background:#FFFFFF!important;
+  border:1px solid #D1D1D1!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
