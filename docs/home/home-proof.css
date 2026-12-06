@@ -295,3 +295,16 @@
  .brand-logo-item{transition:none}
  .brand-logo-item:hover{transform:none}
 }
+
+
+/* Final logo-size refinement: more recognisable marks without crowding cards. */
+.brand-logo-image{width:50px;height:50px;flex-basis:50px}
+.brand-logo-item{gap:15px;min-height:100px}
+@media(max-width:1050px){
+  .brand-logo-image{width:45px;height:45px;flex-basis:45px}
+  .brand-logo-item{min-height:92px;gap:12px}
+}
+@media(max-width:760px){
+  .brand-logo-image{width:40px;height:40px;flex-basis:40px}
+  .brand-logo-item{min-height:82px;gap:10px}
+}
