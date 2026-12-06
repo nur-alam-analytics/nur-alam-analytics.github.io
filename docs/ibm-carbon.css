@@ -9185,3 +9185,14 @@ body:has(.consult-hero) .purpose-section .purpose-audience p{
 }
 :is(a,button).secondary:not(.action):hover{background:#EDF5FF!important;border-color:#002D9C!important;color:#002D9C!important}
 :is(a,button).secondary:not(.action):focus-visible{outline:3px solid #0F62FE!important;outline-offset:3px!important}
+
+/* Final text-contrast corrections for small metadata and supporting copy on light surfaces.
+   Keep pale greys for borders and decorative details; use Carbon Gray 60 for readable text. */
+body:has(> .top) .metric span,
+body:has(> .top) .note,
+body:has(> .top) .foot,
+body:has(> .top) .decision-story-grid article>span,
+body:has(> .top) .decision-story-grid article p,
+body:has(> .top) .decision-story-label {
+  color:#6F6F6F!important;
+}
