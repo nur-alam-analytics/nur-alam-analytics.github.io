@@ -124,7 +124,7 @@
 <p class="contact-lead">Tell me a little about your business and the decision you want to improve. Your enquiry will be sent directly to my email. I will review the details and respond personally.</p>
 <p class="contact-note">Please do not include passwords, payment details, customer personal data, or other sensitive information in this form.</p>
 </div>
-<form class="lead-form" action="https://api.web3forms.com/submit" method="POST">
+<form class="lead-form" action="https://api.web3forms.com/submit" method="POST" autocomplete="off">
 <input type="hidden" name="access_key" value="523a7846-b385-4ea2-8816-5a867c8e0eeb">
 <input type="hidden" name="subject" value="New analytics project enquiry from your website">
 <input type="hidden" name="from_name" value="Nur A Alam Analytics Website">
@@ -251,15 +251,29 @@
 (function () {
   const form = document.querySelector('.lead-form');
   if (!form) return;
+
   const flag = 'analyticsLeadFormSubmitted';
+
   form.addEventListener('submit', function () {
     try { sessionStorage.setItem(flag, '1'); } catch (e) {}
   });
+
+  // Clear the submitted values as the browser leaves for the form response.
+  window.addEventListener('pagehide', function () {
+    try {
+      if (sessionStorage.getItem(flag) === '1') form.reset();
+    } catch (e) {}
+  });
+
+  // Some browsers restore bfcache form values after pageshow. Reset on the
+  // next task so the restored values cannot reappear over the cleared form.
   window.addEventListener('pageshow', function () {
     try {
       if (sessionStorage.getItem(flag) === '1') {
-        form.reset();
-        sessionStorage.removeItem(flag);
+        window.setTimeout(function () {
+          form.reset();
+          sessionStorage.removeItem(flag);
+        }, 0);
       }
     } catch (e) {}
   });
