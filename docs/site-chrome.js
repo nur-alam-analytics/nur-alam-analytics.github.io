@@ -2,7 +2,7 @@
 
 // Google Analytics 4: shared visitor measurement across the website.
 (function(){
- const measurementId='G-Z1F743L8S4';
+ const measurementId='G-B2L9D2SNRD';
  if(window.__ga4Initialized)return;
  window.__ga4Initialized=true;
  window.dataLayer=window.dataLayer||[];
