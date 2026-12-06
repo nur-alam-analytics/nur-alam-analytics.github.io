@@ -1,5 +1,31 @@
 // Load IBM Carbon on pages that do not already include it.
-(()=>{const href='/ibm-carbon.css?v=20261206-shared-nav-1';const existing=document.querySelector('link[rel="stylesheet"][href*="/ibm-carbon.css"],link[data-ibm-carbon]');if(!existing){const link=document.createElement('link');link.rel='stylesheet';link.href=href;link.dataset.ibmCarbon='true';document.head.appendChild(link)}})();
+// Keep the shared design system in a predictable cascade on every page.
+(()=>{
+ const head=document.head;
+ if(!head)return;
+ const links=()=>Array.from(head.querySelectorAll('link[rel="stylesheet"]'));
+ const isFont=link=>(link.getAttribute('href')||'').includes('fonts.googleapis.com');
+ let all=links();
+ let carbon=all.find(link=>(link.getAttribute('href')||'').includes('ibm-carbon.css'));
+ if(!carbon){
+  carbon=document.createElement('link');
+  carbon.rel='stylesheet';
+  carbon.href='/ibm-carbon.css?v=20261207-shared-system-1';
+  carbon.dataset.ibmCarbon='true';
+ }
+ const firstNonFont=links().find(link=>link!==carbon&&!isFont(link));
+ head.insertBefore(carbon,firstNonFont||null);
+ all=links();
+ let chromeLinks=all.filter(link=>(link.getAttribute('href')||'').includes('site-chrome.css'));
+ let chrome=chromeLinks.shift();
+ chromeLinks.forEach(link=>link.remove());
+ if(!chrome){
+  chrome=document.createElement('link');
+  chrome.rel='stylesheet';
+  chrome.href='/site-chrome.css?v=20261207-shared-system-1';
+ }
+ head.appendChild(chrome);
+})();
 
 (()=>{
  const header=document.querySelector('.site-header');
