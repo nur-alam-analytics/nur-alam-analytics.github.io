@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap");
 
 
 
@@ -13059,4 +13059,150 @@ body.home-page button:focus-visible{
   body.home-page *,
   body.home-page *::before,
   body.home-page *::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+
+
+/* ==========================================================================
+   HOMEPAGE TYPOGRAPHY REFINEMENT
+   IBM Design Language type scale, Plex weights and reading rhythm.
+   Sizes follow IBM's published scale; line heights follow its type guidance.
+   ========================================================================== */
+body.home-page{
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:16px!important;
+  line-height:1.5!important;
+  font-weight:400!important;
+  letter-spacing:0!important;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body.home-page :is(p,li){
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:16px!important;
+  line-height:24px!important;
+  font-weight:400!important;
+  letter-spacing:0!important;
+}
+body.home-page .hero .eyebrow,
+body.home-page .section-intro .eyebrow,
+body.home-page section > .section-wrap > .section-intro .eyebrow{
+  font-family:"IBM Plex Mono",monospace!important;
+  font-size:12px!important;
+  line-height:16px!important;
+  font-weight:500!important;
+  letter-spacing:.04em!important;
+}
+body.home-page .hero h1{
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:clamp(48px,5.1vw,68px)!important;
+  line-height:1.15!important;
+  font-weight:300!important;
+  letter-spacing:-.025em!important;
+}
+body.home-page .hero h1 span{
+  font-weight:300!important;
+  letter-spacing:-.025em!important;
+}
+body.home-page .hero-lede{
+  font-size:20px!important;
+  line-height:28px!important;
+  font-weight:400!important;
+  letter-spacing:0!important;
+}
+body.home-page .hero-actions :is(.button-primary,.text-link),
+body.home-page .header-cta{
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:14px!important;
+  line-height:20px!important;
+  font-weight:600!important;
+  letter-spacing:0!important;
+}
+body.home-page .primary-nav a{
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:14px!important;
+  line-height:20px!important;
+  font-weight:500!important;
+  letter-spacing:0!important;
+}
+body.home-page :is(.section-intro h2,.work-heading h2,.closing h2,section h2){
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:clamp(36px,3.2vw,42px)!important;
+  line-height:1.2!important;
+  font-weight:300!important;
+  letter-spacing:-.02em!important;
+}
+body.home-page :is(.audience-card h3,.problem-grid h3,.work-card h3,.engagement-card h3,.free-tool-card h3){
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:24px!important;
+  line-height:30px!important;
+  font-weight:400!important;
+  letter-spacing:-.01em!important;
+}
+body.home-page :is(.audience-card p,.problem-grid p,.work-card p,.section-lede,.evidence-note,.closing p:not(.eyebrow)){
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:16px!important;
+  line-height:24px!important;
+  font-weight:400!important;
+  letter-spacing:0!important;
+}
+body.home-page :is(.card-number,.work-index,.problem-grid a>span,.engagement-index,.testimonial-service,.brand-trust-kicker,.free-tool-card>span,.guides-grid a>span){
+  font-family:"IBM Plex Mono",monospace!important;
+  font-size:12px!important;
+  line-height:16px!important;
+  font-weight:500!important;
+  letter-spacing:.025em!important;
+}
+body.home-page .metrics strong{
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:42px!important;
+  line-height:50px!important;
+  font-weight:300!important;
+  letter-spacing:-.02em!important;
+}
+body.home-page .metrics span,
+body.home-page .hero-proofline span,
+body.home-page .hero-signature span{
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:14px!important;
+  line-height:20px!important;
+  font-weight:400!important;
+  letter-spacing:0!important;
+}
+body.home-page .hero-signature strong{
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:16px!important;
+  line-height:24px!important;
+  font-weight:600!important;
+  letter-spacing:0!important;
+}
+body.home-page .hero-signature small,
+body.home-page .media-caption,
+body.home-page .footer-inner p,
+body.home-page .footer-links a,
+body.home-page .footer-inner small{
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:12px!important;
+  line-height:18px!important;
+  font-weight:400!important;
+  letter-spacing:0!important;
+}
+@media(max-width:760px){
+  body.home-page .hero h1{
+    font-size:clamp(42px,8vw,54px)!important;
+    line-height:1.17!important;
+  }
+  body.home-page .hero-lede{font-size:18px!important;line-height:26px!important}
+  body.home-page :is(.section-intro h2,.work-heading h2,.closing h2,section h2){
+    font-size:36px!important;line-height:44px!important;
+  }
+  body.home-page :is(.audience-card h3,.problem-grid h3,.work-card h3,.engagement-card h3,.free-tool-card h3){
+    font-size:22px!important;line-height:28px!important;
+  }
+}
+@media(max-width:480px){
+  body.home-page .hero h1{font-size:42px!important;line-height:50px!important}
+  body.home-page .hero-lede{font-size:17px!important;line-height:25px!important}
+  body.home-page :is(.section-intro h2,.work-heading h2,.closing h2,section h2){
+    font-size:32px!important;line-height:40px!important;
+  }
 }
