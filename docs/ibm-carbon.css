@@ -14043,3 +14043,216 @@ body.home-page .hero-signature small{
   body.home-page .hero-signature img{width:56px!important;height:56px!important}
   body.home-page .hero-signature span{font-size:13px!important}
 }
+
+
+/* HOMEPAGE SYSTEM PASS — consistent content width, section rhythm and card geometry.
+   Based on IBM Design Language: essential content, engineered alignment, 8px spatial rhythm. */
+body.home-page{
+  --home-content-width:1312px;
+  --home-gutter:clamp(20px,4vw,48px);
+  --home-section-space:clamp(64px,7vw,96px);
+  --home-grid-gap:24px;
+  --home-line:#e0e0e0;
+  --home-text:#161616;
+  --home-muted:#525252;
+}
+body.home-page .section-wrap,
+body.home-page .evidence-inner,
+body.home-page .testimonial-inner,
+body.home-page .closing-inner{
+  width:min(var(--home-content-width),calc(100% - (var(--home-gutter) * 2)))!important;
+  max-width:var(--home-content-width)!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+body.home-page .section-band{
+  padding-block:var(--home-section-space)!important;
+}
+body.home-page .section-band>.section-wrap{
+  width:min(var(--home-content-width),calc(100% - (var(--home-gutter) * 2)))!important;
+}
+body.home-page .section-intro{
+  width:100%!important;
+  max-width:800px!important;
+  margin:0 0 40px!important;
+  text-align:left!important;
+}
+body.home-page .section-intro .eyebrow,
+body.home-page .section-intro>.eyebrow{
+  margin:0 0 16px!important;
+  color:#525252!important;
+  font:500 12px/16px "IBM Plex Mono",monospace!important;
+  letter-spacing:.06em!important;
+}
+body.home-page .section-intro h2,
+body.home-page .comparison-heading h2,
+body.home-page .closing h2{
+  max-width:760px!important;
+  margin:0!important;
+  color:var(--home-text)!important;
+  font:400 clamp(30px,3.1vw,40px)/1.2 "IBM Plex Sans",Arial,sans-serif!important;
+  letter-spacing:-.025em!important;
+  text-align:left!important;
+  text-wrap:balance!important;
+}
+body.home-page .section-intro .section-lede,
+body.home-page .section-intro>p:not(.eyebrow){
+  max-width:720px!important;
+  margin:16px 0 0!important;
+  color:var(--home-muted)!important;
+  font:400 17px/26px "IBM Plex Sans",Arial,sans-serif!important;
+  text-align:left!important;
+}
+body.home-page .evidence,
+body.home-page .audience[aria-labelledby="method-title"],
+body.home-page .audience[aria-labelledby="resources-title"]{
+  background:#fff!important;
+}
+body.home-page .audience[aria-labelledby="method-title"] .audience-card,
+body.home-page .audience[aria-labelledby="resources-title"] .audience-card{
+  background:#f4f4f4!important;
+}
+body.home-page .evidence{
+  background:#f4f4f4!important;
+}
+body.home-page .audience[aria-labelledby="engagements-title"],
+body.home-page .engagements-section,
+body.home-page .free-tools-section,
+body.home-page .faq-section{
+  background:#f4f4f4!important;
+}
+body.home-page .audience-grid,
+body.home-page .problem-grid,
+body.home-page .work-grid,
+body.home-page .engagement-grid,
+body.home-page .testimonial-grid,
+body.home-page .free-tools-grid,
+body.home-page .guides-grid{
+  gap:var(--home-grid-gap)!important;
+  align-items:stretch!important;
+}
+body.home-page .audience-card,
+body.home-page .work-card,
+body.home-page .engagement-card,
+body.home-page .testimonial-card,
+body.home-page .free-tool-card,
+body.home-page .guides-grid>a{
+  min-width:0!important;
+  border:1px solid var(--home-line)!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+body.home-page .audience-card,
+body.home-page .work-card,
+body.home-page .engagement-card,
+body.home-page .testimonial-card,
+body.home-page .free-tool-card{
+  padding:24px!important;
+}
+body.home-page .audience-card h3,
+body.home-page .work-card h3,
+body.home-page .engagement-card h3,
+body.home-page .testimonial-card h3,
+body.home-page .free-tool-card h3,
+body.home-page .guides-grid>a h3{
+  margin:16px 0 12px!important;
+  color:var(--home-text)!important;
+  font:600 20px/28px "IBM Plex Sans",Arial,sans-serif!important;
+  letter-spacing:-.01em!important;
+}
+body.home-page .audience-card p,
+body.home-page .work-card p,
+body.home-page .engagement-card p,
+body.home-page .testimonial-card blockquote,
+body.home-page .free-tool-card p,
+body.home-page .guides-grid>a p{
+  color:var(--home-muted)!important;
+  font:400 15px/24px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page .card-number,
+body.home-page .work-index,
+body.home-page .engagement-index,
+body.home-page .testimonial-service,
+body.home-page .free-tool-card>span,
+body.home-page .guides-grid>a>span{
+  color:#525252!important;
+  font:500 11px/16px "IBM Plex Mono",monospace!important;
+  letter-spacing:.04em!important;
+}
+body.home-page .audience-card:hover,
+body.home-page .work-card:hover,
+body.home-page .engagement-card:hover,
+body.home-page .free-tool-card:hover,
+body.home-page .guides-grid>a:hover{
+  border-color:#a8a8a8!important;
+  box-shadow:none!important;
+  transform:translateY(-2px)!important;
+}
+body.home-page .metrics{
+  gap:0!important;
+  border-top:1px solid #c6c6c6!important;
+  border-bottom:1px solid #c6c6c6!important;
+}
+body.home-page .metrics>div{
+  min-width:0!important;
+  padding:24px!important;
+  border-right:1px solid #c6c6c6!important;
+}
+body.home-page .metrics>div:last-child{border-right:0!important}
+body.home-page .evidence-note{
+  max-width:900px!important;
+  margin:24px 0 0!important;
+  color:#393939!important;
+  font:400 15px/24px "IBM Plex Sans",Arial,sans-serif!important;
+}
+body.home-page .comparison-table{
+  border-top:1px solid var(--home-line)!important;
+}
+body.home-page .comparison-row{
+  min-height:64px!important;
+  padding:16px 20px!important;
+  border-bottom:1px solid var(--home-line)!important;
+  gap:24px!important;
+}
+body.home-page .faq-list{
+  max-width:960px!important;
+  margin-left:0!important;
+  margin-right:auto!important;
+}
+body.home-page .closing{
+  padding-block:var(--home-section-space)!important;
+}
+body.home-page .site-footer .footer-inner{
+  width:min(var(--home-content-width),calc(100% - (var(--home-gutter) * 2)))!important;
+  max-width:var(--home-content-width)!important;
+  margin-inline:auto!important;
+}
+@media(max-width:900px){
+  body.home-page .section-band{padding-block:64px!important}
+  body.home-page .section-intro{margin-bottom:32px!important}
+  body.home-page .audience-grid,
+  body.home-page .problem-grid,
+  body.home-page .work-grid,
+  body.home-page .engagement-grid,
+  body.home-page .testimonial-grid,
+  body.home-page .free-tools-grid,
+  body.home-page .guides-grid{gap:16px!important}
+  body.home-page .metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  body.home-page .metrics>div:nth-child(2){border-right:0!important}
+  body.home-page .metrics>div:nth-child(-n+2){border-bottom:1px solid #c6c6c6!important}
+}
+@media(max-width:600px){
+  body.home-page .section-band{padding-block:48px!important}
+  body.home-page .section-intro{margin-bottom:24px!important}
+  body.home-page .section-intro h2,
+  body.home-page .comparison-heading h2{font-size:30px!important;line-height:36px!important}
+  body.home-page .section-intro .section-lede,
+  body.home-page .section-intro>p:not(.eyebrow){font-size:16px!important;line-height:24px!important}
+  body.home-page .audience-card,
+  body.home-page .work-card,
+  body.home-page .engagement-card,
+  body.home-page .testimonial-card,
+  body.home-page .free-tool-card{padding:20px!important}
+  body.home-page .metrics>div{padding:16px!important}
+  body.home-page .comparison-row{padding:14px 12px!important;gap:12px!important}
+}
