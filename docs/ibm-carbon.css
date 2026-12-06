@@ -9196,3 +9196,145 @@ body:has(> .top) .decision-story-grid article p,
 body:has(> .top) .decision-story-label {
   color:#6F6F6F!important;
 }
+
+
+/* ==========================================================================
+   HOMEPAGE CARBON WHITE ALIGNMENT
+   Scoped to body.home-page so the shared design layer does not alter other
+   page-specific layouts. Keeps homepage structure while standardising its
+   surfaces, borders, typography and interaction states.
+   ========================================================================== */
+body.home-page{
+  background:var(--cds-gray-10)!important;
+  color:var(--cds-gray-100)!important;
+}
+body.home-page .hero,
+body.home-page .problems,
+body.home-page .selected-work,
+body.home-page .comparison-section,
+body.home-page .guides-section{
+  background:var(--cds-white)!important;
+}
+body.home-page .evidence,
+body.home-page .audience,
+body.home-page .testimonial-section,
+body.home-page .engagements-section,
+body.home-page .free-tools-section,
+body.home-page .faq-section,
+body.home-page .free-review{
+  background:var(--cds-gray-10)!important;
+  border-color:var(--cds-gray-30)!important;
+}
+body.home-page .closing{
+  background:var(--cds-blue-90)!important;
+  color:var(--cds-white)!important;
+}
+body.home-page .closing h2,
+body.home-page .closing p,
+body.home-page .closing .eyebrow{
+  color:var(--cds-white)!important;
+}
+body.home-page .closing p{color:#D0E2FF!important}
+body.home-page .closing .button-primary{
+  background:var(--cds-white)!important;
+  border-color:var(--cds-white)!important;
+  color:var(--cds-blue-90)!important;
+  box-shadow:none!important;
+}
+body.home-page :is(
+  .audience-card,
+  .problem-grid a,
+  .work-card,
+  .testimonial-card,
+  .engagement-card,
+  .free-tool-card,
+  .guides-grid a,
+  .free-review-points,
+  .comparison-table,
+  .brand-logo-item,
+  .hero-signature
+){
+  border-radius:0!important;
+  box-shadow:none!important;
+  border-color:var(--cds-gray-30)!important;
+}
+body.home-page :is(
+  .audience-card,
+  .problem-grid a,
+  .work-card,
+  .testimonial-card,
+  .engagement-card,
+  .free-tool-card,
+  .guides-grid a,
+  .free-review-points,
+  .comparison-table,
+  .brand-logo-item,
+  .hero-signature
+){background:var(--cds-white)!important}
+body.home-page .engagement-card.engagement-featured{
+  border:2px solid var(--cds-blue-60)!important;
+  box-shadow:none!important;
+  transform:none!important;
+}
+body.home-page :is(
+  .audience-card,
+  .problem-grid a,
+  .work-card,
+  .engagement-card,
+  .free-tool-card,
+  .guides-grid a
+){
+  transition:background-color .16s ease,border-color .16s ease!important;
+}
+body.home-page :is(
+  .audience-card,
+  .problem-grid a,
+  .work-card,
+  .engagement-card,
+  .free-tool-card,
+  .guides-grid a
+):hover{
+  transform:none!important;
+  box-shadow:none!important;
+  border-color:var(--cds-blue-60)!important;
+  background:#EDF5FF!important;
+}
+body.home-page .video-frame{box-shadow:none!important;border:1px solid var(--cds-gray-30)}
+body.home-page .hero-signature{border-left:3px solid var(--cds-blue-60)!important}
+body.home-page .section-intro h2,
+body.home-page .work-heading h2,
+body.home-page .testimonial-heading h2,
+body.home-page .comparison-heading h2,
+body.home-page .closing h2{
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-weight:600!important;
+  letter-spacing:-.04em!important;
+}
+body.home-page :is(
+  .eyebrow,
+  .card-number,
+  .work-index,
+  .engagement-index,
+  .testimonial-service,
+  .brand-trust-kicker,
+  .free-tool-card>span,
+  .guides-grid a>span
+){
+  font-family:"IBM Plex Mono",monospace!important;
+}
+body.home-page .faq-list details{border-color:var(--cds-gray-30)!important}
+body.home-page .faq-list summary:after{color:var(--cds-blue-60)!important}
+body.home-page :is(a,button):focus-visible{
+  outline:2px solid var(--cds-blue-60)!important;
+  outline-offset:3px!important;
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page :is(
+    .audience-card,
+    .problem-grid a,
+    .work-card,
+    .engagement-card,
+    .free-tool-card,
+    .guides-grid a
+  ){transition:none!important}
+}
