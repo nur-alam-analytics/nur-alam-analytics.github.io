@@ -1,0 +1,132 @@
+/* Case-study contrast correction
+   Loaded after the shared Carbon stylesheet on all six project detail pages.
+   Colours are deliberately explicit so text remains readable regardless of
+   broad shared component rules. Layout, charts, metrics and project content
+   are not changed. */
+main#main-content {
+  color: #161616 !important;
+}
+
+/* Dark project hero: consistently pair dark surfaces with light text. */
+main#main-content > .hero {
+  background: #001D6C !important;
+  color: #FFFFFF !important;
+  border-color: #001141 !important;
+}
+main#main-content > .hero h1,
+main#main-content > .hero h2,
+main#main-content > .hero h3 {
+  color: #FFFFFF !important;
+}
+main#main-content > .hero .eyebrow {
+  color: #A6C8FF !important;
+}
+main#main-content > .hero > p {
+  color: #D0E2FF !important;
+}
+main#main-content > .hero .metrics {
+  background: #525252 !important;
+  border-color: #525252 !important;
+}
+main#main-content > .hero .metric {
+  background: #262626 !important;
+  border-color: #525252 !important;
+}
+main#main-content > .hero .metric b {
+  color: #FFFFFF !important;
+}
+main#main-content > .hero .metric span {
+  color: #D0E2FF !important;
+}
+
+/* Light content sections: use dark body copy and clear heading hierarchy. */
+main#main-content > .section {
+  background: #F4F4F4 !important;
+  color: #161616 !important;
+}
+main#main-content > .section h2,
+main#main-content > .section h3 {
+  color: #161616 !important;
+}
+main#main-content > .section p,
+main#main-content > .section li,
+main#main-content > .section .section-intro,
+main#main-content .columns p,
+main#main-content .columns li {
+  color: #393939 !important;
+}
+
+/* Decision summary cards. */
+main#main-content .decision-story {
+  background: #FFFFFF !important;
+  color: #161616 !important;
+  border-color: #D1D1D1 !important;
+}
+main#main-content .decision-story-label,
+main#main-content .decision-story-grid article > span {
+  color: #0043CE !important;
+}
+main#main-content .decision-story-grid h3 {
+  color: #161616 !important;
+}
+main#main-content .decision-story-grid p {
+  color: #393939 !important;
+}
+
+/* Evidence panels, captions, notes and explanatory callouts. */
+main#main-content .metric {
+  background: #FFFFFF !important;
+  border-color: #D1D1D1 !important;
+}
+main#main-content .metric b {
+  color: #161616 !important;
+}
+main#main-content .metric span,
+main#main-content .visual figcaption,
+main#main-content .note {
+  color: #393939 !important;
+}
+main#main-content .visual {
+  background: #FFFFFF !important;
+  border-color: #D1D1D1 !important;
+}
+main#main-content .callout {
+  background: #EDF5FF !important;
+  border-left-color: #0F62FE !important;
+  color: #393939 !important;
+}
+main#main-content .callout strong {
+  color: #161616 !important;
+}
+
+/* Code samples retain a dark surface with high-contrast text. */
+main#main-content .codebox {
+  background: #001141 !important;
+  color: #F4F4F4 !important;
+}
+main#main-content .codehead {
+  background: #001D6C !important;
+  color: #D0E2FF !important;
+  border-bottom-color: #525252 !important;
+}
+main#main-content .codebox pre,
+main#main-content .codebox code {
+  color: #F4F4F4 !important;
+}
+
+/* Links and footer copy. */
+main#main-content .links a {
+  background: #FFFFFF !important;
+  color: #0043CE !important;
+  border-color: #A8A8A8 !important;
+}
+main#main-content .links a:hover {
+  background: #EDF5FF !important;
+  color: #002D9C !important;
+}
+footer .foot {
+  color: #C6C6C6 !important;
+}
+footer .foot a {
+  color: #78A9FF !important;
+}
