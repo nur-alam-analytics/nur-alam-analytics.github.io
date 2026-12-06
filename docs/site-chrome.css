@@ -197,3 +197,19 @@ footer.site-footer small,footer.contact-footer small,footer.shell small{
  footer.site-footer .footer-inner,footer.contact-footer .footer-inner,footer.shell .footer-inner{width:calc(100% - 32px)!important;gap:13px!important}
  footer.site-footer .footer-links,footer.contact-footer .footer-links,footer.shell .footer-links{gap:10px 16px!important}
 }
+
+
+/* Universal footer baseline also covers older detail-page footer markup. */
+body>footer{
+ display:block!important;width:100%!important;margin:0!important;padding:44px 0 28px!important;
+ background:#161616!important;color:#FFFFFF!important;border:0!important;border-top:1px solid #393939!important;
+ font-family:"IBM Plex Sans",Arial,sans-serif!important;font-size:13px!important;line-height:1.7!important;
+}
+body>footer>div,body>footer .wrap,body>footer .footer-inner,body>footer .section-wrap,body>footer .page-wrap{
+ width:min(1160px,calc(100% - 48px))!important;margin:0 auto!important;
+}
+body>footer a{color:#F4F4F4!important;text-decoration:none!important;font-weight:500!important}
+body>footer a:hover{color:#78A9FF!important;text-decoration:underline!important;text-underline-offset:4px!important}
+body>footer p{max-width:760px!important;color:#C6C6C6!important;line-height:1.75!important}
+body>footer small{display:block!important;padding-top:15px!important;border-top:1px solid #393939!important;color:#A8A8A8!important;font-size:11px!important}
+@media(max-width:560px){body>footer{padding:34px 0 22px!important}body>footer>div,body>footer .wrap,body>footer .footer-inner,body>footer .section-wrap,body>footer .page-wrap{width:calc(100% - 32px)!important}}
