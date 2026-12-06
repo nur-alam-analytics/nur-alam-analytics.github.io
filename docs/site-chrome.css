@@ -630,3 +630,14 @@ body#top .hero h3{color:#161616!important}
 body#top .hero h1 span{color:#0043CE!important}
 body#top .hero p:not(.eyebrow){color:#393939!important}
 body#top .hero .eyebrow{color:#525252!important}
+
+
+/* Legacy page components: replace low-contrast gray text on light surfaces. */
+html body .meta,
+html body .hero-art p,
+html body .hero-art>small,
+html body .growth-chat-footnote,
+html body .growth-chat-optional,
+html body .growth-chat-lead-privacy{
+  color:#525252!important;
+}
