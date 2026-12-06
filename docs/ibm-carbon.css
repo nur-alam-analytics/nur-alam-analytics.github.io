@@ -13779,3 +13779,35 @@ body.home-page .footer-inner{width:min(var(--home-max),calc(100% - (var(--home-g
   .site-header .wordmark img.brand-logo{width:148px!important;max-width:148px!important;max-height:42px!important}
   .site-header .header-cta{min-height:40px!important;padding:0 10px!important;font-size:11px!important}
 }
+
+
+/* HOMEPAGE BRAND CONSISTENCY — keep the same visible logo in header and footer. */
+body.home-page footer.site-footer .footer-inner>.wordmark{
+  display:inline-flex!important;
+  align-items:center!important;
+  flex:0 0 auto!important;
+  width:190px!important;
+  min-width:190px!important;
+  color:#161616!important;
+  font-size:0!important;
+  line-height:0!important;
+  text-decoration:none!important;
+}
+body.home-page footer.site-footer .footer-inner>.wordmark img.footer-brand-logo{
+  display:block!important;
+  width:190px!important;
+  max-width:100%!important;
+  height:auto!important;
+  max-height:52px!important;
+  object-fit:contain!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
+@media(max-width:700px){
+  body.home-page footer.site-footer .footer-inner>.wordmark,
+  body.home-page footer.site-footer .footer-inner>.wordmark img.footer-brand-logo{
+    width:170px!important;
+    min-width:170px!important;
+    max-width:170px!important;
+  }
+}
