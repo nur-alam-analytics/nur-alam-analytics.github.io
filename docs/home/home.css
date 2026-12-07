@@ -54,11 +54,6 @@ body.home-page .hero-video-toggle{
 body.home-page .hero-video-toggle:hover{border-color:#0043ce;color:#0043ce}
 body.home-page .hero-video-toggle:focus-visible{outline:2px solid #0f62fe;outline-offset:3px}
 body.home-page .workflow-video{display:block;width:100%;height:100%;object-fit:cover}
-body.home-page .hero-signature{display:flex;align-items:center;gap:16px;margin-top:18px;padding-top:16px;border-top:1px solid var(--home-line)}
-body.home-page .hero-signature img{display:block;width:56px;height:56px;flex:0 0 56px;object-fit:cover;object-position:center 25%}
-body.home-page .hero-signature div{display:flex;flex-direction:column;gap:4px}
-body.home-page .hero-signature strong{color:var(--home-ink);font-size:15px;font-weight:600}
-body.home-page .hero-signature span{color:var(--home-muted);font-size:13px;line-height:1.45}
 
 /* Evidence and credentials */
 body.home-page .evidence{padding-block:72px;background:var(--home-surface)}
@@ -209,8 +204,6 @@ body.home-page :is(a,button,summary):focus-visible{outline:2px solid #0f62fe;out
   body#top.home-page .hero{gap:26px;padding-block:44px 48px}
   body.home-page .hero-media{width:100%;max-width:none}
   body.home-page .video-frame{aspect-ratio:16/9}
-  body.home-page .hero-signature{gap:12px;margin-top:14px;padding-top:14px}
-  body.home-page .hero-signature img{width:48px;height:48px;flex-basis:48px}
   body.home-page .hero-actions .button-primary{min-height:48px}
 }
 @media(max-width:420px){
@@ -285,9 +278,6 @@ body.home-page .video-frame{
  outline:1px solid #C6C6C6;
  outline-offset:-1px;
  background:#161616;
-}
-body.home-page .hero-signature{
- border-top:1px solid #C6C6C6;
 }
 @media(max-width:700px){
  body#top.home-page .hero .hero-lede + .hero-lede{padding-left:12px;font-size:14px}
