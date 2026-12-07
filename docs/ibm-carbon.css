@@ -2,40 +2,28 @@
 
 
 
-/* ==========================================================
-   CONSOLIDATED HOMEPAGE STYLES: docs/home/home.css
-   Original cascade order preserved during migration.
-   ========================================================== */
 
 
 
 
-/* ==========================================================
-   CONSOLIDATED HOMEPAGE STYLES: docs/home/home-proof.css
-   Original cascade order preserved during migration.
-   ========================================================== */
 
 
 
 
-/* ==========================================================
-   CONSOLIDATED HOMEPAGE STYLES: docs/home/home-commercial.css
-   Original cascade order preserved during migration.
-   ========================================================== */
 
 
 
 
-/* ==========================================================
-   CONSOLIDATED HOMEPAGE STYLES: docs/home/home-conversion.css
-   Original cascade order preserved during migration.
-   ========================================================== */
+
+
+
+
 
 
 
 
 /* IBM CARBON DESIGN SYSTEM — CORE SITE-WIDE TOKENS AND BASE COMPONENTS */
-/* IBM Carbon-inspired shared design system. Keep this file last in each page head. */
+/* IBM Carbon-inspired shared foundation. Load before page-specific and shared chrome styles. */
 :root{
   color-scheme:light;
   --cds-blue-60:#0F62FE; --cds-blue-70:#0043CE; --cds-blue-80:#002D9C;
