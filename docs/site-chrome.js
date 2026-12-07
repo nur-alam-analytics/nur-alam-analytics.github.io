@@ -35,16 +35,20 @@
   header.innerHTML='<div class="header-inner"><a class="wordmark" href="/" aria-label="Nur A Alam homepage"><img class="brand-logo" src="/assets/nur-a-alam-logo.svg" alt="Nur A Alam, Customer and Commercial Analytics"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button><nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"></nav><a class="header-cta" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer"><span class="header-cta-full">Book a Free 20-Min Fit Review</span><span class="header-cta-short">Free 20-min review</span><span aria-hidden="true">↗</span></a></div>';
  }
  const ctaMarkup='<section class="global-contact-cta" aria-labelledby="global-contact-title"><div class="global-contact-inner"><div class="global-contact-copy"><p class="global-contact-eyebrow">BRING ONE COMMERCIAL QUESTION</p><h2 id="global-contact-title">Let’s find out what the data can tell you.</h2><p>We will discuss what you are trying to improve, which data may help answer it and whether a focused analytics project makes sense, so you leave with a clearer next step either way.</p></div><div class="global-contact-actions"><a class="global-cta-primary" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a Free 20-Minute Analytics Fit Review <span aria-hidden="true">↗</span></a><a class="global-cta-secondary" href="/resources/">Explore free tools &amp; calculators <span aria-hidden="true">↗</span></a></div></div></section>';
- let cta=document.querySelector('.global-contact-cta');
+ const existingCtas=Array.from(document.querySelectorAll('.global-contact-cta'));
+ let cta=existingCtas.shift()||null;
+ existingCtas.forEach(node=>node.remove());
  if(cta){cta.outerHTML=ctaMarkup;cta=document.querySelector('.global-contact-cta');}
  else{const ctaHolder=document.createElement('div');ctaHolder.innerHTML=ctaMarkup;cta=ctaHolder.firstElementChild;}
  const footerMarkup='<div class="section-wrap footer-inner"><div class="footer-brand"><a class="wordmark footer-logo-link" href="/" aria-label="Nur A Alam homepage"><img class="brand-logo footer-brand-logo" src="/assets/nur-a-alam-logo.svg" alt=""></a><a class="footer-brand-name" href="/">Nur A Alam, Customer and Commercial Analytics</a><p>Independent customer and commercial analytics helping Shopify, DTC and e-commerce brands make better decisions about retention, customer economics and profit.</p><span class="footer-location">Dhaka, Bangladesh <span aria-hidden="true">·</span> Working remotely with US and global teams.</span></div><nav class="footer-nav-group" aria-label="Explore"><h2>Explore</h2><a href="/services/">Services</a><a href="/projects/">Selected Work</a><a href="/sample-reports/">Sample Reports</a><a href="/resources/">Free Tools</a><a href="/insights/">The Growth Signal</a></nav><nav class="footer-nav-group" aria-label="Connect"><h2>Connect</h2><a href="/about/">About</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="https://github.com/nur-alam-analytics" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/nur-a-alam-a5b293453/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></nav><small class="footer-copyright">© 2026 Nur A Alam. All rights reserved.</small></div>';
- let footer=document.querySelector('body > footer');
+ const existingFooters=Array.from(document.querySelectorAll('body > footer'));
+ let footer=existingFooters.shift()||null;
+ existingFooters.forEach(node=>node.remove());
  if(!footer){footer=document.createElement('footer');document.body.appendChild(footer)}
  footer.className='site-footer';
  footer.innerHTML=footerMarkup;
  const pagePath=window.location.pathname;
- const showGlobalCta=pagePath==='/'||pagePath.startsWith('/services/')||pagePath.startsWith('/projects/')||pagePath.startsWith('/sample-reports/');
+ const showGlobalCta=pagePath==='/'||pagePath.startsWith('/about/')||pagePath.startsWith('/services/')||pagePath.startsWith('/projects/')||pagePath.startsWith('/sample-reports/');
  if(showGlobalCta){
   footer.parentNode.insertBefore(cta,footer);
  }else if(cta&&cta.parentNode){
