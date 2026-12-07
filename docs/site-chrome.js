@@ -40,17 +40,15 @@
  existingCtas.forEach(node=>node.remove());
  if(cta){cta.outerHTML=ctaMarkup;cta=document.querySelector('.global-contact-cta');}
  else{const ctaHolder=document.createElement('div');ctaHolder.innerHTML=ctaMarkup;cta=ctaHolder.firstElementChild;}
- const footerMarkup='<div class="section-wrap footer-inner"><div class="footer-brand"><a class="wordmark footer-logo-link" href="/" aria-label="Nur A Alam homepage"><img class="brand-logo footer-brand-logo" src="/assets/nur-a-alam-logo.svg" alt=""></a><a class="footer-brand-name" href="/">Nur A Alam, Customer and Commercial Analytics</a><p>Independent customer and commercial analytics helping Shopify, DTC and e-commerce brands make better decisions about retention, customer economics and profit.</p><span class="footer-location">Dhaka, Bangladesh <span aria-hidden="true">·</span> Working remotely with US and global teams.</span></div><nav class="footer-nav-group" aria-label="Explore"><h2>Explore</h2><a href="/services/">Services</a><a href="/projects/">Selected Work</a><a href="/sample-reports/">Sample Reports</a><a href="/resources/">Free Tools</a><a href="/insights/">The Growth Signal</a></nav><nav class="footer-nav-group" aria-label="Connect"><h2>Connect</h2><a href="/about/">About</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="https://github.com/nur-alam-analytics" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/nur-a-alam-a5b293453/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></nav><small class="footer-copyright">© 2026 Nur A Alam. All rights reserved.</small></div>';
- const existingFooters=Array.from(document.querySelectorAll('body > footer'));
- let footer=existingFooters.shift()||null;
- existingFooters.forEach(node=>node.remove());
- if(!footer){footer=document.createElement('footer');document.body.appendChild(footer)}
- footer.className='site-footer';
- footer.innerHTML=footerMarkup;
+ // Stage one: remove every top-level legacy site footer. A replacement footer
+ // will be designed and added separately after the site-wide removal is verified.
+ document.querySelectorAll('body > footer').forEach(node=>node.remove());
  const pagePath=window.location.pathname;
  const showGlobalCta=pagePath==='/'||pagePath.startsWith('/about/')||pagePath.startsWith('/services/')||pagePath.startsWith('/projects/')||pagePath.startsWith('/sample-reports/');
  if(showGlobalCta){
-  footer.parentNode.insertBefore(cta,footer);
+  const main=document.querySelector('main');
+  if(main)main.insertAdjacentElement('afterend',cta);
+  else document.body.appendChild(cta);
  }else if(cta&&cta.parentNode){
   cta.remove();
  }
