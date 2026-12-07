@@ -43,7 +43,13 @@
  if(!footer){footer=document.createElement('footer');document.body.appendChild(footer)}
  footer.className='site-footer';
  footer.innerHTML=footerMarkup;
- footer.parentNode.insertBefore(cta,footer);
+ const pagePath=window.location.pathname;
+ const showGlobalCta=pagePath==='/'||pagePath.startsWith('/services/')||pagePath.startsWith('/projects/')||pagePath.startsWith('/sample-reports/');
+ if(showGlobalCta){
+  footer.parentNode.insertBefore(cta,footer);
+ }else if(cta&&cta.parentNode){
+  cta.remove();
+ }
 
  // Give every public content page a working keyboard skip link.
  const main=document.querySelector('main');
