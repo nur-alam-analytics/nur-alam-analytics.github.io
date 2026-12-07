@@ -10,10 +10,10 @@
  if(!carbon){
   carbon=document.createElement('link');
   carbon.rel='stylesheet';
-  carbon.href='/ibm-carbon.css?v=20261207-shared-system-9';
+  carbon.href='/ibm-carbon.css?v=20261207-shared-system-10';
   carbon.dataset.ibmCarbon='true';
  }
- carbon.setAttribute('href','/ibm-carbon.css?v=20261207-shared-system-9');
+ carbon.setAttribute('href','/ibm-carbon.css?v=20261207-shared-system-10');
  const firstNonFont=links().find(link=>link!==carbon&&!isFont(link));
  head.insertBefore(carbon,firstNonFont||null);
  all=links();
@@ -23,9 +23,9 @@
  if(!chrome){
   chrome=document.createElement('link');
   chrome.rel='stylesheet';
-  chrome.href='/site-chrome.css?v=20261207-shared-system-9';
+  chrome.href='/site-chrome.css?v=20261207-shared-system-10';
  }
- chrome.setAttribute('href','/site-chrome.css?v=20261207-shared-system-9');
+ chrome.setAttribute('href','/site-chrome.css?v=20261207-shared-system-10');
  head.appendChild(chrome);
 })();
 
