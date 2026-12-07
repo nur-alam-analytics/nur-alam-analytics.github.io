@@ -38,12 +38,12 @@
  const pageH1=(document.querySelector('main h1')?.textContent||'').trim();
  const ctaCopy=(()=>{
   if(pagePath==='/')return {eyebrow:'BRING ONE COMMERCIAL QUESTION',title:'Let’s find out what the data can tell you.',body:'We will discuss what you are trying to improve, which data may help answer it and whether a focused analytics project makes sense, so you leave with a clearer next step either way.',primary:'Book a Free 20-Minute Analytics Fit Review',secondary:'Explore free tools & calculators'};
-  if(pagePath.startsWith('/services/'))return {eyebrow:'TURN CUSTOMER DATA INTO COMMERCIAL ACTION',title:'Which customer or growth decision needs a clearer answer?',body:'Tell me what you are trying to improve. We can explore whether retention, lifetime value, churn, marketing contribution or demand analysis is the right place to start.',primary:'Discuss your analytics challenge',secondary:'Explore free tools & calculators'};
+  if(pagePath.startsWith('/services/'))return pagePath==='/services/'?{eyebrow:'TURN CUSTOMER DATA INTO COMMERCIAL ACTION',title:'Which customer or growth decision needs a clearer answer?',body:'Tell me what you are trying to improve. We can explore whether retention, lifetime value, churn, marketing contribution or demand analysis is the right place to start.',primary:'Discuss your analytics challenge',secondary:'Explore free tools & calculators'}:{eyebrow:'MAKE THIS CAPABILITY WORK FOR YOUR BUSINESS',title:pageH1?'What could '+pageH1.toLowerCase()+' help you decide?':'Which customer or growth decision needs a clearer answer?',body:'Tell me what you are trying to improve. We can explore the data, analysis and practical next step that would help you make a better-informed decision.',primary:'Discuss your analytics challenge',secondary:'Explore free tools & calculators'};
   if(pagePath.startsWith('/projects/'))return {eyebrow:'HAVE A QUESTION LIKE THIS?',title:'Let’s explore what your own data could reveal.',body:'Bring a commercial question, and we can identify the evidence, analysis and practical next step that would help answer it.',primary:'Discuss a project',secondary:'Explore specialist services'};
   if(pagePath.startsWith('/sample-reports/'))return {eyebrow:'FROM REPORTING TO DECISION',title:'What would you want your data to explain?',body:'Use these examples as a starting point for a focused conversation about the decisions, measures and customer patterns that matter to your business.',primary:'Discuss your reporting needs',secondary:'Explore free tools & calculators'};
   if(pagePath.startsWith('/about/'))return {eyebrow:'WORK DIRECTLY WITH YOUR ANALYTICS PARTNER',title:'Let’s start with the business question.',body:'Tell me what you want to understand or improve. We can assess the data, the decision and whether a focused analytics project is a sensible next step.',primary:'Book a Free 20-Minute Analytics Fit Review',secondary:'Explore specialist services'};
   if(pagePath.startsWith('/resources/')||pagePath.startsWith('/tools/'))return {eyebrow:'PUT YOUR RESULTS IN CONTEXT',title:'Need help turning a calculation into a decision?',body:'If a result raises a bigger question about customers, profitability or growth, we can discuss what additional analysis would make the answer more useful.',primary:'Discuss what your results mean',secondary:'Explore specialist services'};
-  if(pagePath.startsWith('/insights/'))return {eyebrow:'TAKE THE NEXT STEP',title:'How does this question show up in your business?',body:'If this analysis connects to a decision you are facing, let’s discuss what your own customer and commercial data can tell you.',primary:'Discuss your business question',secondary:'Explore free tools & calculators'};
+  if(pagePath.startsWith('/insights/'))return {eyebrow:'TAKE THE NEXT STEP',title:'How does this analysis apply to your business?',body:pageH1?'If “'+pageH1+'” connects to a decision you are facing, let’s discuss what your own customer and commercial data can tell you.':'If this analysis connects to a decision you are facing, let’s discuss what your own customer and commercial data can tell you.',primary:'Discuss your business question',secondary:'Explore free tools & calculators'};
   if(pagePath.startsWith('/faq/'))return {eyebrow:'STILL HAVE A QUESTION?',title:'Let’s talk through your situation.',body:'Share the decision you are trying to make and we can work out whether a focused analytics conversation would be useful.',primary:'Book a Free 20-Minute Analytics Fit Review',secondary:'Explore specialist services'};
   return null;
  })();
@@ -56,7 +56,8 @@
  else if(ctaMarkup){const ctaHolder=document.createElement('div');ctaHolder.innerHTML=ctaMarkup;cta=ctaHolder.firstElementChild;}
  // Remove legacy top-level footers before inserting the single shared Carbon footer.
  document.querySelectorAll('body > footer').forEach(node=>node.remove());
- const showGlobalCta=!!cta&&pagePath!=='/contact/'&&!pagePath.startsWith('/privacy/')&&!pagePath.startsWith('/404')&&!pagePath.startsWith('/home/');
+ const hasMainBookingAction=!!document.querySelector('main a[href^="https://calendar.app.google/"]');
+ const showGlobalCta=!!cta&&!hasMainBookingAction&&pagePath!=='/contact/'&&!pagePath.startsWith('/privacy/')&&!pagePath.startsWith('/404')&&!pagePath.startsWith('/home/');
  if(showGlobalCta){
   const main=document.querySelector('main');
   if(main)main.insertAdjacentElement('afterend',cta);
@@ -76,7 +77,6 @@
   footerVisibility.observe(sharedFooter);
  }
  // Keep the footer booking action only when the page has no booking action in its main content.
- const hasMainBookingAction=!!document.querySelector('main a[href^="https://calendar.app.google/"]');
  if(showGlobalCta||hasMainBookingAction){const footerBooking=document.querySelector('.carbon-site-footer .carbon-footer-book');if(footerBooking)footerBooking.remove();}
 
  // Give every public content page a working keyboard skip link.
