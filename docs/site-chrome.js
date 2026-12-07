@@ -39,6 +39,21 @@
  if(!footer){footer=document.createElement('footer');document.body.appendChild(footer)}
  footer.className='site-footer';
  footer.innerHTML=footerMarkup;
+
+ // Give every public content page a working keyboard skip link.
+ const main=document.querySelector('main');
+ if(main){
+  if(!main.id)main.id='main-content';
+  if(!main.hasAttribute('tabindex'))main.setAttribute('tabindex','-1');
+  if(!document.querySelector('a.skip-link')){
+   const skip=document.createElement('a');
+   skip.className='skip-link';
+   skip.href='#'+main.id;
+   skip.textContent='Skip to main content';
+   skip.setAttribute('aria-label','Skip to main content');
+   document.body.insertBefore(skip,document.body.firstChild);
+  }
+ }
  if(!header)return;
  const button=header.querySelector('.menu-toggle');
  const nav=header.querySelector('.primary-nav');
