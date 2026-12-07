@@ -37,7 +37,7 @@
       <textarea rows="1" maxlength="800" aria-label="Your message" placeholder="Ask about services, projects or analytics..." required></textarea>
       <button class="growth-chat-send" type="submit" aria-label="Send message"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button>
     </form>
-    <div class="growth-chat-footnote">Please don't share passwords, payment details or confidential customer data. AI responses may occasionally be inaccurate.</div>
+    <div class="growth-chat-footnote">Messages are sent to Cloudflare Workers AI to generate replies. This website does not retain chat transcripts. Please do not share passwords, payment details or confidential customer data. AI responses may occasionally be inaccurate. <a href="/privacy/">Privacy policy</a>.</div>
   `;
   document.body.append(launcher, greeting, panel);
 
@@ -109,7 +109,7 @@
       '<label>Company <span class="growth-chat-optional">(optional)</span><input name="company" type="text" maxlength="120" autocomplete="organization" placeholder="Company name"></label>' +
       '<label>What would you like help with?<textarea name="requirements" rows="4" maxlength="3000" required placeholder="Describe your business challenge, goals, and what you need help with..."></textarea></label>' +
       '<div class="growth-chat-honeypot" aria-hidden="true"><label>Leave this field empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>' +
-      '<label class="growth-chat-consent"><input name="consent" type="checkbox" required><span>I agree to share these details and recent chat context so Nur can respond to my project inquiry.</span></label>' +
+      '<label class="growth-chat-consent"><input name="consent" type="checkbox" required><span>I agree to share these details and up to the eight most recent messages of this chat so Nur can respond to my project inquiry. Read the <a href="/privacy/">privacy policy</a>.</span></label>' +
       '<button class="growth-chat-lead-submit" type="submit">Send project inquiry</button>' +
       '<p class="growth-chat-lead-privacy">Your details will only be used to respond to this inquiry.</p>' +
       '</form>';
