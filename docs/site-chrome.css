@@ -148,82 +148,6 @@
 @media(max-width:560px){.detail-back-wrap{width:calc(100% - 32px);padding-top:10px}}
 
 
-/* Shared enterprise footer: clear brand column, grouped navigation, readable contrast. */
-footer.site-footer,footer.contact-footer,footer.shell{
- display:block!important;width:100%!important;margin:0!important;padding:52px 0 26px!important;
- background:#161616!important;color:#F4F4F4!important;border:0!important;border-top:1px solid #393939!important;
- font-family:"IBM Plex Sans",Arial,sans-serif!important;
-}
-footer.site-footer .footer-inner,footer.contact-footer .footer-inner,footer.shell .footer-inner{
- width:min(1160px,calc(100% - 48px))!important;margin:0 auto!important;display:grid!important;
- grid-template-columns:minmax(280px,1.5fr) minmax(150px,.7fr) minmax(150px,.7fr)!important;
- column-gap:64px!important;row-gap:32px!important;align-items:start!important;
-}
-footer.site-footer .footer-brand,footer.contact-footer .footer-brand,footer.shell .footer-brand{min-width:0!important}
-footer.site-footer .footer-logo-link,footer.contact-footer .footer-logo-link,footer.shell .footer-logo-link{
- display:inline-flex!important;align-items:center!important;width:max-content!important;max-width:100%!important;
- padding:9px 12px!important;background:#FFFFFF!important;border-radius:2px!important;
-}
-.site-footer .footer-brand-logo{display:block;width:210px;max-width:100%;height:auto;max-height:52px;object-fit:contain;object-position:left center}
-footer.site-footer .footer-brand p,footer.contact-footer .footer-brand p,footer.shell .footer-brand p{
- max-width:390px!important;margin:22px 0 12px!important;color:#C6C6C6!important;font-size:13px!important;line-height:1.75!important;
-}
-footer.site-footer .footer-location,footer.contact-footer .footer-location,footer.shell .footer-location{
- display:block!important;color:#A8A8A8!important;font-size:12px!important;line-height:1.65!important;
-}
-footer.site-footer .footer-nav-group,footer.contact-footer .footer-nav-group,footer.shell .footer-nav-group{
- display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:12px!important;
-}
-footer.site-footer .footer-nav-group h2,footer.contact-footer .footer-nav-group h2,footer.shell .footer-nav-group h2{
- margin:4px 0 6px!important;color:#FFFFFF!important;font-size:13px!important;font-weight:600!important;letter-spacing:.02em!important;
-}
-footer.site-footer .footer-nav-group a,footer.contact-footer .footer-nav-group a,footer.shell .footer-nav-group a{
- color:#D0D0D0!important;font-size:13px!important;font-weight:400!important;line-height:1.5!important;text-decoration:none!important;
- transition:color .12s ease-out!important;
-}
-footer.site-footer .footer-nav-group a:hover,footer.contact-footer .footer-nav-group a:hover,footer.shell .footer-nav-group a:hover{
- color:#78A9FF!important;text-decoration:underline!important;text-underline-offset:4px!important;
-}
-footer.site-footer .footer-nav-group a:focus-visible,footer.contact-footer .footer-nav-group a:focus-visible,footer.shell .footer-nav-group a:focus-visible{
- outline:2px solid #78A9FF!important;outline-offset:3px!important;
-}
-footer.site-footer .footer-copyright,footer.contact-footer .footer-copyright,footer.shell .footer-copyright{
- grid-column:1/-1!important;display:block!important;padding-top:18px!important;border-top:1px solid #393939!important;
- color:#A8A8A8!important;font-size:11px!important;line-height:1.6!important;
-}
-@media(max-width:760px){
- footer.site-footer .footer-inner,footer.contact-footer .footer-inner,footer.shell .footer-inner{
-  grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;column-gap:28px!important;row-gap:30px!important;
- }
- footer.site-footer .footer-brand,footer.contact-footer .footer-brand,footer.shell .footer-brand{grid-column:1/-1!important}
-}
-@media(max-width:480px){
- footer.site-footer,footer.contact-footer,footer.shell{padding:36px 0 22px!important}
- footer.site-footer .footer-inner,footer.contact-footer .footer-inner,footer.shell .footer-inner{
-  width:calc(100% - 36px)!important;grid-template-columns:1fr 1fr!important;column-gap:18px!important;row-gap:26px!important;
- }
- .site-footer .footer-brand-logo{width:190px}
- footer.site-footer .footer-brand p,footer.contact-footer .footer-brand p,footer.shell .footer-brand p{margin-top:17px!important}
- footer.site-footer .footer-nav-group,footer.contact-footer .footer-nav-group,footer.shell .footer-nav-group{gap:11px!important}
-}
-
-
-/* Universal footer baseline also covers older detail-page footer markup. */
-body>footer{
- display:block!important;width:100%!important;margin:0!important;padding:44px 0 28px!important;
- background:#161616!important;color:#FFFFFF!important;border:0!important;border-top:1px solid #393939!important;
- font-family:"IBM Plex Sans",Arial,sans-serif!important;font-size:13px!important;line-height:1.7!important;
-}
-body>footer>div,body>footer .wrap,body>footer .footer-inner,body>footer .section-wrap,body>footer .page-wrap{
- width:min(1160px,calc(100% - 48px))!important;margin:0 auto!important;
-}
-body>footer a{color:#F4F4F4!important;text-decoration:none!important;font-weight:500!important}
-body>footer a:hover{color:#78A9FF!important;text-decoration:underline!important;text-underline-offset:4px!important}
-body>footer p{max-width:760px!important;color:#C6C6C6!important;line-height:1.75!important}
-body>footer small{display:block!important;padding-top:15px!important;border-top:1px solid #393939!important;color:#A8A8A8!important;font-size:11px!important}
-@media(max-width:560px){body>footer{padding:34px 0 22px!important}body>footer>div,body>footer .wrap,body>footer .footer-inner,body>footer .section-wrap,body>footer .page-wrap{width:calc(100% - 32px)!important}}
-
-
 /* Lock the shared navigation typography so page-specific styles cannot alter it. */
 html body header.site-header nav#primary-nav,
 html body header.site-header nav#primary-nav > a{
@@ -961,58 +885,88 @@ body.home-page :is(.problem-grid h3,.work-card h3,.audience-card h3,.engagement-
 }
 
 
-/* Consistent closing invitation and footer across every public page. */
-.global-contact-cta{
- display:block!important;width:100%!important;margin:0!important;padding:clamp(44px,6vw,76px) 0!important;
- background:#F4F4F4!important;color:#161616!important;border-top:1px solid #E0E0E0!important;
- font-family:"IBM Plex Sans",Arial,sans-serif!important;
-}
-.global-contact-inner{
- width:min(1160px,calc(100% - 48px))!important;margin:0 auto!important;
- display:grid!important;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr)!important;
- gap:clamp(28px,5vw,72px)!important;align-items:center!important;
-}
+/* Shared IBM Carbon closing invitation. */
+.global-contact-cta{display:block!important;width:100%!important;margin:0!important;padding:clamp(44px,6vw,76px) 0!important;background:#F4F4F4!important;color:#161616!important;border-top:1px solid #E0E0E0!important;font-family:"IBM Plex Sans",Arial,sans-serif!important}
+.global-contact-inner{width:min(1160px,calc(100% - 48px))!important;margin:0 auto!important;display:grid!important;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr)!important;gap:clamp(28px,5vw,72px)!important;align-items:center!important}
 .global-contact-copy{min-width:0!important}
-.global-contact-eyebrow{
- margin:0 0 16px!important;color:#525252!important;font:600 11px/1.5 "IBM Plex Mono",monospace!important;
- letter-spacing:.09em!important;text-transform:uppercase!important;
-}
-.global-contact-copy h2{
- max-width:700px!important;margin:0 0 18px!important;color:#161616!important;
- font:400 clamp(30px,3.4vw,44px)/1.16 "IBM Plex Sans",Arial,sans-serif!important;letter-spacing:-.035em!important;
-}
-.global-contact-copy>p:last-child{
- max-width:700px!important;margin:0!important;color:#393939!important;
- font:400 15px/1.7 "IBM Plex Sans",Arial,sans-serif!important;
-}
+.global-contact-eyebrow{margin:0 0 16px!important;color:#525252!important;font:600 11px/1.5 "IBM Plex Mono",monospace!important;letter-spacing:.09em!important;text-transform:uppercase!important}
+.global-contact-copy h2{max-width:700px!important;margin:0 0 18px!important;color:#161616!important;font:400 clamp(30px,3.4vw,44px)/1.16 "IBM Plex Sans",Arial,sans-serif!important;letter-spacing:-.035em!important}
+.global-contact-copy>p:last-child{max-width:700px!important;margin:0!important;color:#393939!important;font:400 15px/1.7 "IBM Plex Sans",Arial,sans-serif!important}
 .global-contact-actions{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:12px!important;min-width:0!important}
-.global-contact-actions a{
- box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:space-between!important;
- gap:14px!important;min-height:50px!important;padding:13px 17px!important;
- font:500 14px/1.4 "IBM Plex Sans",Arial,sans-serif!important;text-decoration:none!important;
-}
+.global-contact-actions a{box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:14px!important;min-height:50px!important;padding:13px 17px!important;font:500 14px/1.4 "IBM Plex Sans",Arial,sans-serif!important;text-decoration:none!important}
 .global-cta-primary{background:#0F62FE!important;border:1px solid #0F62FE!important;color:#FFFFFF!important}
 .global-cta-primary:hover{background:#0353E9!important;border-color:#0353E9!important;color:#FFFFFF!important}
 .global-cta-secondary{background:transparent!important;border:1px solid #8D8D8D!important;color:#161616!important}
 .global-cta-secondary:hover{background:#E8E8E8!important;border-color:#525252!important;color:#161616!important}
 .global-contact-actions a:focus-visible{outline:2px solid #0F62FE!important;outline-offset:3px!important}
-footer.site-footer .footer-brand-name{
- display:block!important;width:max-content!important;max-width:100%!important;margin:14px 0 0!important;
- color:#FFFFFF!important;font:600 15px/1.45 "IBM Plex Sans",Arial,sans-serif!important;text-decoration:none!important;
+
+/* One authoritative IBM Carbon footer. This block is the only shared footer design. */
+html body footer.site-footer{
+ box-sizing:border-box!important;display:block!important;position:relative!important;isolation:isolate!important;
+ width:100%!important;max-width:none!important;margin:0!important;padding:56px 0 24px!important;
+ background:#161616!important;color:#F4F4F4!important;border:0!important;border-top:1px solid #393939!important;
+ border-radius:0!important;box-shadow:none!important;font:400 14px/1.6 "IBM Plex Sans",Arial,sans-serif!important;
+ text-align:left!important;
 }
-footer.site-footer .footer-brand-name:hover{color:#A6C8FF!important;text-decoration:underline!important;text-underline-offset:3px!important}
-footer.site-footer .footer-brand p{color:#E0E0E0!important}
-footer.site-footer .footer-location{color:#C6C6C6!important}
-footer.site-footer .footer-nav-group h2{color:#FFFFFF!important}
-footer.site-footer .footer-nav-group a{color:#E0E0E0!important}
-footer.site-footer .footer-copyright{color:#C6C6C6!important}
+html body footer.site-footer *{box-sizing:border-box!important;max-width:100%}
+html body footer.site-footer .footer-inner{
+ width:min(1160px,calc(100% - 48px))!important;margin:0 auto!important;padding:0!important;
+ display:grid!important;grid-template-columns:minmax(280px,1.55fr) minmax(150px,.7fr) minmax(150px,.7fr)!important;
+ column-gap:64px!important;row-gap:36px!important;align-items:start!important;
+}
+html body footer.site-footer .footer-brand{display:flex!important;flex-direction:column!important;align-items:flex-start!important;min-width:0!important}
+html body footer.site-footer .footer-logo-link{
+ display:inline-flex!important;align-items:center!important;justify-content:flex-start!important;width:auto!important;
+ margin:0!important;padding:10px 12px!important;background:#FFFFFF!important;border:0!important;border-radius:0!important;
+ text-decoration:none!important;box-shadow:none!important;
+}
+html body footer.site-footer .footer-brand-logo{display:block!important;width:210px!important;height:auto!important;max-height:52px!important;object-fit:contain!important;object-position:left center!important}
+html body footer.site-footer .footer-brand-name{
+ display:block!important;width:auto!important;margin:16px 0 0!important;padding:0!important;
+ color:#FFFFFF!important;background:transparent!important;border:0!important;
+ font:600 15px/1.45 "IBM Plex Sans",Arial,sans-serif!important;text-decoration:none!important;
+}
+html body footer.site-footer .footer-brand-name:hover{color:#A6C8FF!important;text-decoration:underline!important;text-underline-offset:3px!important}
+html body footer.site-footer .footer-brand p{
+ display:block!important;max-width:390px!important;margin:14px 0 12px!important;padding:0!important;
+ color:#C6C6C6!important;font:400 13px/1.75 "IBM Plex Sans",Arial,sans-serif!important;
+}
+html body footer.site-footer .footer-location{display:block!important;margin:0!important;color:#A8A8A8!important;font:400 12px/1.65 "IBM Plex Sans",Arial,sans-serif!important}
+html body footer.site-footer .footer-nav-group{
+ display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:12px!important;
+ min-width:0!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important;
+}
+html body footer.site-footer .footer-nav-group h2{
+ display:block!important;margin:2px 0 8px!important;padding:0!important;color:#FFFFFF!important;
+ font:600 13px/1.5 "IBM Plex Sans",Arial,sans-serif!important;letter-spacing:.02em!important;text-transform:none!important;
+}
+html body footer.site-footer .footer-nav-group a{
+ display:inline-block!important;width:auto!important;margin:0!important;padding:0!important;
+ color:#C6C6C6!important;background:transparent!important;border:0!important;border-radius:0!important;
+ font:400 13px/1.5 "IBM Plex Sans",Arial,sans-serif!important;text-decoration:none!important;
+ box-shadow:none!important;transition:color .12s ease-out!important;
+}
+html body footer.site-footer .footer-nav-group a:hover{color:#78A9FF!important;text-decoration:underline!important;text-underline-offset:4px!important}
+html body footer.site-footer a:focus-visible{outline:2px solid #78A9FF!important;outline-offset:4px!important}
+html body footer.site-footer .footer-copyright{
+ grid-column:1/-1!important;display:block!important;width:100%!important;margin:0!important;padding:18px 0 0!important;
+ border:0!important;border-top:1px solid #393939!important;background:transparent!important;color:#A8A8A8!important;
+ font:400 11px/1.6 "IBM Plex Sans",Arial,sans-serif!important;
+}
 @media(max-width:760px){
+ html body footer.site-footer .footer-inner{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;column-gap:28px!important;row-gap:30px!important}
+ html body footer.site-footer .footer-brand{grid-column:1/-1!important}
  .global-contact-inner{grid-template-columns:1fr!important;gap:26px!important}
  .global-contact-actions{max-width:520px!important}
 }
 @media(max-width:480px){
+ html body footer.site-footer{padding:38px 0 22px!important}
+ html body footer.site-footer .footer-inner{width:calc(100% - 36px)!important;grid-template-columns:1fr 1fr!important;column-gap:18px!important;row-gap:26px!important}
+ html body footer.site-footer .footer-brand-logo{width:190px!important}
+ html body footer.site-footer .footer-nav-group{gap:11px!important}
  .global-contact-inner{width:calc(100% - 36px)!important}
  .global-contact-copy h2{font-size:32px!important}
  .global-contact-copy>p:last-child{font-size:14px!important}
  .global-contact-actions a{font-size:13px!important}
 }
+@media(prefers-reduced-motion:reduce){html body footer.site-footer .footer-nav-group a{transition:none!important}}
