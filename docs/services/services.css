@@ -49,10 +49,16 @@
 @media(prefers-reduced-motion:reduce){.service-selector-card{animation:none;transition:none}.service-selector-card:hover{transform:none}.service-selector-arrow{transition:none}}
 
 
-/* IBM Carbon-inspired green interaction treatment for the specialist service selector. */
-.service-selector-card{background:#defbe6;border-color:#a7f0ba}
-.service-selector-number{display:grid;place-items:center;width:30px;height:30px;background:#a7f0ba;color:#044317;border-radius:2px}
+/* IBM Carbon white theme by default; green is reserved for interaction. */
+.service-selector-card{background:#fff;border-color:#e0e0e0;color:#161616}
+.service-selector-number{display:grid;place-items:center;width:30px;height:30px;background:#f4f4f4;color:#525252;border-radius:2px;transition:background-color .2s ease,color .2s ease}
 .service-selector-arrow{color:#198038}
-.service-selector-card:hover{background:#a7f0ba;border-color:#198038;box-shadow:0 2px 8px rgba(25,128,56,.14)}
+.service-selector-card:hover,
+.service-selector-card:active{background:#defbe6;border-color:#198038;box-shadow:0 2px 8px rgba(25,128,56,.14)}
+.service-selector-card:hover .service-selector-number,
+.service-selector-card:active .service-selector-number{background:#198038;color:#fff}
+.service-selector-card:hover .service-selector-name,
+.service-selector-card:active .service-selector-name{color:#044317}
 .service-selector-card:focus-visible{outline-color:#198038}
-@media(prefers-reduced-motion:reduce){.service-selector-card:hover{background:#a7f0ba}}
+.service-selector-card:focus-visible .service-selector-number{background:#198038;color:#fff}
+@media(prefers-reduced-motion:reduce){.service-selector-card:hover,.service-selector-card:active{background:#defbe6}}
