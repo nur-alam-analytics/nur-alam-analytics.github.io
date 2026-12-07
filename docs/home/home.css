@@ -19,12 +19,12 @@ body.home-page .card-number{margin:0 0 18px;color:#525252;font:500 11px/1.5 "IBM
 body.home-page .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:56px;min-height:0;padding-block:82px 88px;background:#fff}
 body.home-page .hero-copy{min-width:0}
 body.home-page .hero h1{max-width:760px;margin:0;color:#161616;font:600 clamp(44px,5vw,64px)/1.08 "IBM Plex Sans",Arial,sans-serif;letter-spacing:-.045em}
-body.home-page .hero h1 span{display:block;margin-top:8px;color:#0f62fe;font-weight:400}
+body.home-page .hero h1 span{display:block;margin-top:8px;color:#0043ce;font-weight:400}
 body.home-page .hero-lede{max-width:650px;margin:20px 0 0;color:#393939;font:400 16px/1.62 "IBM Plex Sans",Arial,sans-serif}
 body.home-page .hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-top:26px}
-body.home-page .button-primary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border:0;border-radius:0;background:#0f62fe;color:#fff;font:600 14px/1.2 "IBM Plex Sans",Arial,sans-serif}
-body.home-page .button-primary:hover{background:#0043ce}
-body.home-page .text-link{color:#0f62fe;font:600 14px/1.5 "IBM Plex Sans",Arial,sans-serif}
+body.home-page .button-primary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border:0;border-radius:0;background:#0043ce;color:#fff;font:600 14px/1.2 "IBM Plex Sans",Arial,sans-serif}
+body.home-page .button-primary:hover{background:#002d9c}
+body.home-page .text-link{color:#0043ce;font:600 14px/1.5 "IBM Plex Sans",Arial,sans-serif}
 body.home-page .text-link:hover{text-decoration:underline}
 body.home-page .hero-proofline{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;color:#525252;font-size:12px;line-height:1.5}
 body.home-page .hero-media{min-width:0}
@@ -69,7 +69,7 @@ body.home-page :is(.problem-grid h3,.work-card h3,.audience-card h3,.engagement-
 body.home-page :is(.problem-grid p,.work-card p,.audience-card p,.engagement-card p,.engagement-card li,.free-tool-card p){margin:0;color:#525252;font:400 15px/1.6 "IBM Plex Sans",Arial,sans-serif}
 body.home-page .problem-grid b,
 body.home-page .work-card>b,
-body.home-page .free-tool-card>b{display:block;margin-top:18px;color:#0f62fe;font:600 13px/1.5 "IBM Plex Sans",Arial,sans-serif}
+body.home-page .free-tool-card>b{display:block;margin-top:18px;color:#0043ce;font:600 13px/1.5 "IBM Plex Sans",Arial,sans-serif}
 body.home-page .work-heading{display:flex;align-items:end;justify-content:space-between;gap:24px}
 body.home-page .work-heading .section-intro{max-width:700px}
 body.home-page .work-heading .text-link{padding-bottom:6px;white-space:nowrap}
@@ -100,7 +100,7 @@ body.home-page .engagement-card ul{margin:0;padding-left:18px;color:#525252;font
 body.home-page .engagement-card li{margin:4px 0}
 body.home-page .engagement-output{display:flex;flex-direction:column;gap:5px;margin-top:auto;padding-top:14px;border-top:1px solid #e0e0e0;color:#525252;font-size:13px;line-height:1.55}
 body.home-page .engagement-output strong{color:#161616}
-body.home-page .engagement-card>a{color:#0f62fe;font-size:13px;font-weight:600}
+body.home-page .engagement-card>a{color:#0043ce;font-size:13px;font-weight:600}
 body.home-page .engagement-note{margin:20px 0 0;color:#525252;font-size:13px;line-height:1.6}
 body.home-page .free-tools-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px}
 body.home-page .free-tool-card{min-height:220px}
@@ -108,7 +108,7 @@ body.home-page .free-tool-card>span{margin:0}
 body.home-page .free-tool-card h3{margin-top:14px}
 body.home-page .free-tool-card>b{margin-top:auto;padding-top:18px}
 body.home-page .tools-footer{display:flex;justify-content:space-between;gap:16px;margin-top:24px;padding-top:18px;border-top:1px solid #e0e0e0;color:#525252;font-size:13px}
-body.home-page .tools-footer a{color:#0f62fe;font-weight:600}
+body.home-page .tools-footer a{color:#0043ce;font-weight:600}
 body.home-page .faq-inner .section-intro{margin-bottom:32px}
 body.home-page .faq-list{max-width:1040px;border-top:1px solid #e0e0e0}
 body.home-page .faq-list details{border-bottom:1px solid #e0e0e0}
@@ -125,13 +125,7 @@ body.home-page .closing-inner{display:flex;align-items:center;justify-content:sp
 body.home-page .closing h2{max-width:760px;margin:0;color:#fff;font:600 clamp(32px,3.4vw,44px)/1.15 "IBM Plex Sans",Arial,sans-serif;letter-spacing:-.035em}
 body.home-page .closing p:not(.eyebrow){max-width:680px;margin:16px 0 0;color:#c6c6c6;font:400 15px/1.65 "IBM Plex Sans",Arial,sans-serif}
 body.home-page .closing .eyebrow{color:#c6c6c6}
-body.home-page .site-footer{background:#fff;border-top:1px solid #e0e0e0}
-body.home-page .footer-inner{width:min(1280px,calc(100% - 64px));margin-inline:auto}
-body.home-page .footer-inner p{max-width:650px;color:#525252;font-size:12px;line-height:1.6}
-body.home-page .footer-links{display:flex;flex-wrap:wrap;gap:12px 18px}
-body.home-page .footer-links a{color:#525252;font-size:12px}
-body.home-page .footer-links a:hover{color:#0f62fe}
-body.home-page .footer-inner small{color:#6f6f6f;font-size:11px}
+/* Footer layout and contrast are owned by the shared site-chrome stylesheet. */
 @media(max-width:1100px){
  body.home-page .brand-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
  body.home-page .hero{gap:36px}
@@ -184,25 +178,3 @@ body.home-page .footer-inner small{color:#6f6f6f;font-size:11px}
  body.home-page *::after{animation:none!important;transition:none!important}
 }
 
-/* Keep homepage type scale authoritative over legacy shared hero rules. */
-body.home-page .hero h1{
-  font-size:clamp(44px,5vw,64px)!important;
-  line-height:1.08!important;
-  letter-spacing:-.045em!important;
-}
-body.home-page .hero-lede{
-  font-size:16px!important;
-  line-height:1.62!important;
-}
-body.home-page .section-lede{
-  font-size:16px!important;
-  line-height:1.6!important;
-}
-@media(max-width:700px){
-  body.home-page .hero h1{
-    font-size:clamp(38px,10vw,48px)!important;
-    line-height:1.1!important;
-  }
-  body.home-page .hero-lede{font-size:15px!important;line-height:1.6!important}
-  body.home-page .section-lede{font-size:15px!important}
-}
