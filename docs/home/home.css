@@ -205,6 +205,14 @@ body.home-page :is(a,button,summary):focus-visible{outline:2px solid #0f62fe;out
   body.home-page .faq-list details p{padding:0 28px 20px 2px;font-size:14px}
   body.home-page .closing{padding-block:48px}
 }
+@media(max-width:700px){
+  body#top.home-page .hero{gap:26px;padding-block:44px 48px}
+  body.home-page .hero-media{width:100%;max-width:none}
+  body.home-page .video-frame{aspect-ratio:16/9}
+  body.home-page .hero-signature{gap:12px;margin-top:14px;padding-top:14px}
+  body.home-page .hero-signature img{width:48px;height:48px;flex-basis:48px}
+  body.home-page .hero-actions .button-primary{min-height:48px}
+}
 @media(max-width:420px){
   body.home-page .hero-actions{align-items:stretch;flex-direction:column}
   body.home-page .hero-actions .button-primary{width:100%}
