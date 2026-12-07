@@ -48,6 +48,16 @@ Paste a Resend API key when prompted. The Worker currently uses Resend's test se
 
 No Gemini/OpenAI API key is needed. The AI binding is managed by Cloudflare and is not exposed in the browser.
 
+## Privacy and message handling
+
+- Visitor chat messages are sent to this Worker and Cloudflare Workers AI to generate replies. The browser sends up to the eight most recent conversation turns for context.
+- The browser keeps chat history in page memory only; reloading the page clears it. The Worker does not intentionally persist chat transcripts or log visitor message content.
+- Cloudflare receives request metadata, including the visitor IP used by the rate limiter.
+- When a visitor submits the chatbot project inquiry form, the visitor's name, email, optional company, project description and up to eight recent chat turns are sent to the Worker. The Worker forwards this information to the configured business inbox through Resend.
+- The chatbot lead form requires explicit consent before submission. The separate website contact form is handled by Web3Forms.
+- Do not request passwords, payment information, confidential business information or identifiable customer records through chat or either enquiry form.
+- The public website privacy notice is at https://nur-alam-analytics.github.io/privacy/.
+
 ## Important configuration notes
 
 - The Worker accepts browser requests only from `https://nur-alam-analytics.github.io`. The model response parser supports both Workers AI's `response` field and OpenAI-compatible `choices[0].message.content` output.
