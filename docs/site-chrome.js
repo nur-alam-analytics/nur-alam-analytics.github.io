@@ -70,7 +70,7 @@
   button.addEventListener('click',()=>{const open=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!open));button.setAttribute('aria-label',open?'Open navigation':'Close navigation');nav.classList.toggle('is-open',!open)});
   nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeNav));
   document.addEventListener('click',event=>{if(!header.contains(event.target))closeNav()});
-  document.addEventListener('keydown',event=>{if(event.key==='Escape')closeNav()});
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('is-open')){closeNav();button.focus()}});
   window.addEventListener('resize',()=>{if(window.innerWidth>1120)closeNav()});
  }
 
