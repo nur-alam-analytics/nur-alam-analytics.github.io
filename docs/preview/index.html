@@ -29,6 +29,22 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 .offer-list{border-top:1px solid var(--line)}.offer{padding:30px 0 34px;border-bottom:1px solid var(--line)}.offer-top{display:flex;justify-content:space-between;gap:16px;align-items:center}.offer-tag{font:10px var(--mono);letter-spacing:.1em;color:var(--muted)}.offer h3{font:700 clamp(25px,3vw,34px)/1.15 var(--sans);letter-spacing:-.035em;margin:17px 0 8px}.offer h4{font-size:15px;margin:0 0 10px;font-weight:600}.offer p{font-size:14px;line-height:1.85;color:var(--muted);max-width:760px;margin:0 0 18px}.engagement-path{margin:0;padding:28px 0;border-bottom:1px solid var(--line)}.engagement-path>h3{font-size:clamp(23px,3vw,32px);letter-spacing:-.035em;margin:8px 0 25px}.engagement-path ol{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;padding:0;list-style:none;counter-reset:steps}.engagement-path li{counter-increment:steps;border-top:2px solid var(--blue);padding-top:14px;font-size:14px;font-weight:600}.engagement-path li:before{content:"0" counter(steps);display:block;font:11px var(--mono);color:var(--blue);margin-bottom:12px}.about-more{margin-top:44px;padding-top:32px;border-top:1px solid var(--line);max-width:780px}.about-more h2{font:700 clamp(25px,3vw,34px)/1.15 var(--sans);margin:0 0 16px}.about-more p{font-size:14px;line-height:1.85;color:var(--muted)}.engagement-path>h3{font-size:clamp(23px,3vw,32px);letter-spacing:-.035em;margin:8px 0 25px}.path-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.path-grid article{border-top:2px solid var(--blue);padding-top:15px}.path-grid article>span{font:11px var(--mono);color:var(--blue)}.path-grid h4{font-size:17px;margin:12px 0 8px}.path-grid p{font-size:12px;line-height:1.75;color:var(--muted);margin:0}.case-label{font:10px var(--mono);letter-spacing:.12em;color:var(--blue);margin:23px 0 8px}.case-label:first-of-type{margin-top:22px}
 @media(max-width:700px){.engagement-path ol{grid-template-columns:1fr;gap:18px}.engagement-path{padding:22px 0}}
 
+
+/* Case-study evidence visuals */
+.case-visual{height:190px;margin:20px 0 22px;background:#f3f6fa;border:1px solid #e0e6ef;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center}
+.case-visual img{display:block;width:100%;height:100%;object-fit:contain;padding:10px}
+.case-visual .viz-inner{width:100%;padding:20px 22px}
+.viz-meta{display:flex;justify-content:space-between;gap:12px;font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#64748b;margin-bottom:19px}
+.viz-big{font:700 35px/1 var(--sans);letter-spacing:-.05em;color:var(--blue)}
+.viz-sub{font-size:10px;color:#596579;margin-top:6px}
+.viz-bars{display:grid;gap:12px;margin-top:17px}
+.viz-bar-row{display:grid;grid-template-columns:105px 1fr 42px;gap:10px;align-items:center;font-size:10px;color:#536174}
+.viz-track{height:9px;background:#dfe6f0;overflow:hidden}
+.viz-fill{height:100%;background:var(--blue)}
+.viz-fill.muted{background:#9aa9bd}
+.viz-foot{font:9px var(--mono);color:#718096;margin-top:13px}
+@media(max-width:700px){.case-visual{height:175px}.case-visual .viz-inner{padding:17px}.viz-bar-row{grid-template-columns:88px 1fr 38px;gap:7px}}
+
 /* Portfolio proof, case studies and tool marks */
 .proof-strip{padding:34px 0 38px;background:#f3f6fa;border-top:1px solid #e1e7ef;border-bottom:1px solid #e1e7ef}
 .proof-strip-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:22px}
@@ -142,6 +158,7 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 <div class="case-grid">
 <article class="case-card featured">
 <div class="case-kicker"><span>01 / DEMAND PLANNING</span><span>STOCKSENSE · UCI DATA</span></div>
+<div class="case-visual"><img src="https://raw.githubusercontent.com/nur-alam-analytics/stocksense/main/assets/forecast_vs_actual.png" alt="StockSense forecast versus actual demand chart" loading="lazy"></div>
 <h3>Can better forecasts reduce stockouts without hiding the inventory trade-off?</h3>
 <p>Built a SKU-level forecasting and reorder recommendation workflow, then backtested it against a last-month-average baseline across 10 products and three historical test windows per SKU.</p>
 <div class="case-metrics">
@@ -155,6 +172,7 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 </article>
 <article class="case-card">
 <div class="case-kicker"><span>02 / CUSTOMER VALUE</span><span>CDNOW · HISTORICAL DATA</span></div>
+<div class="case-visual" role="img" aria-label="Holdout revenue concentration: top-ranked 20 percent of customers captured 69.3 percent of revenue, compared with a 20 percent random-selection reference"><div class="viz-inner"><div class="viz-meta"><span>HOLDOUT REVENUE CONCENTRATION</span><span>TOP 20% RANKED</span></div><div class="viz-big">69.3%</div><div class="viz-sub">of holdout revenue captured by the top-ranked customer quintile</div><div class="viz-bars"><div class="viz-bar-row"><span>Ranked top 20%</span><div class="viz-track"><div class="viz-fill" style="width:69.3%"></div></div><b>69.3%</b></div><div class="viz-bar-row"><span>Random 20% ref.</span><div class="viz-track"><div class="viz-fill muted" style="width:20%"></div></div><b>20.0%</b></div></div><div class="viz-foot">OBSERVED HOLDOUT SHARE · NOT INCREMENTAL CAMPAIGN LIFT</div></div></div>
 <h3>Which customers account for future revenue in a defined holdout period?</h3>
 <p>Compared an RFM heuristic, BG/NBD with Gamma-Gamma and supervised models using a time-based calibration and 39-week holdout design across 23,570 customers.</p>
 <div class="case-metrics">
@@ -166,6 +184,7 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 </article>
 <article class="case-card">
 <div class="case-kicker"><span>03 / CUSTOMER RETENTION</span><span>ZEPHYR RETAIL · PORTFOLIO SCENARIO</span></div>
+<div class="case-visual" role="img" aria-label="Churn ranking holdout: top-scored 10 percent captured 45.5 percent of churn labels compared with 10 percent prevalence baseline"><div class="viz-inner"><div class="viz-meta"><span>HOLDOUT RANKING QUALITY</span><span>TOP SCORE DECILE</span></div><div class="viz-big">4.55×</div><div class="viz-sub">churn concentration versus the holdout prevalence baseline</div><div class="viz-bars"><div class="viz-bar-row"><span>Top score 10%</span><div class="viz-track"><div class="viz-fill" style="width:45.5%"></div></div><b>45.5%</b></div><div class="viz-bar-row"><span>Baseline 10%</span><div class="viz-track"><div class="viz-fill muted" style="width:10%"></div></div><b>10.0%</b></div></div><div class="viz-foot">45.5% OF CHURN LABELS IN TOP 10% OF SCORES</div></div></div>
 <h3>Can a limited review team prioritise customers with higher churn scores?</h3>
 <p>Built a leakage-conscious classification workflow, compared an interpretable Logistic Regression model with a Random Forest challenger, and evaluated ranking quality on a holdout sample.</p>
 <div class="case-metrics">
@@ -179,6 +198,7 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 </article>
 <article class="case-card">
 <div class="case-kicker"><span>04 / SALES FORECASTING</span><span>ROSSMANN · PUBLIC DATA</span></div>
+<div class="case-visual"><img src="https://raw.githubusercontent.com/nur-alam-analytics/sales-forecasting-rossmann/main/outputs/model_comparison.png" alt="Rossmann sales forecasting model comparison chart" loading="lazy"></div>
 <h3>How accurately can daily store sales be forecast—and what drives the result?</h3>
 <p>Compared linear regression, Random Forest and XGBoost using a rolling daily evaluation, then translated model diagnostics into operational questions about promotions, store formats and recent sales momentum.</p>
 <div class="case-metrics">
