@@ -34,22 +34,33 @@
  if(header){
   header.innerHTML='<div class="header-inner"><a class="wordmark" href="/" aria-label="Nur A Alam homepage"><img class="brand-logo" src="/assets/nur-a-alam-logo.svg" alt="Nur A Alam, Customer and Commercial Analytics"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button><nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"></nav><a class="header-cta" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer"><span class="header-cta-full">Book a Free 20-Min Fit Review</span><span class="header-cta-short">Free 20-min review</span><span aria-hidden="true">↗</span></a></div>';
  }
- const ctaMarkup='<section class="global-contact-cta" aria-labelledby="global-contact-title"><div class="global-contact-inner"><div class="global-contact-copy"><p class="global-contact-eyebrow">BRING ONE COMMERCIAL QUESTION</p><h2 id="global-contact-title">Let’s find out what the data can tell you.</h2><p>We will discuss what you are trying to improve, which data may help answer it and whether a focused analytics project makes sense, so you leave with a clearer next step either way.</p></div><div class="global-contact-actions"><a class="global-cta-primary" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a Free 20-Minute Analytics Fit Review <span aria-hidden="true">↗</span></a><a class="global-cta-secondary" href="/resources/">Explore free tools &amp; calculators <span aria-hidden="true">↗</span></a></div></div></section>';
+ const pagePath=window.location.pathname;
+ const pageH1=(document.querySelector('main h1')?.textContent||'').trim();
+ const ctaCopy=(()=>{
+  if(pagePath==='/')return {eyebrow:'BRING ONE COMMERCIAL QUESTION',title:'Let’s find out what the data can tell you.',body:'We will discuss what you are trying to improve, which data may help answer it and whether a focused analytics project makes sense, so you leave with a clearer next step either way.',primary:'Book a Free 20-Minute Analytics Fit Review',secondary:'Explore free tools & calculators'};
+  if(pagePath.startsWith('/services/'))return {eyebrow:'TURN CUSTOMER DATA INTO COMMERCIAL ACTION',title:'Which customer or growth decision needs a clearer answer?',body:'Tell me what you are trying to improve. We can explore whether retention, lifetime value, churn, marketing contribution or demand analysis is the right place to start.',primary:'Discuss your analytics challenge',secondary:'Explore free tools & calculators'};
+  if(pagePath.startsWith('/projects/'))return {eyebrow:'HAVE A QUESTION LIKE THIS?',title:'Let’s explore what your own data could reveal.',body:'Bring a commercial question, and we can identify the evidence, analysis and practical next step that would help answer it.',primary:'Discuss a project',secondary:'Explore specialist services'};
+  if(pagePath.startsWith('/sample-reports/'))return {eyebrow:'FROM REPORTING TO DECISION',title:'What would you want your data to explain?',body:'Use these examples as a starting point for a focused conversation about the decisions, measures and customer patterns that matter to your business.',primary:'Discuss your reporting needs',secondary:'Explore free tools & calculators'};
+  if(pagePath.startsWith('/about/'))return {eyebrow:'WORK DIRECTLY WITH YOUR ANALYTICS PARTNER',title:'Let’s start with the business question.',body:'Tell me what you want to understand or improve. We can assess the data, the decision and whether a focused analytics project is a sensible next step.',primary:'Book a Free 20-Minute Analytics Fit Review',secondary:'Explore specialist services'};
+  if(pagePath.startsWith('/resources/')||pagePath.startsWith('/tools/'))return {eyebrow:'PUT YOUR RESULTS IN CONTEXT',title:'Need help turning a calculation into a decision?',body:'If a result raises a bigger question about customers, profitability or growth, we can discuss what additional analysis would make the answer more useful.',primary:'Discuss what your results mean',secondary:'Explore specialist services'};
+  if(pagePath.startsWith('/insights/'))return {eyebrow:'TAKE THE NEXT STEP',title:'How does this question show up in your business?',body:'If this analysis connects to a decision you are facing, let’s discuss what your own customer and commercial data can tell you.',primary:'Discuss your business question',secondary:'Explore free tools & calculators'};
+  if(pagePath.startsWith('/faq/'))return {eyebrow:'STILL HAVE A QUESTION?',title:'Let’s talk through your situation.',body:'Share the decision you are trying to make and we can work out whether a focused analytics conversation would be useful.',primary:'Book a Free 20-Minute Analytics Fit Review',secondary:'Explore specialist services'};
+  return null;
+ })();
+ const ctaMarkup=ctaCopy?'<section class="global-contact-cta" aria-labelledby="global-contact-title"><div class="global-contact-inner"><div class="global-contact-copy"><p class="global-contact-eyebrow">'+ctaCopy.eyebrow+'</p><h2 id="global-contact-title">'+ctaCopy.title+'</h2><p>'+ctaCopy.body+'</p></div><div class="global-contact-actions"><a class="global-cta-primary" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">'+ctaCopy.primary+' <span aria-hidden="true">↗</span></a><a class="global-cta-secondary" href="'+(ctaCopy.secondary.includes('specialist')?'/services/':'/resources/')+'">'+ctaCopy.secondary+' <span aria-hidden="true">↗</span></a></div></div></section>':'';
  const existingCtas=Array.from(document.querySelectorAll('.global-contact-cta'));
  let cta=existingCtas.shift()||null;
  existingCtas.forEach(node=>node.remove());
- if(cta){cta.outerHTML=ctaMarkup;cta=document.querySelector('.global-contact-cta');}
- else{const ctaHolder=document.createElement('div');ctaHolder.innerHTML=ctaMarkup;cta=ctaHolder.firstElementChild;}
+ if(cta&&ctaMarkup){cta.outerHTML=ctaMarkup;cta=document.querySelector('.global-contact-cta');}
+ else if(cta)cta.remove();
+ else if(ctaMarkup){const ctaHolder=document.createElement('div');ctaHolder.innerHTML=ctaMarkup;cta=ctaHolder.firstElementChild;}
  // Remove legacy top-level footers before inserting the single shared Carbon footer.
  document.querySelectorAll('body > footer').forEach(node=>node.remove());
- const pagePath=window.location.pathname;
- const showGlobalCta=pagePath==='/'||pagePath.startsWith('/about/')||pagePath.startsWith('/projects/')||pagePath.startsWith('/sample-reports/');
+ const showGlobalCta=!!cta&&pagePath!=='/contact/'&&!pagePath.startsWith('/privacy/')&&!pagePath.startsWith('/404')&&!pagePath.startsWith('/home/');
  if(showGlobalCta){
   const main=document.querySelector('main');
   if(main)main.insertAdjacentElement('afterend',cta);
   else document.body.appendChild(cta);
- }else if(cta&&cta.parentNode){
-  cta.remove();
  }
 
  // Stage two: build a new footer from a clean, independent component.
