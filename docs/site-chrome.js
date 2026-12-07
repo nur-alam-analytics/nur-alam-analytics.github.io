@@ -44,7 +44,7 @@
  // will be designed and added separately after the site-wide removal is verified.
  document.querySelectorAll('body > footer').forEach(node=>node.remove());
  const pagePath=window.location.pathname;
- const showGlobalCta=pagePath==='/'||pagePath.startsWith('/about/')||pagePath.startsWith('/services/')||pagePath.startsWith('/projects/')||pagePath.startsWith('/sample-reports/');
+ const showGlobalCta=pagePath==='/'||pagePath.startsWith('/about/')||pagePath.startsWith('/projects/')||pagePath.startsWith('/sample-reports/');
  if(showGlobalCta){
   const main=document.querySelector('main');
   if(main)main.insertAdjacentElement('afterend',cta);
