@@ -10,10 +10,10 @@
  if(!carbon){
   carbon=document.createElement('link');
   carbon.rel='stylesheet';
-  carbon.href='/ibm-carbon.css?v=20261207-shared-system-8';
+  carbon.href='/ibm-carbon.css?v=20261207-shared-system-9';
   carbon.dataset.ibmCarbon='true';
  }
- carbon.setAttribute('href','/ibm-carbon.css?v=20261207-shared-system-8');
+ carbon.setAttribute('href','/ibm-carbon.css?v=20261207-shared-system-9');
  const firstNonFont=links().find(link=>link!==carbon&&!isFont(link));
  head.insertBefore(carbon,firstNonFont||null);
  all=links();
@@ -23,9 +23,9 @@
  if(!chrome){
   chrome=document.createElement('link');
   chrome.rel='stylesheet';
-  chrome.href='/site-chrome.css?v=20261207-shared-system-7';
+  chrome.href='/site-chrome.css?v=20261207-shared-system-9';
  }
- chrome.setAttribute('href','/site-chrome.css?v=20261207-shared-system-7');
+ chrome.setAttribute('href','/site-chrome.css?v=20261207-shared-system-9');
  head.appendChild(chrome);
 })();
 
@@ -57,6 +57,13 @@
  document.querySelectorAll('body > footer.carbon-site-footer').forEach(node=>node.remove());
  const footerHolder=document.createElement('div');footerHolder.innerHTML=footerMarkup;
  document.body.appendChild(footerHolder.firstElementChild);
+ const sharedFooter=document.querySelector('.carbon-site-footer');
+ if(sharedFooter&&'IntersectionObserver' in window){
+  const footerVisibility=new IntersectionObserver(entries=>{
+   document.body.classList.toggle('site-footer-in-view',!!entries[0]?.isIntersecting);
+  },{threshold:0.01});
+  footerVisibility.observe(sharedFooter);
+ }
  // Keep the footer booking action only when the page has no booking action in its main content.
  const hasMainBookingAction=!!document.querySelector('main a[href^="https://calendar.app.google/"]');
  if(showGlobalCta||hasMainBookingAction){const footerBooking=document.querySelector('.carbon-site-footer .carbon-footer-book');if(footerBooking)footerBooking.remove();}
