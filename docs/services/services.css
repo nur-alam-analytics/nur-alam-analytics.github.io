@@ -63,7 +63,8 @@
 .service-selector-card:focus-visible .service-selector-number{background:#198038;color:#fff}
 @media(prefers-reduced-motion:reduce){.service-selector-card:hover,.service-selector-card:active{background:#defbe6}}
 
-/* Match specialist service names to the IBM blue headline accent. */
-.service-selector-name{color:#0f62fe}
+/* Specialist service names: black by default, IBM blue on interaction. */
+.service-selector-name{color:#161616}
 .service-selector-card:hover .service-selector-name,
-.service-selector-card:active .service-selector-name{color:#0f62fe}
+.service-selector-card:active .service-selector-name,
+.service-selector-card:focus-visible .service-selector-name{color:#0f62fe}
