@@ -1621,38 +1621,38 @@ body:has(.hero-art) .search:focus{
 }
 
 /* 404 page: keep the recovery path visually and typographically consistent. */
-body:has(>main .eyebrow){
+body:not(.home-page):has(>main .eyebrow){
   font-family:"IBM Plex Sans",Arial,sans-serif!important;
   background:#F4F4F4!important;
   color:#161616!important;
 }
-body:has(>main .eyebrow) main{
+body:not(.home-page):has(>main .eyebrow) main{
   border:1px solid #C6C6C6!important;
   border-radius:0!important;
   box-shadow:none!important;
 }
-body:has(>main .eyebrow) .eyebrow{
+body:not(.home-page):has(>main .eyebrow) .eyebrow{
   color:#0043CE!important;
   font-family:"IBM Plex Mono",monospace!important;
 }
-body:has(>main .eyebrow) h1{
+body:not(.home-page):has(>main .eyebrow) h1{
   color:#161616!important;
   font-family:"IBM Plex Sans",Arial,sans-serif!important;
 }
-body:has(>main .eyebrow) p{
+body:not(.home-page):has(>main .eyebrow) p{
   color:#525252!important;
 }
-body:has(>main .eyebrow) .actions a{
+body:not(.home-page):has(>main .eyebrow) .actions a{
   background:#FFFFFF!important;
   color:#0043CE!important;
   border:1px solid #0F62FE!important;
   border-radius:0!important;
 }
-body:has(>main .eyebrow) .actions a.primary{
+body:not(.home-page):has(>main .eyebrow) .actions a.primary{
   background:#0F62FE!important;
   color:#FFFFFF!important;
 }
-body:has(>main .eyebrow) .actions a:hover{
+body:not(.home-page):has(>main .eyebrow) .actions a:hover{
   background:#0043CE!important;
   color:#FFFFFF!important;
 }
@@ -3207,10 +3207,7 @@ body.home-page{
   color:var(--home-ink)!important;
   font-family:"IBM Plex Sans",Arial,sans-serif!important;
 }
-body.home-page .header-inner{
-  width:min(var(--home-content-width),calc(100% - 64px))!important;
-  min-height:72px!important;
-}
+
 
 /* Leadspace: oversized editorial headline, clear two-column grid. */
 body.home-page .hero{
@@ -3511,7 +3508,7 @@ body.home-page button:focus-visible{
   body.home-page .evidence-inner{grid-template-columns:1fr!important;gap:24px!important}
 }
 @media(max-width:760px){
-  body.home-page .header-inner,
+
   body.home-page .section-wrap,
   body.home-page .evidence-inner{
     width:calc(100% - 40px)!important;
@@ -3718,17 +3715,14 @@ body.home-page{
   font-size:16px!important;
   line-height:1.5!important;
 }
-body.home-page :is(.header-inner,.section-wrap,.evidence-inner,.testimonial-inner){
+body.home-page :is(.section-wrap,.evidence-inner,.testimonial-inner){
   width:min(var(--home-max),calc(100% - (var(--home-gutter) * 2)))!important;
   max-width:var(--home-max)!important;
   margin-left:auto!important;
   margin-right:auto!important;
 }
-body.home-page .header-inner{
-  min-height:72px!important;
-  gap:24px!important;
-}
-body.home-page .brand-logo{display:block!important;max-height:38px!important;width:auto!important}
+
+
 
 /* Carbon action colours: Blue 60 primary, Blue 70 hover, Blue 80 active. */
 body.home-page :is(a,button).button-primary,
@@ -4082,7 +4076,7 @@ body.home-page .closing .button-primary:hover{background:#d0e2ff!important;borde
   body.home-page .testimonial-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 }
 @media(max-width:900px){
-  body.home-page :is(.header-inner,.section-wrap,.evidence-inner,.testimonial-inner){width:calc(100% - 48px)!important}
+  body.home-page :is(.section-wrap,.evidence-inner,.testimonial-inner){width:calc(100% - 48px)!important}
   body.home-page .hero{grid-template-columns:1fr 1fr!important;gap:28px!important;padding:64px 0!important}
   body.home-page .hero h1{font-size:clamp(42px,5vw,54px)!important}
   body.home-page .hero-lede{font-size:17px!important;line-height:26px!important}
@@ -4091,9 +4085,9 @@ body.home-page .closing .button-primary:hover{background:#d0e2ff!important;borde
 }
 @media(max-width:680px){
   body.home-page{--home-gutter:20px}
-  body.home-page :is(.header-inner,.section-wrap,.evidence-inner,.testimonial-inner){width:calc(100% - 40px)!important}
-  body.home-page .header-inner{min-height:64px!important;gap:8px!important}
-  body.home-page .brand-logo{max-width:150px!important;max-height:32px!important}
+  body.home-page :is(.section-wrap,.evidence-inner,.testimonial-inner){width:calc(100% - 40px)!important}
+  
+  
   body.home-page .hero{width:calc(100% - 40px)!important;grid-template-columns:1fr!important;gap:32px!important;padding:48px 0!important}
   body.home-page .hero h1{font-size:clamp(40px,10vw,50px)!important;line-height:1.16!important}
   body.home-page .hero-lede{font-size:17px!important;line-height:25px!important}
