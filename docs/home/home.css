@@ -988,35 +988,19 @@ body.home-page .closing .button-primary:hover{background:#d0e2ff!important;borde
   body.home-page :is(.audience-grid,.problem-grid,.work-grid,.testimonial-grid,.engagement-grid,.free-tools-grid,.guides-grid){grid-template-columns:1fr!important}
   body.home-page :is(.audience-card,.problem-grid>a,.work-card,.testimonial-card,.engagement-card,.free-tool-card,.guides-grid>a){min-height:0!important;padding:24px!important}
   body.home-page .metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important}
-  body.home-page .evidence-inner,body.home-page .free-review-inner{grid-template-columns:1fr!important;gap:24px!important}
+  body.home-page .evidence-inner{grid-template-columns:1fr!important;gap:24px!important}
   body.home-page .closing{padding:56px 0!important}
   body.home-page .closing-inner{align-items:flex-start!important;flex-direction:column!important;gap:24px!important}
   body.home-page .closing .button-primary{width:100%!important}
-  body.home-page .tools-footer,body.home-page .guides-footer{align-items:flex-start!important;flex-direction:column!important}
+  body.home-page .tools-footer{align-items:flex-start!important;flex-direction:column!important}
 }
 @media(prefers-reduced-motion:reduce){
   body.home-page *,body.home-page *::before,body.home-page *::after{transition:none!important;animation:none!important}
 }
-.hero-video-toggle,.brand-marquee-toggle{border:1px solid #8d8d8d;background:#fff;color:#161616;min-height:36px;padding:7px 12px;font:500 12px/18px "IBM Plex Sans",Arial,sans-serif;cursor:pointer}
-.hero-video-toggle{position:absolute;right:14px;bottom:14px;z-index:2}
+.hero-video-toggle{border:1px solid #8d8d8d;background:#fff;color:#161616;min-height:36px;padding:7px 12px;font:500 12px/18px "IBM Plex Sans",Arial,sans-serif;cursor:pointer;position:absolute;right:14px;bottom:14px;z-index:2}
 .video-frame{position:relative}
-.hero-video-toggle:hover,.brand-marquee-toggle:hover{border-color:#0f62fe;color:#0f62fe}
-.brand-marquee{position:relative;padding-bottom:42px}
-.brand-marquee-toggle{position:absolute;right:0;bottom:0}
-.hero-video-toggle:focus-visible,.brand-marquee-toggle:focus-visible{outline:2px solid #0f62fe;outline-offset:3px}
-@media(max-width:1120px){
-}
-@media(max-width:900px){
-}
-@media(prefers-reduced-motion:reduce){.brand-marquee-track{animation:none!important;transform:none!important}}
-@media(max-width:1200px){
-}
-@media(max-width:600px){
-}
-@media(max-width:700px){
-}
-@media(max-width:700px){
-}
+.hero-video-toggle:hover{border-color:#0f62fe;color:#0f62fe}
+.hero-video-toggle:focus-visible{outline:2px solid #0f62fe;outline-offset:3px}
 body.home-page .hero{
   width:min(1600px,calc(100% - 96px))!important;
   max-width:1600px!important;
