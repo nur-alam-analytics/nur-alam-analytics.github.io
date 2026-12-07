@@ -1122,8 +1122,6 @@ body.home-page .hero-signature small{
 @media(max-width:1400px){
   body.home-page .hero{width:calc(100% - 64px)!important;column-gap:40px!important}
 }
-@media(max-width:1120px){
-}
 @media(max-width:900px){
   body.home-page .hero{grid-template-columns:1fr!important;width:calc(100% - 48px)!important;row-gap:36px!important;padding:56px 0!important}
   body.home-page .hero-copy{max-width:760px!important}
