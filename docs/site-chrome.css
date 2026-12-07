@@ -919,15 +919,6 @@ body.site-footer-in-view #growth-chat-launcher{
  .global-contact-inner{grid-template-columns:minmax(0,1fr)!important;gap:24px!important}
 }
 
-@media(max-width:760px){
-  html body section.global-contact-cta{padding:44px 0!important}
-  html body .global-contact-inner{
-    grid-template-columns:minmax(0,1fr)!important;
-    gap:24px!important;
-  }
-}
-
-
 /* NEW SITE FOOTER — independent Carbon-inspired component, replacing the removed legacy footer. */
 .carbon-site-footer{
  background:#161616!important;
