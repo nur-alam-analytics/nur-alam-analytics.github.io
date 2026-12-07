@@ -10,7 +10,7 @@
  if(!carbon){
   carbon=document.createElement('link');
   carbon.rel='stylesheet';
-  carbon.href='/ibm-carbon.css?v=20261207-shared-system-1';
+  carbon.href='/ibm-carbon.css?v=20261207-shared-system-3';
   carbon.dataset.ibmCarbon='true';
  }
  carbon.setAttribute('href','/ibm-carbon.css?v=20261207-shared-system-3');
@@ -23,7 +23,7 @@
  if(!chrome){
   chrome=document.createElement('link');
   chrome.rel='stylesheet';
-  chrome.href='/site-chrome.css?v=20261207-shared-system-1';
+  chrome.href='/site-chrome.css?v=20261207-shared-system-3';
  }
  chrome.setAttribute('href','/site-chrome.css?v=20261207-shared-system-3');
  head.appendChild(chrome);
