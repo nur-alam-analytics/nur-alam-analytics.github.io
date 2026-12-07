@@ -362,13 +362,6 @@ body.home-page .metrics span{
   font-size:13px!important;
   line-height:1.45!important;
 }
-body.home-page .evidence-note{
-  grid-column:1/-1!important;
-  max-width:1000px!important;
-  color:#393939!important;
-  font-size:15px!important;
-  line-height:1.7!important;
-}
 body.home-page .audience-grid,
 body.home-page .problem-grid,
 body.home-page .work-grid{
@@ -943,39 +936,7 @@ body.home-page .metrics strong{
   letter-spacing:-.02em!important;
 }
 body.home-page .metrics span{color:#525252!important;font:400 13px/20px "IBM Plex Sans",Arial,sans-serif!important}
-body.home-page .evidence-note{grid-column:1/-1!important;margin:0!important;padding-top:16px!important;border-top:1px solid var(--home-line)!important}
-
-/* Purpose-built panels: consistent surfaces, borders and internal spacing. */
-body.home-page .free-review-inner{
-  display:grid!important;
-  grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr)!important;
-  align-items:center!important;
-  gap:48px!important;
-}
-body.home-page .free-review-copy h2{
-  margin:0!important;color:#161616!important;
-  font:300 clamp(34px,3vw,42px)/1.2 "IBM Plex Sans",Arial,sans-serif!important;
-  letter-spacing:-.02em!important;
-}
 body.home-page .free-review-copy>p:not(.eyebrow){max-width:620px!important;color:#525252!important;font-size:16px!important;line-height:24px!important}
-body.home-page .free-review-points{
-  padding:24px!important;
-  background:#fff!important;
-  border:1px solid #c6c6c6!important;
-  border-left:3px solid var(--home-blue)!important;
-  border-radius:0!important;
-  box-shadow:none!important;
-}
-body.home-page .free-review-points>div{display:flex!important;gap:16px!important;padding:12px 0!important;border-bottom:1px solid var(--home-line)!important}
-body.home-page .free-review-points strong{color:var(--home-blue)!important;font:500 12px/20px "IBM Plex Mono",monospace!important}
-body.home-page .free-review-points span{color:#393939!important;font:400 14px/20px "IBM Plex Sans",Arial,sans-serif!important}
-body.home-page .free-review-points p{margin:16px 0 0!important;color:#525252!important;font-size:13px!important;line-height:20px!important}
-body.home-page .testimonial-inner{display:grid!important;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr)!important;gap:48px!important;align-items:start!important}
-body.home-page .testimonial-heading h2{font-size:36px!important}
-body.home-page .testimonial-heading>p:last-child{color:#525252!important;font-size:16px!important;line-height:24px!important}
-body.home-page .testimonial-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important}
-body.home-page .testimonial-card{min-height:220px!important}
-body.home-page .testimonial-card blockquote{margin:0!important}
 body.home-page .engagement-card{display:flex!important;flex-direction:column!important;min-height:440px!important}
 body.home-page .engagement-card.engagement-featured{border-top:3px solid var(--home-blue)!important}
 body.home-page .engagement-card ul{padding-left:18px!important;margin:16px 0!important}
@@ -985,25 +946,6 @@ body.home-page .engagement-output strong{display:block!important;color:#161616!i
 body.home-page .engagement-output span{color:#525252!important;font-size:13px!important;line-height:20px!important}
 body.home-page .engagement-card>a{margin-top:16px!important;color:var(--home-blue)!important;font-size:14px!important;font-weight:600!important}
 body.home-page .engagement-note,.comparison-note{margin:20px 0 0!important;color:#6f6f6f!important;font-size:13px!important;line-height:20px!important}
-body.home-page .comparison-table{
-  margin-top:32px!important;
-  border:1px solid #c6c6c6!important;
-  border-radius:0!important;
-  box-shadow:none!important;
-  background:#fff!important;
-}
-body.home-page .comparison-row{display:grid!important;grid-template-columns:1.05fr 1fr 1fr 1.15fr!important}
-body.home-page .comparison-row>span,
-body.home-page .comparison-row>strong{
-  padding:16px!important;
-  border-right:1px solid var(--home-line)!important;
-  border-bottom:1px solid var(--home-line)!important;
-  color:#525252!important;
-  font:400 14px/21px "IBM Plex Sans",Arial,sans-serif!important;
-}
-body.home-page .comparison-row>strong{color:#161616!important;font-weight:600!important}
-body.home-page .comparison-row.comparison-head{background:#e0e0e0!important}
-body.home-page .comparison-row.comparison-head>span{color:#161616!important;font-weight:600!important}
 body.home-page .tools-footer,.guides-footer{display:flex!important;justify-content:space-between!important;gap:16px!important;margin-top:24px!important;padding-top:16px!important;border-top:1px solid var(--home-line)!important}
 body.home-page .tools-footer span{color:#525252!important;font-size:14px!important}
 body.home-page .faq-inner{display:grid!important;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr)!important;gap:48px!important;align-items:start!important}
@@ -1022,7 +964,6 @@ body.home-page .closing .button-primary:hover{background:#d0e2ff!important;borde
   body.home-page .hero{gap:40px!important}
   body.home-page .metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important}
   body.home-page .testimonial-inner,body.home-page .faq-inner{grid-template-columns:1fr!important;gap:28px!important}
-  body.home-page .testimonial-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 }
 @media(max-width:900px){
   body.home-page :is(.section-wrap,.evidence-inner,.testimonial-inner){width:calc(100% - 48px)!important}
@@ -1030,7 +971,6 @@ body.home-page .closing .button-primary:hover{background:#d0e2ff!important;borde
   body.home-page .hero h1{font-size:clamp(42px,5vw,54px)!important}
   body.home-page .hero-lede{font-size:17px!important;line-height:26px!important}
   body.home-page .problem-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
-  body.home-page .testimonial-grid{grid-template-columns:1fr!important}
 }
 @media(max-width:680px){
   body.home-page{--home-gutter:20px}
@@ -1049,8 +989,6 @@ body.home-page .closing .button-primary:hover{background:#d0e2ff!important;borde
   body.home-page :is(.audience-card,.problem-grid>a,.work-card,.testimonial-card,.engagement-card,.free-tool-card,.guides-grid>a){min-height:0!important;padding:24px!important}
   body.home-page .metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important}
   body.home-page .evidence-inner,body.home-page .free-review-inner{grid-template-columns:1fr!important;gap:24px!important}
-  body.home-page .comparison-table{overflow-x:auto!important}
-  body.home-page .comparison-row{min-width:680px!important}
   body.home-page .closing{padding:56px 0!important}
   body.home-page .closing-inner{align-items:flex-start!important;flex-direction:column!important;gap:24px!important}
   body.home-page .closing .button-primary{width:100%!important}
@@ -1077,18 +1015,7 @@ body.home-page .closing .button-primary:hover{background:#d0e2ff!important;borde
 }
 @media(max-width:700px){
 }
-
-
-/* Homepage market-reference strip: separate examples from client endorsements. */
-body.home-page .brand-context-note{
-  width:min(1320px,calc(100% - 80px))!important;
-  margin:10px auto 0!important;
-  color:#6f6f6f!important;
-  font:400 12px/18px "IBM Plex Sans",Arial,sans-serif!important;
-  text-align:center!important;
-}
 @media(max-width:700px){
-  body.home-page .brand-context-note{width:calc(100% - 40px)!important;text-align:left!important}
 }
 body.home-page .hero{
   width:min(1600px,calc(100% - 96px))!important;
@@ -1382,21 +1309,6 @@ body.home-page .metrics>div{
   border-right:1px solid #c6c6c6!important;
 }
 body.home-page .metrics>div:last-child{border-right:0!important}
-body.home-page .evidence-note{
-  max-width:900px!important;
-  margin:24px 0 0!important;
-  color:#393939!important;
-  font:400 15px/24px "IBM Plex Sans",Arial,sans-serif!important;
-}
-body.home-page .comparison-table{
-  border-top:1px solid var(--home-line)!important;
-}
-body.home-page .comparison-row{
-  min-height:64px!important;
-  padding:16px 20px!important;
-  border-bottom:1px solid var(--home-line)!important;
-  gap:24px!important;
-}
 body.home-page .faq-list{
   max-width:960px!important;
   margin-left:0!important;
@@ -1432,7 +1344,6 @@ body.home-page .closing{
   body.home-page .testimonial-card,
   body.home-page .free-tool-card{padding:20px!important}
   body.home-page .metrics>div{padding:16px!important}
-  body.home-page .comparison-row{padding:14px 12px!important;gap:12px!important}
 }
 body.home-page .hero-actions .button-primary,
 body.home-page .closing .button-primary,
