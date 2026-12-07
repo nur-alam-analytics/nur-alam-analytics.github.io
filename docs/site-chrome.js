@@ -13,7 +13,7 @@
   carbon.href='/ibm-carbon.css?v=20261207-shared-system-1';
   carbon.dataset.ibmCarbon='true';
  }
- carbon.setAttribute('href','/ibm-carbon.css?v=20261207-shared-system-2');
+ carbon.setAttribute('href','/ibm-carbon.css?v=20261207-shared-system-3');
  const firstNonFont=links().find(link=>link!==carbon&&!isFont(link));
  head.insertBefore(carbon,firstNonFont||null);
  all=links();
@@ -25,7 +25,7 @@
   chrome.rel='stylesheet';
   chrome.href='/site-chrome.css?v=20261207-shared-system-1';
  }
- chrome.setAttribute('href','/site-chrome.css?v=20261207-shared-system-2');
+ chrome.setAttribute('href','/site-chrome.css?v=20261207-shared-system-3');
  head.appendChild(chrome);
 })();
 
