@@ -47,3 +47,12 @@
 @keyframes serviceSelectorEnter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:700px){.service-selector-heading{align-items:start;flex-direction:column;gap:7px}.service-selector-note{max-width:100%}.service-selector-grid{grid-template-columns:1fr;gap:7px}.service-selector-card{min-height:58px}}
 @media(prefers-reduced-motion:reduce){.service-selector-card{animation:none;transition:none}.service-selector-card:hover{transform:none}.service-selector-arrow{transition:none}}
+
+
+/* IBM Carbon-inspired blue treatment for the specialist service selector. */
+.service-selector-card{background:#edf5ff;border-color:#d0e2ff}
+.service-selector-number{display:grid;place-items:center;width:30px;height:30px;background:#d0e2ff;color:#0043ce;border-radius:2px}
+.service-selector-arrow{color:#0f62fe}
+.service-selector-card:hover{background:#d0e2ff;border-color:#0f62fe;box-shadow:0 2px 8px rgba(15,98,254,.12)}
+.service-selector-card:focus-visible{outline-color:#0f62fe}
+@media(prefers-reduced-motion:reduce){.service-selector-card:hover{background:#d0e2ff}}
