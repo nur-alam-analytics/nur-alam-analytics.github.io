@@ -283,3 +283,7 @@ body.home-page .video-frame{
  body#top.home-page .hero .hero-lede + .hero-lede{padding-left:12px;font-size:14px}
  body#top.home-page .hero-proofline span{padding-right:0;margin-right:0;border-right:0}
 }
+
+
+/* Let the final FAQ section meet the shared CTA without a trailing white band. */
+body.home-page main>.faq-section{padding-bottom:0!important;margin-bottom:0!important}
