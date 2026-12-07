@@ -28,6 +28,38 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 
 .offer-list{border-top:1px solid var(--line)}.offer{padding:30px 0 34px;border-bottom:1px solid var(--line)}.offer-top{display:flex;justify-content:space-between;gap:16px;align-items:center}.offer-tag{font:10px var(--mono);letter-spacing:.1em;color:var(--muted)}.offer h3{font:700 clamp(25px,3vw,34px)/1.15 var(--sans);letter-spacing:-.035em;margin:17px 0 8px}.offer h4{font-size:15px;margin:0 0 10px;font-weight:600}.offer p{font-size:14px;line-height:1.85;color:var(--muted);max-width:760px;margin:0 0 18px}.engagement-path{margin:0;padding:28px 0;border-bottom:1px solid var(--line)}.engagement-path>h3{font-size:clamp(23px,3vw,32px);letter-spacing:-.035em;margin:8px 0 25px}.engagement-path ol{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;padding:0;list-style:none;counter-reset:steps}.engagement-path li{counter-increment:steps;border-top:2px solid var(--blue);padding-top:14px;font-size:14px;font-weight:600}.engagement-path li:before{content:"0" counter(steps);display:block;font:11px var(--mono);color:var(--blue);margin-bottom:12px}.about-more{margin-top:44px;padding-top:32px;border-top:1px solid var(--line);max-width:780px}.about-more h2{font:700 clamp(25px,3vw,34px)/1.15 var(--sans);margin:0 0 16px}.about-more p{font-size:14px;line-height:1.85;color:var(--muted)}.engagement-path>h3{font-size:clamp(23px,3vw,32px);letter-spacing:-.035em;margin:8px 0 25px}.path-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.path-grid article{border-top:2px solid var(--blue);padding-top:15px}.path-grid article>span{font:11px var(--mono);color:var(--blue)}.path-grid h4{font-size:17px;margin:12px 0 8px}.path-grid p{font-size:12px;line-height:1.75;color:var(--muted);margin:0}.case-label{font:10px var(--mono);letter-spacing:.12em;color:var(--blue);margin:23px 0 8px}.case-label:first-of-type{margin-top:22px}
 @media(max-width:700px){.engagement-path ol{grid-template-columns:1fr;gap:18px}.engagement-path{padding:22px 0}}
+
+/* Portfolio proof, case studies and tool marks */
+.proof-strip{padding:34px 0 38px;background:#f3f6fa;border-top:1px solid #e1e7ef;border-bottom:1px solid #e1e7ef}
+.proof-strip-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:22px}
+.proof-strip-head h2{font:700 clamp(23px,3vw,31px)/1.1 var(--sans);letter-spacing:-.04em;margin:8px 0 0}
+.proof-strip-head p{font-size:11px;line-height:1.6;color:var(--muted);max-width:330px;margin:0}
+.proof-metrics{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #d4dce7}
+.proof-metric{padding:19px 18px 0 0}
+.proof-metric+.proof-metric{padding-left:18px;border-left:1px solid #d4dce7}
+.proof-metric strong{display:block;font:700 clamp(29px,3.5vw,42px)/1 var(--sans);letter-spacing:-.05em;color:var(--blue)}
+.proof-metric span{display:block;font-size:11px;line-height:1.55;color:#536174;margin-top:9px}
+.tool-band{padding:38px 0 44px;background:#fff;border-bottom:1px solid var(--line)}
+.tool-band .eyebrow{margin:0 0 18px}
+.tool-logos{display:flex;align-items:center;justify-content:space-between;gap:12px 18px;flex-wrap:wrap}
+.tool-logos img{height:28px;width:auto;max-width:145px;object-fit:contain;opacity:.88;filter:saturate(.85)}
+.case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.case-card{border:1px solid var(--line);background:#fff;padding:27px;display:flex;flex-direction:column;min-height:100%}
+.case-card.featured{background:#f3f6fa}
+.case-kicker{display:flex;justify-content:space-between;gap:12px;align-items:center;font:10px var(--mono);letter-spacing:.08em;color:var(--blue);text-transform:uppercase}
+.case-kicker span:last-child{color:#6b7788;text-align:right}
+.case-card h3{font:700 clamp(24px,3vw,32px)/1.12 var(--sans);letter-spacing:-.04em;margin:20px 0 10px}
+.case-card>p{font-size:13px;line-height:1.8;color:var(--muted);margin:0 0 20px}
+.case-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid var(--line);margin-top:auto}
+.case-metric{padding:17px 12px 12px 0}
+.case-metric:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+.case-metric strong{display:block;font:700 27px/1 var(--sans);letter-spacing:-.04em;color:var(--blue)}
+.case-metric span{display:block;font-size:10px;line-height:1.55;color:#596579;margin-top:7px}
+.case-note{font-size:10px!important;line-height:1.65!important;color:#6a7482!important;margin:15px 0 18px!important}
+.case-card .quiet-link{align-self:flex-start;margin-top:2px}
+.case-intro{max-width:760px;margin:-22px 0 34px;color:var(--muted);font-size:14px;line-height:1.8}
+@media(max-width:700px){.proof-strip-head{display:block}.proof-strip-head p{margin-top:12px}.proof-metrics{grid-template-columns:1fr 1fr;row-gap:18px}.proof-metric:nth-child(3){padding-left:0;border-left:0}.tool-logos{justify-content:flex-start;gap:14px 18px}.tool-logos img{height:24px;max-width:125px}.case-grid{grid-template-columns:1fr}.case-card{padding:22px}}
+
 </style>
 </head>
 <body>
@@ -52,6 +84,37 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 </figure>
 </section>
 
+
+<section class="proof-strip" aria-label="Selected portfolio evidence">
+<div class="wrap">
+<div class="proof-strip-head"><div><p class="eyebrow">SELECTED PORTFOLIO EVIDENCE</p><h2>Analysis with measurable outcomes.</h2></div><p>Results from independent portfolio projects using public or disclosed datasets—not client performance claims.</p></div>
+<div class="proof-metrics">
+<div class="proof-metric"><strong>10+</strong><span>Years of commercial finance and analytical experience</span></div>
+<div class="proof-metric"><strong>541,909</strong><span>Source transactions analysed in the StockSense demand-planning project</span></div>
+<div class="proof-metric"><strong>69,659</strong><span>Historical transactions in the CDNOW customer-value benchmark</span></div>
+<div class="proof-metric"><strong>4.55×</strong><span>Churn-ranking lift in the Zephyr holdout's top-decile review scenario</span></div>
+</div>
+</div>
+</section>
+<section class="tool-band" aria-label="Tools and technologies">
+<div class="wrap">
+<p class="eyebrow">TOOLS & TECHNOLOGIES</p>
+<div class="tool-logos">
+<img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" loading="lazy">
+<img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" alt="Microsoft SQL Server" loading="lazy">
+<img src="https://cdn.simpleicons.org/powerbi/F2C811" alt="Power BI" loading="lazy">
+<img src="https://cdn.simpleicons.org/pandas/150458" alt="pandas" loading="lazy">
+<img src="https://cdn.simpleicons.org/numpy/013243" alt="NumPy" loading="lazy">
+<img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="scikit-learn" loading="lazy">
+<img src="https://cdn.simpleicons.org/xgboost/0066CC" alt="XGBoost" loading="lazy">
+<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit" loading="lazy">
+<img src="https://cdn.simpleicons.org/jupyter/F37626" alt="Jupyter" loading="lazy">
+<img src="https://cdn.simpleicons.org/plotly/3F4F75" alt="Plotly" loading="lazy">
+<img src="https://cdn.simpleicons.org/prophet/263238" alt="Prophet" loading="lazy">
+<img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" loading="lazy">
+</div>
+</div>
+</section>
 <section class="section wrap" id="why-work-with-me">
 <div class="section-head"><div><p class="eyebrow">WHY WORK WITH ME</p></div><div><h2>Make better decisions with the data you already have.</h2><p>You do not need another report full of numbers. You need to know what is happening in the business, why it is happening, and which action is worth taking. I bring commercial finance experience and hands-on analytics to answer those questions.</p></div></div>
 <div class="problem-grid">
@@ -72,10 +135,62 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 </div>
 </section>
 
+
 <section class="section wrap" id="evidence">
-<div class="section-head"><div><p class="eyebrow">CASE STUDY</p></div><div><h2>StockSense: balancing availability and inventory cash.</h2><p>A demand-planning project exploring a practical commercial question: how can a business protect product availability without tying up too much cash in excess stock?</p></div></div>
-<div class="proof"><div class="proof-copy"><p class="eyebrow">INDEPENDENT PORTFOLIO PROJECT · SIMULATED DATA</p><h2>The right stock level is a commercial decision.</h2><h3 class="case-label">THE PROBLEM</h3><p>Too little stock can mean missed sales. Too much stock ties up cash and increases the risk of unsold inventory. The challenge is to balance availability with the cost of holding stock.</p><h3 class="case-label">WHAT I DID</h3><p>I built a demand-planning backtest across three 21-day test windows. Rather than judging the forecast on accuracy alone, I compared lost sales, forecast error and the cash tied up in excess stock.</p><h3 class="case-label">THE RESULT</h3><p>The simulated backtest reduced lost sales by 38.5% and improved relative WAPE by 9.9%, while excess-stock cash increased by 18.6%. That trade-off is the point: a useful recommendation must show both the benefit and the cost.</p><div class="proof-stats"><div class="stat"><strong>−38.5%</strong><span>Simulated lost sales</span></div><div class="stat"><strong>+18.6%</strong><span>Excess-stock cash trade-off</span></div><div class="stat"><strong>9.9%</strong><span>Relative WAPE improvement</span></div><div class="stat"><strong>3 × 21</strong><span>Three test windows, 21 days each</span></div></div><p style="font-size:10px;margin-top:16px">Independent portfolio project using simulated data. These are backtest results, not client outcomes or a guarantee of future performance.</p><a class="quiet-link" style="display:inline-block;margin-top:18px" href="../projects/stocksense-demand-planning/">Read the full case study ↗</a></div>
-<aside class="proof-card"><div class="proof-card-head"><span>STOCKSENSE / BACKTEST</span><span>SIMULATED DATA</span></div><h3>What changed in the backtest?</h3><p>Each metric uses its own unit; bar lengths are illustrative, not a common-scale comparison.</p><div style="margin:26px 0 12px"><div class="result-row"><span>Lost sales</span><strong>−38.5%</strong></div><div style="height:9px;background:#dce2ea;margin:0 0 18px"><div style="height:9px;width:77%;background:#1769e0"></div></div><div class="result-row"><span>Relative WAPE improvement</span><strong>9.9%</strong></div><div style="height:9px;background:#dce2ea;margin:0 0 18px"><div style="height:9px;width:20%;background:#5b91dc"></div></div><div class="result-row"><span>Excess-stock cash</span><strong>+18.6%</strong></div><div style="height:9px;background:#dce2ea"><div style="height:9px;width:37%;background:#879bb7"></div></div></div><div class="proof-caveat">The full case study explains the evaluation method, assumptions and trade-offs.</div><a class="quiet-link" style="display:inline-block;margin-top:20px" href="https://github.com/nur-alam-analytics/stocksense" target="_blank" rel="noopener noreferrer">View project repository ↗</a></aside></div>
+<div class="section-head"><div><p class="eyebrow">SELECTED CASE STUDIES</p></div><div><h2>Four business questions. Four analytical approaches.</h2><p>From customer value and retention to demand planning and sales forecasting. Each project starts with a commercial question and makes the evidence—and its limitations—clear.</p></div></div>
+<p class="case-intro">These are independent portfolio studies built with historical, public or explicitly fictionalised data. They demonstrate the way I approach analytical problems; they are not presented as paid client engagements.</p>
+<div class="case-grid">
+<article class="case-card featured">
+<div class="case-kicker"><span>01 / DEMAND PLANNING</span><span>STOCKSENSE · UCI DATA</span></div>
+<h3>Can better forecasts reduce stockouts without hiding the inventory trade-off?</h3>
+<p>Built a SKU-level forecasting and reorder recommendation workflow, then backtested it against a last-month-average baseline across 10 products and three historical test windows per SKU.</p>
+<div class="case-metrics">
+<div class="case-metric"><strong>−38.5%</strong><span>Estimated lost sales from stockouts</span></div>
+<div class="case-metric"><strong>−9.9%</strong><span>Mean SKU-level WAPE versus baseline</span></div>
+<div class="case-metric"><strong>9/10</strong><span>SKUs with improved forecast error</span></div>
+<div class="case-metric"><strong>+18.6%</strong><span>Excess-stock value proxy in the scenario</span></div>
+</div>
+<p class="case-note">Uses 541,909 historical source transactions. The inventory values are selling-price proxies, not verified savings, profit or acquisition cost. One low-volume SKU performed worse.</p>
+<a class="quiet-link" href="https://github.com/nur-alam-analytics/stocksense" target="_blank" rel="noopener noreferrer">Explore StockSense case study ↗</a>
+</article>
+<article class="case-card">
+<div class="case-kicker"><span>02 / CUSTOMER VALUE</span><span>CDNOW · HISTORICAL DATA</span></div>
+<h3>Which customers account for future revenue in a defined holdout period?</h3>
+<p>Compared an RFM heuristic, BG/NBD with Gamma-Gamma and supervised models using a time-based calibration and 39-week holdout design across 23,570 customers.</p>
+<div class="case-metrics">
+<div class="case-metric"><strong>69.3%</strong><span>Holdout revenue captured by the top-ranked 20%</span></div>
+<div class="case-metric"><strong>3.5×</strong><span>Revenue share versus a 20% random-selection reference</span></div>
+</div>
+<p class="case-note">Based on 69,659 historical transactions. This is observed revenue concentration, not incremental campaign revenue or marketing ROI. Model differences were modest.</p>
+<a class="quiet-link" href="https://github.com/nur-alam-analytics/Customer-Lifetime-Value-prediction-Marketing-ROI" target="_blank" rel="noopener noreferrer">Explore customer-value benchmark ↗</a>
+</article>
+<article class="case-card">
+<div class="case-kicker"><span>03 / CUSTOMER RETENTION</span><span>ZEPHYR RETAIL · PORTFOLIO SCENARIO</span></div>
+<h3>Can a limited review team prioritise customers with higher churn scores?</h3>
+<p>Built a leakage-conscious classification workflow, compared an interpretable Logistic Regression model with a Random Forest challenger, and evaluated ranking quality on a holdout sample.</p>
+<div class="case-metrics">
+<div class="case-metric"><strong>0.784</strong><span>Holdout ROC-AUC</span></div>
+<div class="case-metric"><strong>45.5%</strong><span>Holdout churn labels captured in the top 10% of scores</span></div>
+<div class="case-metric"><strong>4.55×</strong><span>Lift over holdout churn prevalence</span></div>
+<div class="case-metric"><strong>5,015</strong><span>Raw customer records assessed</span></div>
+</div>
+<p class="case-note">Zephyr is a fictional scenario; dataset provenance is undocumented. No event dates or prediction horizon are available, so results do not establish advance warning or production readiness.</p>
+<a class="quiet-link" href="https://github.com/nur-alam-analytics/Zephyr_Retail_Churn_CLV_Analysis" target="_blank" rel="noopener noreferrer">Explore churn analysis ↗</a>
+</article>
+<article class="case-card">
+<div class="case-kicker"><span>04 / SALES FORECASTING</span><span>ROSSMANN · PUBLIC DATA</span></div>
+<h3>How accurately can daily store sales be forecast—and what drives the result?</h3>
+<p>Compared linear regression, Random Forest and XGBoost using a rolling daily evaluation, then translated model diagnostics into operational questions about promotions, store formats and recent sales momentum.</p>
+<div class="case-metrics">
+<div class="case-metric"><strong>13.2%</strong><span>XGBoost RMSPE on the evaluation sample</span></div>
+<div class="case-metric"><strong>~40%</strong><span>Lower RMSPE than the linear baseline</span></div>
+<div class="case-metric"><strong>100</strong><span>Stores sampled from the 1,115-store dataset</span></div>
+<div class="case-metric"><strong>42 days</strong><span>Rolling daily holdout evaluation window</span></div>
+</div>
+<p class="case-note">This is a rolling daily evaluation using newly observed sales as later lag inputs—not a single 42-day-ahead forecast. The observed promotion difference is not a causal lift estimate.</p>
+<a class="quiet-link" href="https://github.com/nur-alam-analytics/sales-forecasting-rossmann" target="_blank" rel="noopener noreferrer">Explore retail forecasting project ↗</a>
+</article>
+</div>
 </section>
 
 <section class="section wrap" id="free-tools">
