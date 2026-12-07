@@ -100,6 +100,8 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 
 /* Decision loop: a distinct, commercially grounded explanation of the work */
 .decision-loop{padding:72px 0;background:#10264b;color:#fff}.decision-loop .eyebrow{color:#8db7ff}.decision-loop .section-head h2{color:#fff}.decision-loop .section-head p{color:#c5d0e1}.loop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid rgba(255,255,255,.2);border-radius:12px;overflow:hidden;margin-top:30px}.loop-step{padding:25px 22px;min-height:220px;border-right:1px solid rgba(255,255,255,.18);position:relative}.loop-step:last-child{border-right:0}.loop-step .loop-no{font:11px "DM Mono",monospace;color:#8db7ff;letter-spacing:.12em}.loop-step h3{font-size:21px;line-height:1.2;margin:25px 0 10px;color:#fff}.loop-step p{font-size:13px;line-height:1.7;color:#c5d0e1;margin:0}.loop-output{margin-top:20px;padding:17px 20px;border-left:3px solid #49c5a2;background:rgba(255,255,255,.07);font-size:14px;color:#e8eef8}.loop-output strong{color:#fff}@media(max-width:800px){.loop-grid{grid-template-columns:repeat(2,1fr)}.loop-step:nth-child(2){border-right:0}.loop-step:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.18)}}@media(max-width:520px){.loop-grid{grid-template-columns:1fr}.loop-step{min-height:0;border-right:0;border-bottom:1px solid rgba(255,255,255,.18)}.loop-step:last-child{border-bottom:0}.loop-step h3{margin:12px 0 8px}}
+
+.case-insight{margin:2px 0 18px;padding:16px 16px 15px;background:#edf3fb;border-left:3px solid var(--blue)}.case-insight>span{display:block;font:10px var(--mono);letter-spacing:.09em;color:var(--blue);margin-bottom:8px}.case-insight strong{display:block;font-size:15px;line-height:1.35;letter-spacing:-.02em;color:var(--ink)}.case-insight p{font-size:12px;line-height:1.7;color:#596579;margin:7px 0 0}.case-visual-secondary{margin:-8px 0 20px;border:1px solid var(--line);background:#fff}.case-visual-secondary img{display:block;width:100%;height:auto;object-fit:contain}.case-visual-secondary figcaption{font:9px var(--mono);letter-spacing:.06em;color:#697587;padding:8px 10px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -201,6 +203,7 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 <article class="case-card featured" id="case-stocksense">
 <div class="case-kicker"><span>01 / DEMAND PLANNING</span><span>STOCKSENSE · UCI DATA</span></div>
 <div class="case-visual"><img src="https://raw.githubusercontent.com/nur-alam-analytics/stocksense/main/assets/forecast_vs_actual.png" alt="StockSense forecast versus actual demand chart" loading="lazy"></div>
+<figure class="case-visual-secondary"><img src="https://raw.githubusercontent.com/nur-alam-analytics/stocksense/main/assets/business_impact.png" alt="StockSense backtest comparison of estimated stockout losses and excess inventory value" loading="lazy"><figcaption>BACKTEST SCENARIO · ESTIMATED VALUE PROXIES, NOT REALISED SAVINGS</figcaption></figure>
 <h3>Can better forecasts reduce stockouts without hiding the inventory trade-off?</h3>
 <p>Built a SKU-level forecasting and reorder recommendation workflow, then backtested it against a last-month-average baseline across 10 products and three historical test windows per SKU.</p>
 <div class="case-metrics">
@@ -211,6 +214,7 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 </div>
 <p class="case-note">Uses 541,909 historical source transactions. The inventory values are selling-price proxies, not verified savings, profit or acquisition cost. One low-volume SKU performed worse.</p>
 <a class="quiet-link" href="https://github.com/nur-alam-analytics/stocksense" target="_blank" rel="noopener noreferrer">Explore StockSense case study ↗</a>
+<div class="case-insight"><span>COMMERCIAL INTERPRETATION</span><strong>Fewer stockouts are not automatically better inventory economics.</strong><p>The result is a service-versus-stock trade-off. A retailer should compare lost contribution margin and replenishment cost—not selling-price proxies alone—before changing reorder policy.</p></div>
 </article>
 <article class="case-card" id="case-cdnow">
 <div class="case-kicker"><span>02 / CUSTOMER VALUE</span><span>CDNOW · HISTORICAL DATA</span></div>
@@ -223,6 +227,7 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 </div>
 <p class="case-note">Based on 69,659 historical transactions. This is observed revenue concentration, not incremental campaign revenue or marketing ROI. Model differences were modest.</p>
 <a class="quiet-link" href="https://github.com/nur-alam-analytics/Customer-Lifetime-Value-prediction-Marketing-ROI" target="_blank" rel="noopener noreferrer">Explore customer-value benchmark ↗</a>
+<div class="case-insight"><span>COMMERCIAL INTERPRETATION</span><strong>Simple targeting captured most of the observed advantage.</strong><p>The strongest model only modestly outperformed the heuristic. The practical lesson is to establish disciplined customer ranking first, then prove incremental value with a controlled campaign.</p></div>
 </article>
 <article class="case-card" id="case-zephyr">
 <div class="case-kicker"><span>03 / CUSTOMER RETENTION</span><span>ZEPHYR RETAIL · PORTFOLIO SCENARIO</span></div>
@@ -237,6 +242,7 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 </div>
 <p class="case-note">Zephyr is a fictional scenario; dataset provenance is undocumented. No event dates or prediction horizon are available, so results do not establish advance warning or production readiness.</p>
 <a class="quiet-link" href="https://github.com/nur-alam-analytics/Zephyr_Retail_Churn_CLV_Analysis" target="_blank" rel="noopener noreferrer">Explore churn analysis ↗</a>
+<div class="case-insight"><span>COMMERCIAL INTERPRETATION</span><strong>A ranked review queue can focus limited retention capacity.</strong><p>The top-scored 10% contained 45.5% of holdout churn labels. This supports prioritising investigation in the dataset—not automated outreach or a claim of churn prevention.</p></div>
 </article>
 <article class="case-card" id="case-rossmann">
 <div class="case-kicker"><span>04 / SALES FORECASTING</span><span>ROSSMANN · PUBLIC DATA</span></div>
@@ -251,6 +257,7 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 </div>
 <p class="case-note">This is a rolling daily evaluation using newly observed sales as later lag inputs—not a single 42-day-ahead forecast. The observed promotion difference is not a causal lift estimate.</p>
 <a class="quiet-link" href="https://github.com/nur-alam-analytics/sales-forecasting-rossmann" target="_blank" rel="noopener noreferrer">Explore retail forecasting project ↗</a>
+<div class="case-insight"><span>COMMERCIAL INTERPRETATION</span><strong>Forecast refresh frequency matters as much as model choice.</strong><p>The rolling evaluation uses newly observed sales as later lag inputs. It supports daily forecast refreshes, not a fixed six-week forecast made once at the start.</p></div>
 </article>
 </div>
 </section>
