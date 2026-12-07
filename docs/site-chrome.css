@@ -885,60 +885,40 @@ body.home-page :is(.problem-grid h3,.work-card h3,.audience-card h3,.engagement-
 }
 
 
-/* Shared IBM Carbon closing invitation. */
-.global-contact-cta{display:block!important;width:100%!important;margin:0!important;padding:clamp(44px,6vw,76px) 0!important;background:#F4F4F4!important;color:#161616!important;border-top:1px solid #E0E0E0!important;font-family:"IBM Plex Sans",Arial,sans-serif!important}
-.global-contact-inner{width:min(1160px,calc(100% - 48px))!important;margin:0 auto!important;display:grid!important;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr)!important;gap:clamp(28px,5vw,72px)!important;align-items:center!important}
+/* Canonical IBM Carbon closing invitation: one definition, one cascade. */
+.global-contact-cta{
+ display:block!important;width:100%!important;margin:0!important;
+ padding:clamp(52px,7vw,88px) 0!important;
+ background:#0F62FE!important;color:#FFFFFF!important;
+ border:0!important;border-top:1px solid #0043CE!important;border-bottom:1px solid #0043CE!important;
+ font-family:"IBM Plex Sans",Arial,sans-serif!important;
+}
+.global-contact-inner{
+ width:min(1160px,calc(100% - 48px))!important;margin:0 auto!important;
+ display:grid!important;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr)!important;
+ gap:clamp(28px,5vw,72px)!important;align-items:center!important;
+}
 .global-contact-copy{min-width:0!important}
-.global-contact-eyebrow{margin:0 0 16px!important;color:#525252!important;font:600 11px/1.5 "IBM Plex Mono",monospace!important;letter-spacing:.09em!important;text-transform:uppercase!important}
-.global-contact-copy h2{max-width:700px!important;margin:0 0 18px!important;color:#161616!important;font:400 clamp(30px,3.4vw,44px)/1.16 "IBM Plex Sans",Arial,sans-serif!important;letter-spacing:-.035em!important}
-.global-contact-copy>p:last-child{max-width:700px!important;margin:0!important;color:#393939!important;font:400 15px/1.7 "IBM Plex Sans",Arial,sans-serif!important}
+.global-contact-eyebrow{margin:0 0 16px!important;color:#D0E2FF!important;font:600 11px/1.5 "IBM Plex Mono",monospace!important;letter-spacing:.09em!important;text-transform:uppercase!important}
+.global-contact-copy h2{max-width:700px!important;margin:0 0 18px!important;color:#FFFFFF!important;font:400 clamp(30px,3.4vw,44px)/1.16 "IBM Plex Sans",Arial,sans-serif!important;letter-spacing:-.035em!important}
+.global-contact-copy>p:last-child{max-width:700px!important;margin:0!important;color:#EDF5FF!important;font:400 15px/1.7 "IBM Plex Sans",Arial,sans-serif!important}
 .global-contact-actions{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:12px!important;min-width:0!important}
 .global-contact-actions a{box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:14px!important;min-height:50px!important;padding:13px 17px!important;font:500 14px/1.4 "IBM Plex Sans",Arial,sans-serif!important;text-decoration:none!important}
-.global-cta-primary{background:#0F62FE!important;border:1px solid #0F62FE!important;color:#FFFFFF!important}
-.global-cta-primary:hover{background:#0353E9!important;border-color:#0353E9!important;color:#FFFFFF!important}
-.global-cta-secondary{background:transparent!important;border:1px solid #8D8D8D!important;color:#161616!important}
-.global-cta-secondary:hover{background:#E8E8E8!important;border-color:#525252!important;color:#161616!important}
-.global-contact-actions a:focus-visible{outline:2px solid #0F62FE!important;outline-offset:3px!important}
+.global-cta-primary{background:#FFFFFF!important;border:1px solid #FFFFFF!important;color:#0043CE!important;font-weight:600!important}
+.global-cta-primary:hover{background:#EDF5FF!important;border-color:#EDF5FF!important;color:#002D9C!important}
+.global-cta-secondary{background:transparent!important;border:1px solid #FFFFFF!important;color:#FFFFFF!important}
+.global-cta-secondary:hover{background:#0043CE!important;border-color:#FFFFFF!important;color:#FFFFFF!important}
+.global-contact-actions a:focus-visible{outline:3px solid #FFFFFF!important;outline-offset:4px!important}
 
-/* Distinguish the conversion section from the actual site footer. */
-html body section.global-contact-cta{
-  position:relative!important;
-  margin:0!important;
-  padding:clamp(52px,7vw,88px) 0!important;
-  background:#0F62FE!important;
-  color:#FFFFFF!important;
-  border:0!important;
-  border-top:1px solid #0043CE!important;
-  border-bottom:1px solid #0043CE!important;
+/* Footer/chat separation: keep the floating assistant out of the footer reading area. */
+body.site-footer-in-view #growth-chat-launcher{
+ visibility:hidden!important;opacity:0!important;pointer-events:none!important;
 }
-html body .global-contact-eyebrow{color:#D0E2FF!important}
-html body .global-contact-copy h2{color:#FFFFFF!important}
-html body .global-contact-copy>p:last-child{color:#EDF5FF!important}
-html body .global-contact-actions a.global-cta-primary{
-  background:#FFFFFF!important;
-  border-color:#FFFFFF!important;
-  color:#0043CE!important;
-  font-weight:600!important;
+@media(max-width:760px){
+ .global-contact-cta{padding:44px 0!important}
+ .global-contact-inner{grid-template-columns:minmax(0,1fr)!important;gap:24px!important}
 }
-html body .global-contact-actions a.global-cta-primary:hover{
-  background:#EDF5FF!important;
-  border-color:#EDF5FF!important;
-  color:#002D9C!important;
-}
-html body .global-contact-actions a.global-cta-secondary{
-  background:transparent!important;
-  border-color:#FFFFFF!important;
-  color:#FFFFFF!important;
-}
-html body .global-contact-actions a.global-cta-secondary:hover{
-  background:#0043CE!important;
-  border-color:#FFFFFF!important;
-  color:#FFFFFF!important;
-}
-html body .global-contact-actions a:focus-visible{
-  outline:3px solid #FFFFFF!important;
-  outline-offset:4px!important;
-}
+
 @media(max-width:760px){
   html body section.global-contact-cta{padding:44px 0!important}
   html body .global-contact-inner{
@@ -1129,3 +1109,8 @@ html body .global-contact-actions a:focus-visible{
  .carbon-footer-column h2{font-size:10px!important}
  .carbon-footer-column h2::after{margin-top:9px}
 }
+
+
+/* Close the homepage content cleanly against its shared conversion section. */
+body.home-page main{margin-bottom:0!important;padding-bottom:0!important}
+body.home-page main>.faq-section:last-child{margin-bottom:0!important}
