@@ -44,30 +44,30 @@
 .service-selector-card:hover{z-index:1;background:#fff;border-color:var(--blue,#0f62fe);box-shadow:0 3px 12px rgba(0,0,0,.07);transform:translateY(-2px)}
 .service-selector-card:hover .service-selector-arrow,.service-selector-card:focus-visible .service-selector-arrow{transform:translate(3px,-2px)}
 .service-selector-card:focus-visible{z-index:2;outline:2px solid var(--blue,#0f62fe);outline-offset:3px}
-@keyframes serviceSelectorEnter{0%{opacity:0;filter:blur(5px);transform:translateY(22px) scale(.985)}65%{opacity:1;filter:blur(0);transform:translateY(-2px) scale(1.002)}100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1)}}
+@keyframes serviceSelectorEnter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}65%{opacity:1;filter:blur(0);transform:translateY(-2px) scale(1.002)}100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1)}}
 @media(max-width:700px){.service-selector-heading{align-items:start;flex-direction:column;gap:7px}.service-selector-note{max-width:100%}.service-selector-grid{grid-template-columns:1fr;gap:7px}.service-selector-card{min-height:58px}}
 @media(prefers-reduced-motion:reduce){.service-selector-card{animation:none;transition:none}.service-selector-card:hover{transform:none}.service-selector-arrow{transition:none}}
 
 
-/* IBM Carbon-inspired specialist selector motion and interaction. */
-.service-selector-card{background:#fff;border-color:#e0e0e0;color:#161616}
-.service-selector-card:before{content:"";position:absolute;z-index:-1;inset:0 auto 0 0;width:3px;background:#0f62fe;transform:scaleY(0);transform-origin:bottom;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
-.service-selector-card:after{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 0% 50%,rgba(15,98,254,.095),transparent 68%);opacity:0;transition:opacity .35s ease}
-.service-selector-number{display:grid;place-items:center;width:30px;height:30px;background:#f4f4f4;color:#525252;border-radius:2px;transition:background-color .28s ease,color .28s ease,transform .32s cubic-bezier(.2,.8,.2,1)}
-.service-selector-name{color:#161616;transition:color .25s ease}
-.service-selector-arrow{color:#0f62fe;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+/* IBM Carbon-inspired motion: quiet entrance, fast feedback, no decorative bounce. */
+.service-selector-card{background:#fff;border-color:#e0e0e0;color:#161616;overflow:hidden;isolation:isolate;transition:background-color .12s ease-out,border-color .12s ease-out,transform .12s ease-out,box-shadow .12s ease-out}
+.service-selector-card:before{content:"";position:absolute;z-index:-1;inset:0 auto 0 0;width:3px;background:#0f62fe;transform:scaleY(0);transform-origin:bottom;transition:transform .16s cubic-bezier(.2,0,0,1)}
+.service-selector-card:after{content:"";position:absolute;z-index:-1;inset:0;background:#edf5ff;opacity:0;transition:opacity .12s ease-out}
+.service-selector-number{display:grid;place-items:center;width:30px;height:30px;background:#f4f4f4;color:#525252;border-radius:2px;transition:background-color .12s ease-out,color .12s ease-out}
+.service-selector-name{color:#161616;transition:color .12s ease-out}
+.service-selector-arrow{color:#0f62fe;transition:transform .12s ease-out}
 .service-selector-card:hover,
-.service-selector-card:focus-visible{z-index:1;background:#edf5ff;border-color:#0f62fe;box-shadow:0 8px 24px rgba(15,98,254,.13),0 2px 6px rgba(15,98,254,.08);transform:translateY(-4px)}
+.service-selector-card:focus-visible{z-index:1;background:#edf5ff;border-color:#0f62fe;box-shadow:0 2px 8px rgba(15,98,254,.12);transform:translateY(-2px)}
 .service-selector-card:hover:before,
 .service-selector-card:focus-visible:before{transform:scaleY(1)}
 .service-selector-card:hover:after,
 .service-selector-card:focus-visible:after{opacity:1}
 .service-selector-card:hover .service-selector-number,
-.service-selector-card:focus-visible .service-selector-number{background:#0f62fe;color:#fff;transform:translateY(-1px) rotate(-5deg)}
+.service-selector-card:focus-visible .service-selector-number{background:#0f62fe;color:#fff}
 .service-selector-card:hover .service-selector-name,
 .service-selector-card:focus-visible .service-selector-name{color:#0f62fe}
 .service-selector-card:hover .service-selector-arrow,
-.service-selector-card:focus-visible .service-selector-arrow{transform:translate(4px,-3px) scale(1.12)}
-.service-selector-card:active{transform:translateY(-1px) scale(.995);box-shadow:0 3px 10px rgba(15,98,254,.12)}
+.service-selector-card:focus-visible .service-selector-arrow{transform:translateX(3px)}
+.service-selector-card:active{transform:translateY(0);box-shadow:none}
 .service-selector-card:focus-visible{outline:2px solid #0f62fe;outline-offset:3px}
-@media(prefers-reduced-motion:reduce){.service-selector-card{animation:none;transition:none}.service-selector-card:before,.service-selector-card:after{transition:none}.service-selector-card:hover,.service-selector-card:focus-visible,.service-selector-card:active{transform:none}.service-selector-number,.service-selector-arrow{transition:none}.service-selector-card:hover .service-selector-number,.service-selector-card:focus-visible .service-selector-number{transform:none}}
+@media(prefers-reduced-motion:reduce){.service-selector-card{animation:none;transition:none}.service-selector-card:before,.service-selector-card:after{transition:none}.service-selector-card:hover,.service-selector-card:focus-visible,.service-selector-card:active{transform:none}.service-selector-number,.service-selector-arrow{transition:none}}
