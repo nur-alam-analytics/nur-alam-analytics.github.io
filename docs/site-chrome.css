@@ -1118,3 +1118,57 @@ html body .global-contact-actions a:focus-visible{
  .carbon-footer-top{margin-left:0}
 }
 @media(prefers-reduced-motion:reduce){.carbon-site-footer *{transition-duration:.01ms!important}}
+
+
+/* Footer refinement v2: clearer hierarchy, measured spacing and one booking action. */
+.carbon-footer-main{
+ width:min(1280px,calc(100% - 80px));
+ padding:60px 0 52px;
+ grid-template-columns:minmax(260px,1.55fr) repeat(3,minmax(130px,.75fr));
+ gap:clamp(30px,4vw,56px);
+}
+.carbon-footer-brand{max-width:410px}
+.carbon-footer-wordmark{font-size:20px!important;letter-spacing:-.025em!important}
+.carbon-footer-brand p{
+ max-width:370px;
+ margin:16px 0 22px!important;
+ font-size:14px!important;
+ line-height:1.7!important;
+}
+.carbon-footer-book{
+ min-height:46px;
+ padding:0 16px;
+ font-size:13px!important;
+}
+.carbon-footer-column{gap:13px}
+.carbon-footer-column h2{
+ margin:0 0 8px!important;
+ font-size:13px!important;
+ letter-spacing:.025em!important;
+}
+.carbon-footer-column a{font-size:13px!important;line-height:1.55!important}
+.carbon-footer-bottom{
+ width:min(1280px,calc(100% - 80px));
+ min-height:68px;
+}
+@media(max-width:900px){
+ .carbon-footer-main{
+  width:calc(100% - 56px);
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:34px 26px;
+  padding:50px 0 42px;
+ }
+ .carbon-footer-brand{grid-column:1/-1;max-width:560px}
+ .carbon-footer-bottom{width:calc(100% - 56px)}
+}
+@media(max-width:600px){
+ .carbon-footer-main{
+  width:calc(100% - 40px);
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:30px 20px;
+  padding:42px 0 34px;
+ }
+ .carbon-footer-brand{grid-column:1/-1}
+ .carbon-footer-bottom{width:calc(100% - 40px)}
+ .carbon-footer-column h2{margin-bottom:6px!important}
+}
