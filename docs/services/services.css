@@ -27,3 +27,23 @@
 .service-detail-link-list a{color:var(--blue);font-size:13px;font-weight:600;line-height:1.5}
 .service-detail-link-list a:hover{text-decoration:underline}
 @media(max-width:700px){.service-detail-link-list{flex-direction:column;gap:10px}}
+
+
+/* Specialist service selector: restrained Carbon-style motion and clear click targets. */
+.service-detail-links{margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
+.service-selector-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:16px}
+.service-selector-heading .service-detail-label{margin-bottom:7px}
+.service-selector-heading h3{margin:0;color:var(--text,#161616);font-size:clamp(20px,2.2vw,26px);font-weight:600;line-height:1.25;letter-spacing:-.025em}
+.service-selector-note{max-width:310px;margin:0;color:#6f6f6f;font-size:12px;line-height:1.6}
+.service-selector-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.service-selector-card{position:relative;display:grid;grid-template-columns:34px minmax(0,1fr) 18px;align-items:center;gap:12px;min-height:62px;padding:13px 15px;background:#f4f4f4;border:1px solid #e0e0e0;color:var(--text,#161616);text-decoration:none;transition:background-color .2s ease,border-color .2s ease,transform .2s ease,box-shadow .2s ease;animation:serviceSelectorEnter .55s cubic-bezier(.2,.7,.2,1) both}
+.service-selector-card:nth-child(2){animation-delay:.04s}.service-selector-card:nth-child(3){animation-delay:.08s}.service-selector-card:nth-child(4){animation-delay:.12s}.service-selector-card:nth-child(5){animation-delay:.16s}.service-selector-card:nth-child(6){animation-delay:.2s}.service-selector-card:nth-child(7){animation-delay:.24s}.service-selector-card:nth-child(8){animation-delay:.28s}.service-selector-card:nth-child(9){animation-delay:.32s}.service-selector-card:nth-child(10){animation-delay:.36s}
+.service-selector-number{color:#6f6f6f;font:500 11px/1.4 "IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
+.service-selector-name{font-size:13px;font-weight:600;line-height:1.45}
+.service-selector-arrow{justify-self:end;color:var(--blue,#0f62fe);font-size:17px;transition:transform .2s ease}
+.service-selector-card:hover{z-index:1;background:#fff;border-color:var(--blue,#0f62fe);box-shadow:0 3px 12px rgba(0,0,0,.07);transform:translateY(-2px)}
+.service-selector-card:hover .service-selector-arrow,.service-selector-card:focus-visible .service-selector-arrow{transform:translate(3px,-2px)}
+.service-selector-card:focus-visible{z-index:2;outline:2px solid var(--blue,#0f62fe);outline-offset:3px}
+@keyframes serviceSelectorEnter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){.service-selector-heading{align-items:start;flex-direction:column;gap:7px}.service-selector-note{max-width:100%}.service-selector-grid{grid-template-columns:1fr;gap:7px}.service-selector-card{min-height:58px}}
+@media(prefers-reduced-motion:reduce){.service-selector-card{animation:none;transition:none}.service-selector-card:hover{transform:none}.service-selector-arrow{transition:none}}
