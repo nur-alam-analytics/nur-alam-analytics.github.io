@@ -902,3 +902,12 @@ body:has(main.about-main) .aportrait{
 .skip-link{position:absolute;left:16px;top:-60px;z-index:1000;padding:10px 14px;background:#161616;color:#FFFFFF!important;font:500 13px/1.4 "IBM Plex Sans",Arial,sans-serif;text-decoration:none!important}
 .skip-link:focus{top:12px}
 body:has(.cs-hero) .container{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+
+
+/* Compact shared header for narrow phones (320–360px). */
+@media(max-width:360px){
+  .site-header .header-inner{width:calc(100% - 24px)!important;gap:8px!important}
+  .site-header .brand-logo{width:112px!important;max-height:34px!important}
+  .site-header .header-cta{min-height:38px!important;padding:0 7px!important;font-size:10px!important;gap:5px!important}
+  .site-header .menu-toggle{width:36px!important;height:38px!important}
+}
