@@ -23,9 +23,9 @@
  if(!chrome){
   chrome=document.createElement('link');
   chrome.rel='stylesheet';
-  chrome.href='/site-chrome.css?v=20261207-carbon-footer-2';
+  chrome.href='/site-chrome.css?v=20261207-shared-system-7';
  }
- chrome.setAttribute('href','/site-chrome.css?v=20261207-carbon-footer-2');
+ chrome.setAttribute('href','/site-chrome.css?v=20261207-shared-system-7');
  head.appendChild(chrome);
 })();
 
