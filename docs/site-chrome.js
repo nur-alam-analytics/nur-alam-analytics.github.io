@@ -58,8 +58,9 @@
  document.querySelectorAll('body > footer.carbon-site-footer').forEach(node=>node.remove());
  const footerHolder=document.createElement('div');footerHolder.innerHTML=footerMarkup;
  document.body.appendChild(footerHolder.firstElementChild);
- // Avoid repeating the booking action immediately after the closing CTA.
- if(showGlobalCta){const footerBooking=document.querySelector('.carbon-site-footer .carbon-footer-book');if(footerBooking)footerBooking.remove();}
+ // Keep the footer booking action only when the page has no booking action in its main content.
+ const hasMainBookingAction=!!document.querySelector('main a[href^="https://calendar.app.google/"]');
+ if(showGlobalCta||hasMainBookingAction){const footerBooking=document.querySelector('.carbon-site-footer .carbon-footer-book');if(footerBooking)footerBooking.remove();}
 
  // Give every public content page a working keyboard skip link.
  const main=document.querySelector('main');
