@@ -78,12 +78,14 @@
  const video=document.querySelector('.workflow-video');
  if(video){
   const frame=video.closest('.video-frame');
-  const control=document.createElement('button');control.type='button';control.className='hero-video-toggle';control.setAttribute('aria-label','Play background video');control.setAttribute('aria-pressed','false');control.textContent='▶';
+  const control=document.createElement('button');control.type='button';control.className='hero-video-toggle';control.setAttribute('aria-label','Pause background video');control.setAttribute('aria-pressed','true');control.textContent='Ⅱ';
   frame.appendChild(control);
-  const setPaused=paused=>{if(paused){video.pause();control.textContent='▶';control.setAttribute('aria-label','Play background video');control.setAttribute('aria-pressed','false')}else{const promise=video.play();if(promise&&promise.catch)promise.catch(()=>{});control.textContent='Ⅱ';control.setAttribute('aria-label','Pause background video');control.setAttribute('aria-pressed','true')}};
-  control.addEventListener('click',()=>setPaused(!video.paused));
-  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)setPaused(true);
-  document.addEventListener('visibilitychange',()=>{if(document.hidden&&!video.paused)setPaused(true)});
+  const syncControl=()=>{const playing=!video.paused;control.textContent=playing?'Ⅱ':'▶';control.setAttribute('aria-label',playing?'Pause background video':'Play background video');control.setAttribute('aria-pressed',String(playing))};
+  video.addEventListener('play',syncControl);
+  video.addEventListener('pause',syncControl);
+  control.addEventListener('click',()=>{if(video.paused){const promise=video.play();if(promise&&promise.catch)promise.catch(()=>syncControl())}else video.pause()});
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)video.pause();
+  document.addEventListener('visibilitychange',()=>{if(document.hidden&&!video.paused)video.pause()});
  }
 
  // Pause/resume the decorative brand strip; keyboard users get the same control.
