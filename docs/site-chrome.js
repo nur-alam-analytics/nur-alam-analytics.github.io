@@ -10,10 +10,10 @@
  if(!carbon){
   carbon=document.createElement('link');
   carbon.rel='stylesheet';
-  carbon.href='/ibm-carbon.css?v=20261207-shared-system-5';
+  carbon.href='/ibm-carbon.css?v=20261207-shared-system-6';
   carbon.dataset.ibmCarbon='true';
  }
- carbon.setAttribute('href','/ibm-carbon.css?v=20261207-shared-system-5');
+ carbon.setAttribute('href','/ibm-carbon.css?v=20261207-shared-system-6');
  const firstNonFont=links().find(link=>link!==carbon&&!isFont(link));
  head.insertBefore(carbon,firstNonFont||null);
  all=links();
@@ -23,9 +23,9 @@
  if(!chrome){
   chrome=document.createElement('link');
   chrome.rel='stylesheet';
-  chrome.href='/site-chrome.css?v=20261207-shared-system-5';
+  chrome.href='/site-chrome.css?v=20261207-shared-system-6';
  }
- chrome.setAttribute('href','/site-chrome.css?v=20261207-shared-system-5');
+ chrome.setAttribute('href','/site-chrome.css?v=20261207-shared-system-6');
  head.appendChild(chrome);
 })();
 
@@ -34,11 +34,16 @@
  if(header){
   header.innerHTML='<div class="header-inner"><a class="wordmark" href="/" aria-label="Nur A Alam homepage"><img class="brand-logo" src="/assets/nur-a-alam-logo.svg" alt="Nur A Alam, Customer and Commercial Analytics"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button><nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"></nav><a class="header-cta" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer"><span class="header-cta-full">Book a Free 20-Min Fit Review</span><span class="header-cta-short">Free 20-min review</span><span aria-hidden="true">↗</span></a></div>';
  }
- const footerMarkup='<div class="section-wrap footer-inner"><div class="footer-brand"><a class="wordmark footer-logo-link" href="/" aria-label="Nur A Alam homepage"><img class="brand-logo footer-brand-logo" src="/assets/nur-a-alam-logo.svg" alt="Nur A Alam, Customer and Commercial Analytics"></a><p>Independent customer and commercial analytics helping Shopify, DTC and e-commerce brands make better decisions about retention, customer economics and profit.</p><span class="footer-location">Dhaka, Bangladesh <span aria-hidden="true">·</span> Working remotely with US and global teams</span></div><nav class="footer-nav-group" aria-label="Explore"><h2>Explore</h2><a href="/services/">Services</a><a href="/projects/">Selected Work</a><a href="/sample-reports/">Sample Reports</a><a href="/resources/">Free Tools</a><a href="/insights/">The Growth Signal</a></nav><nav class="footer-nav-group" aria-label="Connect"><h2>Connect</h2><a href="/about/">About</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="https://github.com/nur-alam-analytics" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/nur-a-alam-a5b293453/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></nav><small class="footer-copyright">© 2026 Nur A Alam. All rights reserved.</small></div>';
+ const ctaMarkup='<section class="global-contact-cta" aria-labelledby="global-contact-title"><div class="global-contact-inner"><div class="global-contact-copy"><p class="global-contact-eyebrow">BRING ONE COMMERCIAL QUESTION</p><h2 id="global-contact-title">Let’s find out what the data can tell you.</h2><p>We will discuss what you are trying to improve, which data may help answer it and whether a focused analytics project makes sense, so you leave with a clearer next step either way.</p></div><div class="global-contact-actions"><a class="global-cta-primary" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a Free 20-Minute Analytics Fit Review <span aria-hidden="true">↗</span></a><a class="global-cta-secondary" href="/resources/">Explore free tools &amp; calculators <span aria-hidden="true">↗</span></a></div></div></section>';
+ let cta=document.querySelector('.global-contact-cta');
+ if(!cta){cta=document.createElement('section');cta.className='global-contact-cta';}
+ cta.outerHTML=ctaMarkup;
+ const footerMarkup='<div class="section-wrap footer-inner"><div class="footer-brand"><a class="wordmark footer-logo-link" href="/" aria-label="Nur A Alam homepage"><img class="brand-logo footer-brand-logo" src="/assets/nur-a-alam-logo.svg" alt=""></a><a class="footer-brand-name" href="/">Nur A Alam, Customer and Commercial Analytics</a><p>Independent customer and commercial analytics helping Shopify, DTC and e-commerce brands make better decisions about retention, customer economics and profit.</p><span class="footer-location">Dhaka, Bangladesh <span aria-hidden="true">·</span> Working remotely with US and global teams.</span></div><nav class="footer-nav-group" aria-label="Explore"><h2>Explore</h2><a href="/services/">Services</a><a href="/projects/">Selected Work</a><a href="/sample-reports/">Sample Reports</a><a href="/resources/">Free Tools</a><a href="/insights/">The Growth Signal</a></nav><nav class="footer-nav-group" aria-label="Connect"><h2>Connect</h2><a href="/about/">About</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="https://github.com/nur-alam-analytics" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/nur-alam-analytics/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></nav><small class="footer-copyright">© 2026 Nur A Alam. All rights reserved.</small></div>';
  let footer=document.querySelector('body > footer');
  if(!footer){footer=document.createElement('footer');document.body.appendChild(footer)}
  footer.className='site-footer';
  footer.innerHTML=footerMarkup;
+ footer.parentNode.insertBefore(cta,footer);
 
  // Give every public content page a working keyboard skip link.
  const main=document.querySelector('main');
