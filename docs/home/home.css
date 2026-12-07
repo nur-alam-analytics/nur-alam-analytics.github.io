@@ -116,7 +116,8 @@ body.home-page .audience,body.home-page .free-tools-section{padding-block:72px;b
 body.home-page .engagements-section{padding-block:72px;background:#fff}
 body.home-page .audience-grid,body.home-page .engagement-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
 body.home-page .audience-card,body.home-page .engagement-card{display:flex;flex-direction:column;min-width:0;padding:24px;border:1px solid var(--home-line);background:var(--home-surface)}
-body.home-page .audience-card{min-height:210px}
+body.home-page .audience-card{min-height:210px;background:#fff}
+body.home-page .engagement-card{background:var(--home-surface)}
 body.home-page .audience-card .card-number{margin-bottom:4px}
 body.home-page .engagement-card{gap:12px}
 body.home-page .engagement-card .engagement-index{margin:0}
