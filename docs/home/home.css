@@ -1598,15 +1598,17 @@ body.home-page .brand-grid .brand-wordmark{
   color:#262626!important;
   font:600 15px/21px "IBM Plex Sans",Arial,sans-serif!important;
 }
-/* Keep all homepage cards still: only a restrained border-colour cue on hover. */
-body.home-page :is(.problem-grid>a,.work-card,.engagement-card,.free-tool-card){
+/* Keep homepage cards still: only a restrained Carbon border cue on hover. */
+body.home-page :is(.audience-card,.problem-grid>a,.work-card,.engagement-card,.free-tool-card){
   transform:none!important;
-  transition:border-color .16s ease,background-color .16s ease!important;
+  transition:border-color .16s ease!important;
 }
-body.home-page :is(.problem-grid>a,.work-card,.engagement-card,.free-tool-card):hover{
+body.home-page :is(.audience-card,.problem-grid>a,.work-card,.engagement-card,.free-tool-card):hover{
   transform:none!important;
   box-shadow:none!important;
+  background:#fff!important;
 }
+body.home-page .audience-card:hover,
 body.home-page .work-card:hover,
 body.home-page .engagement-card:hover,
 body.home-page .free-tool-card:hover,
