@@ -78,7 +78,7 @@
  const video=document.querySelector('.workflow-video');
  if(video){
   const frame=video.closest('.video-frame');
-  const control=document.createElement('button');control.type='button';control.className='hero-video-toggle';control.setAttribute('aria-label','Pause background video');control.setAttribute('aria-pressed','true');control.textContent='Ⅱ';
+  const control=document.createElement('button');control.type='button';control.className='hero-video-toggle';control.setAttribute('aria-label','Play background video');control.setAttribute('aria-pressed','false');control.textContent='▶';
   frame.appendChild(control);
   const setPaused=paused=>{if(paused){video.pause();control.textContent='▶';control.setAttribute('aria-label','Play background video');control.setAttribute('aria-pressed','false')}else{const promise=video.play();if(promise&&promise.catch)promise.catch(()=>{});control.textContent='Ⅱ';control.setAttribute('aria-label','Pause background video');control.setAttribute('aria-pressed','true')}};
   control.addEventListener('click',()=>setPaused(!video.paused));
