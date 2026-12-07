@@ -102,7 +102,7 @@ a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
  const money=n=>new Intl.NumberFormat(undefined,{style:"currency",currency:el("currency").value,maximumFractionDigits:2}).format(n);
  function calculate(){
   const v={};ids.forEach(id=>v[id]=Number(el(id).value));
-  const valid=ids.every(id=>Number.isFinite(v[id])&&v[id]>=0)&&v.margin<=100&&v.orders>=1&&Number.isInteger(v.period)&&v.period>=1;
+  const valid=ids.every(id=>el(id).value.trim()!==""&&Number.isFinite(v[id])&&v[id]>=0)&&v.margin<=100&&v.orders>=1&&Number.isInteger(v.period)&&v.period>=1;
   if(!valid){el("status").textContent="Enter valid non-negative figures. Gross margin must be 0–100%, total orders must be at least 1 (including the first order), and the measurement period must be a whole number of months.";["per-order","per-customer","after-cac","ratio","payback"].forEach(id=>el(id).textContent="—");el("period-label").textContent="Customer period: —";return;}
   const perOrder=v.revenue*v.margin/100-v.fulfilment-v.fees-v.service;
   const customer=perOrder*v.orders;
