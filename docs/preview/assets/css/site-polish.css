@@ -2661,3 +2661,85 @@ body.home-page .home-portfolio .portfolio-footer a{
   transition:none!important;transform:none!important
  }
 }
+
+
+/* Rich violet case-study feature section — inspired by bold enterprise colour blocking. */
+body.home-page .home-portfolio{
+ color:#fff;padding:clamp(66px,8vw,104px) 0;
+}
+body.home-page .home-portfolio:before{display:none}
+body.home-page .home-portfolio:after{
+ inset:0 calc((min(100vw,1440px) - 100%)/-2);
+ border:0;
+ background:
+  radial-gradient(ellipse at 12% 4%,rgba(191,157,255,.30),transparent 31%),
+  radial-gradient(ellipse at 90% 90%,rgba(139,91,220,.38),transparent 35%),
+  radial-gradient(ellipse at 55% 42%,rgba(105,67,174,.52),transparent 58%),
+  linear-gradient(118deg,#241044 0%,#392064 42%,#2b1550 100%);
+}
+body.home-page .home-portfolio .portfolio-heading .eyebrow{color:#e1ceff}
+body.home-page .home-portfolio .portfolio-heading .eyebrow:before{
+ background:#c6a6ff;box-shadow:0 0 16px rgba(198,166,255,.7)
+}
+body.home-page .home-portfolio .portfolio-heading h2{color:#fff}
+body.home-page .home-portfolio .portfolio-heading>div:last-child p{color:#e2d7f2}
+body.home-page .home-portfolio .portfolio-label{color:#d7c4f4}
+body.home-page .home-portfolio .portfolio-label:before{
+ background:#c5a1ff;box-shadow:0 0 0 4px rgba(197,161,255,.17),0 0 16px rgba(197,161,255,.55)
+}
+body.home-page .home-portfolio .portfolio-grid{gap:22px}
+body.home-page .home-portfolio .portfolio-card{
+ border:1px solid rgba(221,204,255,.78);
+ background:linear-gradient(155deg,#fff 0%,#fcfaff 58%,#f1eaff 100%);
+ box-shadow:0 12px 34px rgba(12,4,28,.22),inset 0 1px 0 rgba(255,255,255,.9);
+}
+body.home-page .home-portfolio .portfolio-card:before{
+ height:5px;background:linear-gradient(90deg,#6335a8,#9a70df 48%,#d6bdff 100%)
+}
+body.home-page .home-portfolio .portfolio-card:after{
+ background:radial-gradient(circle,rgba(144,100,218,.22),rgba(144,100,218,0) 68%)
+}
+body.home-page .home-portfolio .portfolio-card:hover{
+ border-color:#d5bdff;box-shadow:0 25px 58px rgba(9,3,23,.34),0 0 0 1px rgba(211,188,255,.22)
+}
+body.home-page .home-portfolio .portfolio-card-top{color:#69439f}
+body.home-page .home-portfolio .portfolio-card-top span:last-child{color:#766987}
+body.home-page .home-portfolio .portfolio-image,
+body.home-page .home-portfolio .portfolio-visual{
+ border-color:#e2d6f2;background:linear-gradient(145deg,#f7f2ff,#ebe2f7)
+}
+body.home-page .home-portfolio .portfolio-visual{
+ background:
+  radial-gradient(ellipse at 100% 0%,rgba(153,111,220,.24),transparent 48%),
+  linear-gradient(145deg,#f8f4ff,#ece4f7)
+}
+body.home-page .home-portfolio .portfolio-visual-head{color:#604b7b}
+body.home-page .home-portfolio .portfolio-bars i{background:#ddd1eb}
+body.home-page .home-portfolio .portfolio-bars i b{background:linear-gradient(90deg,#60339f,#a77be3)}
+body.home-page .home-portfolio .portfolio-bars i b.neutral{background:#c7bbd6}
+body.home-page .home-portfolio .portfolio-bars strong{color:#3d2b55}
+body.home-page .home-portfolio .portfolio-card h3{color:#241632}
+body.home-page .home-portfolio .portfolio-summary{color:#574c66}
+body.home-page .home-portfolio .portfolio-result{border-color:#e4d9f0}
+body.home-page .home-portfolio .portfolio-result strong{color:#673aa8}
+body.home-page .home-portfolio .portfolio-result span{color:#493d59}
+body.home-page .home-portfolio .portfolio-support b{color:#30213f}
+body.home-page .home-portfolio .portfolio-support span{color:#665a74}
+body.home-page .home-portfolio .portfolio-caveat{
+ border-left-color:#8055bc;background:#f0e9fa;color:#554968
+}
+body.home-page .home-portfolio .portfolio-card>a{
+ border-color:#e6dcef;color:#63399d
+}
+body.home-page .home-portfolio .portfolio-card>a span{border-color:#d6c4ed}
+body.home-page .home-portfolio .portfolio-card>a:hover span{background:#63399d;color:#fff}
+body.home-page .home-portfolio .portfolio-footer{
+ border-color:rgba(225,207,255,.25);color:#e1d5f2
+}
+body.home-page .home-portfolio .portfolio-footer a{color:#fff}
+body.home-page .home-portfolio .portfolio-footer a:hover{color:#d9c1ff}
+@media(max-width:760px){
+ body.home-page .home-portfolio{padding:54px 0}
+ body.home-page .home-portfolio .portfolio-heading h2{color:#fff}
+ body.home-page .home-portfolio .portfolio-footer{border-color:rgba(225,207,255,.25)}
+}
