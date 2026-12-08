@@ -209,3 +209,37 @@ document.addEventListener('DOMContentLoaded',()=>{
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+
+/* Homepage portfolio selector: four evidence-led study previews. */
+(()=>{
+ const init=()=>{
+  const root=document.querySelector('#portfolio-selector');if(!root)return;
+  const studies={
+   value:{name:"CDNOW · CUSTOMER VALUE",metric:"69.3%",detail:"Observed holdout revenue captured by the top-ranked 20% of customers.",href:"case-studies/cdnow/"},
+   retention:{name:"ZEPHYR RETAIL · CUSTOMER RETENTION",metric:"45.5%",detail:"Churn labels found within the top 10% of risk scores in a fictionalised portfolio scenario.",href:"case-studies/zephyr/"},
+   demand:{name:"STOCKSENSE · DEMAND PLANNING",metric:"−38.5%",detail:"Estimated stockout lost-sales value versus baseline in a public-data simulation.",href:"case-studies/stocksense/"},
+   forecast:{name:"ROSSMANN · SALES FORECASTING",metric:"13.2%",detail:"XGBoost RMSPE on the public-data evaluation sample.",href:"case-studies/rossmann/"}
+  };
+  const buttons=[...root.querySelectorAll('[data-portfolio]')];
+  const count=root.querySelector('#portfolio-count'),name=root.querySelector('#portfolio-study-name');
+  const metric=root.querySelector('#portfolio-study-result'),detail=root.querySelector('#portfolio-study-detail');
+  const link=root.querySelector('#portfolio-study-link'),panel=root.querySelector('.portfolio-selection');
+  const select=key=>{
+   const item=studies[key];if(!item)return;
+   buttons.forEach((button,index)=>{
+    const active=button.dataset.portfolio===key;
+    button.classList.toggle('is-active',active);
+    button.setAttribute('aria-pressed',String(active));
+    if(active)count.innerHTML=String(index+1).padStart(2,'0')+'<span> / 04</span>';
+   });
+   name.textContent=item.name;metric.textContent=item.metric;detail.textContent=item.detail;link.href=item.href;
+   if(!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){
+    panel.classList.remove('is-changing');void panel.offsetWidth;panel.classList.add('is-changing');
+   }
+  };
+  buttons.forEach(button=>button.addEventListener('click',()=>select(button.dataset.portfolio)));
+  select('value');
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
