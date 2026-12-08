@@ -1195,20 +1195,20 @@ main .button:focus-visible,main a.button:focus-visible{
 
 
 /* CDNOW model ranking: thicker, dashboard-style comparison bars */
-.bar-list{gap:17px}
-.bar-list .bar-row{column-gap:16px;min-height:24px}
+.bar-list{gap:18px}
+.bar-list .bar-row{column-gap:16px;min-height:32px}
 .bar-list .track{
- height:16px!important;
+ height:32px!important;
  background:#e9eaf7!important;
- border:1px solid rgba(98,88,232,.09);
- border-radius:999px!important;
+ border:1px solid rgba(98,88,232,.10);
+ border-radius:7px!important;
  overflow:hidden;
  box-shadow:inset 0 1px 2px rgba(31,34,80,.035);
 }
 .bar-list .track .fill{
  display:block;
  height:100%;
- border-radius:999px!important;
+ border-radius:6px!important;
  background:linear-gradient(90deg,#4146c8 0%,#6258e8 58%,#9a72f2 100%)!important;
  box-shadow:0 2px 8px rgba(98,88,232,.2);
 }
@@ -1222,6 +1222,6 @@ main .button:focus-visible,main a.button:focus-visible{
 }
 @media(max-width:620px){
  .bar-list{gap:14px}
- .bar-list .bar-row{grid-template-columns:minmax(112px,1fr) minmax(72px,1.2fr) 48px;column-gap:9px}
- .bar-list .track{height:13px!important}
+ .bar-list .bar-row{grid-template-columns:minmax(112px,1fr) minmax(72px,1.2fr) 48px;column-gap:9px;min-height:28px}
+ .bar-list .track{height:28px!important}
 }
