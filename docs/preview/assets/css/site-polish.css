@@ -2743,3 +2743,45 @@ body.home-page .home-portfolio .portfolio-footer a:hover{color:#d9c1ff}
  body.home-page .home-portfolio .portfolio-heading h2{color:#fff}
  body.home-page .home-portfolio .portfolio-footer{border-color:rgba(225,207,255,.25)}
 }
+
+
+
+/* Stronger violet treatment: carry the hue into the card surfaces and visual panels. */
+body.home-page .home-portfolio:after{
+ background:
+  radial-gradient(ellipse at 8% 10%,rgba(215,190,255,.42),transparent 29%),
+  radial-gradient(ellipse at 92% 82%,rgba(169,116,255,.52),transparent 34%),
+  radial-gradient(ellipse at 48% 45%,rgba(125,77,205,.62),transparent 58%),
+  linear-gradient(118deg,#32105f 0%,#51218b 43%,#3a176d 100%);
+}
+body.home-page .home-portfolio .portfolio-card{
+ border-color:#d7c2f3;
+ background:linear-gradient(145deg,#fbf8ff 0%,#f4edff 52%,#ece1fb 100%);
+ box-shadow:0 14px 38px rgba(12,4,28,.25),inset 0 1px 0 rgba(255,255,255,.95);
+}
+body.home-page .home-portfolio .portfolio-card:before{
+ background:linear-gradient(90deg,#7136c2 0%,#a66bf0 48%,#d9bdff 100%);
+}
+body.home-page .home-portfolio .portfolio-image,
+body.home-page .home-portfolio .portfolio-visual{
+ border-color:#d9c7f0;
+ background:linear-gradient(145deg,#f1e8ff 0%,#e7d9fa 100%);
+}
+body.home-page .home-portfolio .portfolio-visual{
+ background:
+  radial-gradient(ellipse at 100% 0%,rgba(155,105,230,.36),transparent 48%),
+  linear-gradient(145deg,#f4edff 0%,#e5d7f8 100%);
+}
+body.home-page .home-portfolio .portfolio-bars i{background:#d6c5eb}
+body.home-page .home-portfolio .portfolio-bars i b{background:linear-gradient(90deg,#6b32bd,#b17af5)}
+body.home-page .home-portfolio .portfolio-result strong{color:#713bb7}
+body.home-page .home-portfolio .portfolio-caveat{
+ border-left-color:#8b53d0;background:#e9def8;color:#4e3c65;
+}
+body.home-page .home-portfolio .portfolio-card>a span{
+ border-color:#d0b8ed;background:#f6f0ff;
+}
+body.home-page .home-portfolio .portfolio-card:hover{
+ border-color:#c5a4ee;
+ box-shadow:0 27px 60px rgba(9,3,23,.36),0 0 0 1px rgba(211,188,255,.32);
+}
