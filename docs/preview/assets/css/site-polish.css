@@ -1662,3 +1662,22 @@ main .monitor-console-foot strong{color:#55458a!important;font-size:11px!importa
  main .radar-next-step{grid-column:1/-1}
  main .radar-insight{padding:9px 25px 8px 10px!important}
 }
+
+
+/* Typography asset alignment: load and render the typeface used throughout the design system. */
+html{font-synthesis:none}
+body,button,input,select,textarea{
+ font-family:"DM Sans",Arial,sans-serif;
+ font-optical-sizing:auto;
+}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+main h1,main h2,main h3,main h4{
+ font-family:"DM Sans",Arial,sans-serif;
+ font-synthesis:none;
+}
+main .eyebrow,main .kicker,main .tag,main .case-label,
+main .visual-label,main .decision-proof-top,main .decision-proof-foot,
+main .viz-meta,main .viz-foot{
+ font-family:"DM Mono",ui-monospace,monospace;
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
