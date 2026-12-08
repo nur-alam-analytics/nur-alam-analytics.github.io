@@ -927,3 +927,31 @@ main .button:focus-visible,main a.button:focus-visible{
 .opportunity-disclosure{margin:15px 0 0!important;font:9px/1.6 var(--data-font)!important;color:#82798a!important}
 @media(max-width:560px){.opportunity-proof{grid-template-columns:1fr;gap:15px;padding:15px}.opportunity-metric{font-size:48px}#finder-method{gap:5px}#finder-method span{font-size:9px}}
 @media(prefers-reduced-motion:no-preference){.opportunity-preview .opportunity-metric{animation:opportunity-number .55s ease both}@keyframes opportunity-number{from{opacity:.35;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}}
+
+
+/* Refined motion system — consistent, restrained movement across all pages */
+@media(prefers-reduced-motion:no-preference){
+  :root{scroll-behavior:smooth}
+  body:before{content:"";position:fixed;z-index:9999;top:0;left:0;width:100%;height:2px;pointer-events:none;background:linear-gradient(90deg,var(--ux-purple),var(--ux-sapphire),var(--ux-sky));transform:scaleX(var(--page-progress,0));transform-origin:left center;opacity:.82}
+  header{transition:background-color .3s ease,box-shadow .3s ease}
+  header nav a{position:relative;transition:color .22s ease}
+  header nav a:after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:1.5px;background:linear-gradient(90deg,var(--ux-purple),var(--ux-sky));transform:scaleX(0);transform-origin:left;transition:transform .28s cubic-bezier(.2,.7,.2,1)}
+  header nav a:hover:after,header nav a[aria-current="page"]:after{transform:scaleX(1)}
+  main .button,main .btn,main a.button,main button{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,background-color .25s ease,border-color .25s ease}
+  main .button:hover,main .btn:hover,main a.button:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(33,2,53,.13)}
+  main .card,main .study,main .tier,main .tool,main .case-card,main .offer,main .feature,main .editorial-index-card,main .finder-option{transition:transform .38s cubic-bezier(.2,.7,.2,1),box-shadow .38s ease,border-color .3s ease}
+  main .card:hover,main .study:hover,main .tier:hover,main .tool:hover,main .case-card:hover,main .offer:hover,main .feature:hover,main .editorial-index-card:hover{transform:translateY(-3px);box-shadow:0 18px 42px rgba(33,2,53,.085);border-color:rgba(126,92,171,.28)}
+  main .case-card img,main .editorial-index-card img,main .feature img{transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+  main .case-card:hover img,main .editorial-index-card:hover img,main .feature:hover img{transform:scale(1.025)}
+  main .finder-option{position:relative}
+  main .finder-option[aria-pressed="true"]{transform:translateX(3px)}
+  .opportunity-preview.is-updating #finder-title,.opportunity-preview.is-updating #finder-copy,.opportunity-preview.is-updating .opportunity-proof,.opportunity-preview.is-updating .opportunity-method{animation:opportunity-refresh .38s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes opportunity-refresh{from{opacity:.35;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+  .model-explorer .model-result,.model-explorer .model-result *{transition:opacity .2s ease,transform .2s ease}
+  .model-explorer .model-result.is-updating{animation:opportunity-refresh .35s ease both}
+  .signal-stage:hover{transform:translateY(-3px);box-shadow:0 20px 46px rgba(33,2,53,.1)}
+}
+@media(prefers-reduced-motion:reduce){
+  body:before{display:none!important}
+  main .case-card img,main .editorial-index-card img,main .feature img{transform:none!important}
+}
