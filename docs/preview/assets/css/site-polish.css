@@ -1329,3 +1329,42 @@ main .portfolio-brief-step>span{color:#c6b6df!important}
 .signal-source small,
 .decision-action small,
 .diagnosis-axis{color:#625b70!important}
+
+
+/* Extended contrast pass: dark sections and evidence consoles on inner pages. */
+main .dark-section h2,
+main .dark-section h3,
+main .analysis-walkthrough .detail-title,
+main .tradeoff-visual h2,
+main .tradeoff-visual h3{color:#fff!important}
+main .dark-section .eyebrow,
+main .dark-section .service-no,
+main .dark-section .service .arrow{color:#b9d3ff!important}
+main .dark-section .section-head p,
+main .dark-section .service p,
+main .dark-section .service-note{color:#d0d9e6!important}
+main .analysis-walkthrough .eyebrow,
+main .analysis-walkthrough .detail-kicker,
+main .analysis-walkthrough .detail-question{color:#c6b5ff!important}
+main .analysis-walkthrough .detail-status,
+main .analysis-walkthrough .detail-copy,
+main .analysis-walkthrough .detail-answer,
+main .analysis-walkthrough .walkthrough-tab,
+main .analysis-walkthrough .walkthrough-tab small,
+main .analysis-walkthrough .rail-note,
+main .analysis-walkthrough .rail-note span,
+main .analysis-walkthrough .evidence-stat span{color:#d1dced!important}
+main .analysis-walkthrough .walkthrough-tab.active,
+main .analysis-walkthrough .walkthrough-tab.active b{color:#fff!important}
+main .analysis-walkthrough .walkthrough-tab>span:first-child{color:#b7c8e2!important}
+main .analysis-walkthrough .walkthrough-disclaimer{color:#596980!important}
+main .tradeoff-visual .visual-kicker,
+main .tradeoff-visual .visual-key,
+main .tradeoff-visual .metric-label,
+main .tradeoff-visual .tradeoff-visual-foot>span{color:#c1cde0!important}
+main .tradeoff-visual .tradeoff-bar-row,
+main .tradeoff-visual .tradeoff-metric>p{color:#d1dced!important}
+main .tradeoff-visual .tradeoff-bar-row b,
+main .tradeoff-visual .tradeoff-visual-foot strong{color:#fff!important}
+main .tradeoff-visual-note{color:#596980!important}
+main .cta .eyebrow{color:#c3d9ff!important}
