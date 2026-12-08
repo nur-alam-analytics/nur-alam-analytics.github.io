@@ -3175,3 +3175,94 @@ body.home-page footer{
   font-size:14px;line-height:1.75;
  }
 }
+
+/* Editorial refinement: light evidence section, quieter violet, restrained shared chrome. */
+body.home-page .home-portfolio{
+ background:#fbfafc;
+}
+body.home-page .home-portfolio:after{
+ background:linear-gradient(180deg,#fbfafc 0%,#f8f6fa 100%);
+}
+body.home-page .home-portfolio .portfolio-heading h2{color:#24172f}
+body.home-page .home-portfolio .portfolio-heading .eyebrow,
+body.home-page .home-portfolio .portfolio-label{color:#76528e}
+body.home-page .home-portfolio .portfolio-heading .eyebrow:before,
+body.home-page .home-portfolio .portfolio-label:before{
+ background:#8c62a8;box-shadow:none;
+}
+body.home-page .home-portfolio .portfolio-heading>div:last-child p{color:#62596a}
+body.home-page .home-portfolio .portfolio-card{
+ border:1px solid #e7e1eb;
+ border-radius:8px;
+ background:#fff;
+ box-shadow:0 5px 18px rgba(37,20,48,.035);
+}
+body.home-page .home-portfolio .portfolio-card:before,
+body.home-page .home-portfolio .portfolio-card:after{display:none}
+body.home-page .home-portfolio .portfolio-card:hover{
+ border-color:#cdbbd8;
+ box-shadow:0 10px 26px rgba(37,20,48,.07);
+}
+body.home-page .home-portfolio .portfolio-card-top{color:#76528e}
+body.home-page .home-portfolio .portfolio-card-top span:last-child{color:#817987}
+body.home-page .home-portfolio .portfolio-card h3{color:#24172f}
+body.home-page .home-portfolio .portfolio-summary{color:#62596a}
+body.home-page .home-portfolio .portfolio-image,
+body.home-page .home-portfolio .portfolio-visual{
+ border-color:#ece7ef;
+ background:#f8f6fa;
+}
+body.home-page .home-portfolio .portfolio-visual{
+ background:#f8f6fa;
+}
+body.home-page .home-portfolio .portfolio-visual-head{color:#62596a}
+body.home-page .home-portfolio .portfolio-bars i{background:#e6e1e9}
+body.home-page .home-portfolio .portfolio-bars i b{background:#80618f}
+body.home-page .home-portfolio .portfolio-bars i b.neutral{background:#c8c1cd}
+body.home-page .home-portfolio .portfolio-result{border-color:#ece7ef}
+body.home-page .home-portfolio .portfolio-result strong{color:#68447f}
+body.home-page .home-portfolio .portfolio-result span,
+body.home-page .home-portfolio .portfolio-support span{color:#62596a}
+body.home-page .home-portfolio .portfolio-support b{color:#302638}
+body.home-page .home-portfolio .portfolio-caveat{
+ border-left-color:#9a7eaa;background:#f7f4f8;color:#62596a;
+}
+body.home-page .home-portfolio .portfolio-card>a{color:#68447f}
+body.home-page .home-portfolio .portfolio-card>a span{
+ border-color:#e4d9e9;background:#fbf9fc;color:#68447f;
+}
+body.home-page .home-portfolio .portfolio-card>a:hover span{
+ border-color:#68447f;background:#68447f;color:#fff;
+}
+body.home-page .home-portfolio .portfolio-footer{
+ border-color:#e7e1eb;color:#62596a;
+}
+body.home-page .home-portfolio .portfolio-footer a{color:#68447f}
+body.home-page .home-portfolio .portfolio-footer a:hover{color:#32104f}
+
+/* Shared chrome: keep violet as an accent, not a full-surface effect. */
+header .navlinks .nav-cta{
+ background:#32104f;border:1px solid #32104f;box-shadow:none;
+}
+header .navlinks .nav-cta:hover{
+ background:#4b2864;border-color:#4b2864;box-shadow:none;
+}
+main:not(:has(.home-hero)) .button:not(.secondary),
+main:not(:has(.home-hero)) .btn:not(.secondary),
+main:not(:has(.home-hero)) a.button:not(.secondary),
+main:not(:has(.home-hero)) .contact-btn:not(.secondary){
+ background:#472064;box-shadow:none;
+}
+main:not(:has(.home-hero)) .button:not(.secondary):hover,
+main:not(:has(.home-hero)) .btn:not(.secondary):hover,
+main:not(:has(.home-hero)) a.button:not(.secondary):hover,
+main:not(:has(.home-hero)) .contact-btn:not(.secondary):hover{
+ background:#5b3477;box-shadow:0 5px 14px rgba(49,19,76,.12);
+}
+footer{
+ background:#24172f;
+ border-top:2px solid #80618f;
+}
+footer .foot-brand span{color:#c6a8d5!important}
+footer nav a:hover,footer a:hover{color:#d8c4e2}
+
