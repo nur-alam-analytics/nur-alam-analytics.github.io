@@ -1368,3 +1368,91 @@ main .tradeoff-visual .tradeoff-bar-row b,
 main .tradeoff-visual .tradeoff-visual-foot strong{color:#fff!important}
 main .tradeoff-visual-note{color:#596980!important}
 main .cta .eyebrow{color:#c3d9ff!important}
+
+
+/* 2026-12 contrast and violet-signal refinement — scoped, high-contrast dark surfaces */
+:root{
+  --signal-violet-950:#17132f;
+  --signal-violet-900:#211a49;
+  --signal-violet-800:#302568;
+  --signal-violet-700:#493a91;
+  --signal-lavender:#d9ccff;
+  --signal-white:#fbfaff;
+  --signal-muted:#e0daf2;
+}
+/* Commercial diagnosis: make every text tier legible against the violet console */
+main .diagnostic-story{background:linear-gradient(118deg,#17132f 0%,#211a49 54%,#302568 100%)!important;color:var(--signal-white)!important}
+main .diagnostic-story:before{background:radial-gradient(ellipse at 88% 4%,rgba(151,119,255,.34),transparent 42%),radial-gradient(ellipse at 4% 96%,rgba(116,91,220,.22),transparent 44%)!important}
+main .diagnostic-story .diagnostic-console{background:linear-gradient(145deg,#282052 0%,#1b1738 100%)!important;border-color:rgba(215,199,255,.26)!important}
+main .diagnostic-story .diagnostic-heading h2,
+main .diagnostic-story .diagnostic-detail h3{color:#fff!important}
+main .diagnostic-story .diagnostic-heading h2 em{color:#d8c5ff!important}
+main .diagnostic-story .diagnostic-heading>p,
+main .diagnostic-story .diagnostic-detail-main>p:not(.eyebrow),
+main .diagnostic-story .diagnostic-question strong,
+main .diagnostic-story .diagnostic-evidence li{color:#eee9fb!important}
+main .diagnostic-story .eyebrow,
+main .diagnostic-story .diagnostic-detail-main .eyebrow{color:#d1baff!important}
+main .diagnostic-story .diagnostic-step{color:#e8e1f7!important}
+main .diagnostic-story .diagnostic-step>span{color:#cbb8f5!important}
+main .diagnostic-story .diagnostic-step small{color:#d2c9e7!important}
+main .diagnostic-story .diagnostic-question span,
+main .diagnostic-story .diagnostic-evidence-label,
+main .diagnostic-story .diagnostic-output span,
+main .diagnostic-story .diagnostic-console-top,
+main .diagnostic-story .diagnostic-console-foot span,
+main .diagnostic-story .diagnostic-disclaimer{color:#d0c6e4!important}
+main .diagnostic-story .diagnostic-output{background:rgba(170,139,255,.12)!important;border-color:#b99aff!important}
+main .diagnostic-story .diagnostic-output strong{color:#e5d8ff!important}
+main .diagnostic-story .diagnostic-console-foot strong{color:#fff!important}
+/* Continuous signal review: move the entire section onto a deliberate violet canvas */
+main .always-on-monitor{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(118deg,#28205e 0%,#3a2b82 48%,#5140a2 100%)!important;border-color:rgba(222,212,255,.16)!important}
+main .always-on-monitor:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 90% 0%,rgba(190,167,255,.23),transparent 42%),radial-gradient(ellipse at 0% 100%,rgba(119,104,231,.22),transparent 48%);pointer-events:none}
+main .always-on-monitor .monitor-heading h2{color:#fff!important;font-family:"DM Sans",sans-serif!important;font-weight:700!important;letter-spacing:-.055em!important}
+main .always-on-monitor .monitor-heading h2 em{color:#d8c7ff!important}
+main .always-on-monitor .monitor-heading>p{color:#eee9fb!important}
+main .always-on-monitor .monitor-heading .eyebrow{color:#d2c2ff!important}
+main .always-on-monitor .monitor-console{background:linear-gradient(145deg,#17142f 0%,#211b43 100%)!important;border-color:rgba(218,204,255,.3)!important;box-shadow:0 28px 72px rgba(13,8,39,.3)!important}
+main .always-on-monitor .monitor-console-head,
+main .always-on-monitor .monitor-console-foot{color:#d5cdef!important;border-color:rgba(232,222,255,.16)!important}
+main .always-on-monitor .monitor-time{color:#c4b9e4!important}
+main .always-on-monitor .monitor-stage-label{color:#d0c4f1!important}
+main .always-on-monitor .monitor-stage-icon{color:#d3c0ff!important}
+main .always-on-monitor .monitor-stage h3{color:#fff!important;font-family:"DM Sans",sans-serif!important;font-weight:650!important;letter-spacing:-.035em!important}
+main .always-on-monitor .monitor-stage>p{color:#e1dbf1!important}
+main .always-on-monitor .monitor-signal-list span{color:#e9e4f6!important}
+main .always-on-monitor .monitor-alert{background:rgba(255,255,255,.075)!important;border-color:rgba(230,220,255,.19)!important}
+main .always-on-monitor .monitor-alert-high{background:rgba(255,190,126,.12)!important;border-color:rgba(255,201,147,.55)!important}
+main .always-on-monitor .monitor-alert-level{color:#ffd09f!important}
+main .always-on-monitor .monitor-alert:not(.monitor-alert-high) .monitor-alert-level{color:#d5c4ff!important}
+main .always-on-monitor .monitor-alert b,
+main .always-on-monitor .monitor-action-list b{color:#fff!important}
+main .always-on-monitor .monitor-alert small,
+main .always-on-monitor .monitor-action-list small{color:#d4cde7!important}
+main .always-on-monitor .monitor-alert>i{color:#c5b9e4!important}
+main .always-on-monitor .monitor-action-number{background:rgba(191,166,255,.2)!important;color:#e1d2ff!important}
+main .always-on-monitor .monitor-action-arrow{color:#d5c2ff!important}
+main .always-on-monitor .monitor-outcome{background:rgba(108,218,190,.12)!important;border-color:#7fe0c5!important}
+main .always-on-monitor .monitor-outcome span{color:#9bf0d9!important}
+main .always-on-monitor .monitor-outcome strong{color:#f0fffb!important}
+main .always-on-monitor .monitor-console-foot strong{color:#fff!important}
+main .always-on-monitor .monitor-disclaimer{color:#e0d9f0!important}
+/* Consistent readable type on dark interactive panels throughout the preview */
+main .decision-loop{color:#fff!important}
+main .decision-loop .section-head h2,
+main .decision-loop .loop-step h3{color:#fff!important}
+main .decision-loop .section-head p,
+main .decision-loop .loop-step p{color:#e0e8f5!important}
+main .analysis-walkthrough .walkthrough-detail{color:#fff!important}
+main .analysis-walkthrough .walkthrough-detail p,
+main .analysis-walkthrough .walkthrough-detail small{color:#e4e9f5!important}
+main .stocksense-tradeoff .tradeoff-visual{color:#fff!important}
+main .stocksense-tradeoff .tradeoff-visual p,
+main .stocksense-tradeoff .tradeoff-visual span{color:#e3e9f5!important}
+main .cta{color:#fff!important}
+main .cta h2,main .cta h3,main .cta strong{color:#fff!important}
+main .cta p,main .cta li{color:#e5ebf6!important}
+@media(prefers-reduced-motion:reduce){
+ main .always-on-monitor .monitor-live-dot,
+ main .always-on-monitor .scanner-sweep{animation:none!important}
+}
