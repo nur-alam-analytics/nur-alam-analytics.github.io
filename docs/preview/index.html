@@ -231,19 +231,20 @@ body.home-page .home-hero .portrait-panel img{
   object-fit:contain!important;
   object-position:center bottom!important;
 }
-body.home-page .home-hero .decision-proof-card{
+body.home-page .home-hero>.portfolio-overview-card{
   position:relative!important;
   inset:auto!important;
-  z-index:1!important;
-  align-self:center!important;
+  z-index:3!important;
+  grid-column:1/-1!important;
+  align-self:stretch!important;
+  justify-self:stretch!important;
   flex:0 0 auto!important;
-  width:min(390px,100%)!important;
-  max-width:100%!important;
+  width:100%!important;
+  max-width:none!important;
   margin:0!important;
 }
 @media(max-width:760px){
   body.home-page .home-hero .portrait-panel{width:min(100%,560px)!important;margin:0 auto!important;gap:16px!important}
-  body.home-page .home-hero .decision-proof-card{width:min(390px,100%)!important}
 }
 </style>
 </head>
