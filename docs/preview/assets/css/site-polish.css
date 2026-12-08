@@ -384,3 +384,110 @@ footer nav a{font-size:13px!important;line-height:1.55}
 @media(prefers-reduced-motion:reduce){
   main .study,main .card,main .tier,main .engagement{transition:none!important}
 }
+
+
+/* Typography audit — 08 Dec 2026
+   Calibrated for specialist-consultancy readability and evidence-led hierarchy. */
+:root{
+  --type-display:clamp(46px,5.2vw,68px);
+  --type-section:clamp(32px,3.45vw,44px);
+  --type-card:clamp(21px,2vw,25px);
+  --type-body:16px;
+  --type-small:14px;
+  --type-label:11px;
+  --type-ink:#101d36;
+  --type-secondary:#46566f;
+  --type-muted:#596980;
+}
+body{font-size:16px!important;line-height:1.68!important;color:var(--type-ink)!important}
+header .brand{font-size:16px!important}
+header .nav nav a{font-size:13px!important;line-height:1.35!important;font-weight:650!important;color:#34445e!important}
+header .nav nav a[aria-current=page]{color:var(--ux-blue)!important}
+main h1,main .hero h1{
+  font-size:var(--type-display)!important;
+  line-height:1.045!important;
+  letter-spacing:-.058em!important;
+  font-weight:700!important;
+  color:var(--type-ink)!important;
+}
+.home-hero h1{font-size:clamp(50px,5.7vw,74px)!important;line-height:1.005!important;max-width:700px!important}
+main h2,main .section-head h2,main .section h2{
+  font-size:var(--type-section)!important;
+  line-height:1.13!important;
+  letter-spacing:-.043em!important;
+  font-weight:650!important;
+  color:var(--type-ink)!important;
+}
+main h3,main .study h3,main .card h3,main .tier h3,main .tool h3{
+  font-size:var(--type-card)!important;
+  line-height:1.24!important;
+  letter-spacing:-.028em!important;
+  font-weight:650!important;
+  color:var(--type-ink)!important;
+}
+main p,main li,main dd{
+  font-size:16px!important;
+  line-height:1.72!important;
+  color:var(--type-secondary);
+}
+main .lead,main .hero-copy>p:not(.eyebrow),main .hero .lead{
+  font-size:18px!important;
+  line-height:1.68!important;
+  color:#46566f!important;
+  max-width:62ch!important;
+}
+main .eyebrow,main .kicker,main .tag,main .case-label{
+  font-size:11px!important;
+  line-height:1.5!important;
+  letter-spacing:.115em!important;
+  color:#53647d!important;
+}
+main .button,main .btn,main a.button,main button{
+  font-size:13px!important;
+  line-height:1.25!important;
+  font-weight:700!important;
+}
+main .quiet-link,main .study .actions a,main .case-card .quiet-link{font-size:13px!important}
+main label,main .field label{font-size:13px!important;line-height:1.45!important;color:#34445e!important}
+main input,main select,main textarea{font-size:15px!important;line-height:1.45!important}
+main small,main .note,main .disclaimer,main .limits,main .caption,main figcaption{
+  font-size:13px!important;line-height:1.6!important;color:#596980!important
+}
+main .metric strong,main .stat strong,main .case-metric strong,main .proof-metric strong{
+  line-height:1!important;letter-spacing:-.055em!important
+}
+main .metric span,main .stat span,main .metric-label,main .stat-label{
+  font-size:12px!important;line-height:1.45!important;color:#53647d!important
+}
+.decision-proof-number{font-size:52px!important}
+.decision-proof-caption{font-size:13px!important;line-height:1.55!important}
+.decision-proof-top{font-size:10px!important}
+.decision-proof-row{font-size:10px!important}
+.decision-proof-foot{font-size:9px!important;line-height:1.55!important;color:#c0cee0!important}
+.decision-proof-card>a{font-size:12px!important}
+.home-hero .microproof span{font-size:11px!important;line-height:1.5!important;color:#53647d!important}
+footer .foot-heading{font-size:11px!important}
+footer nav a,footer a{font-size:14px!important;line-height:1.55!important}
+footer .foot-note,footer small{font-size:13px!important;line-height:1.65!important;color:#c0cee0!important}
+footer .foot-bottom{font-size:12px!important}
+@media(max-width:1000px){
+ header .nav nav a{font-size:12px!important}
+}
+@media(max-width:760px){
+ :root{--type-display:clamp(40px,8.8vw,54px);--type-section:clamp(29px,6.8vw,36px);--type-card:22px}
+ header .nav nav a{font-size:15px!important;line-height:1.45!important}
+ main h1,main .hero h1{line-height:1.07!important}
+ .home-hero h1{font-size:clamp(43px,9.8vw,58px)!important;line-height:1.04!important}
+ main h2,main .section-head h2,main .section h2{line-height:1.16!important}
+ main p,main li,main dd{font-size:15px!important;line-height:1.7!important}
+ main .lead,main .hero-copy>p:not(.eyebrow),main .hero .lead{font-size:16px!important;line-height:1.68!important}
+ main .eyebrow,main .kicker,main .tag,main .case-label{font-size:11px!important}
+ main .button,main .btn,main a.button,main button{font-size:14px!important}
+ main small,main .note,main .disclaimer,main .limits,main .caption,main figcaption{font-size:13px!important}
+}
+@media(max-width:420px){
+ :root{--type-display:40px;--type-section:29px}
+ .home-hero h1{font-size:43px!important}
+ main p,main li,main dd{font-size:15px!important}
+ footer nav a,footer a{font-size:13px!important}
+}
