@@ -3266,3 +3266,45 @@ footer{
 footer .foot-brand span{color:#c6a8d5!important}
 footer nav a:hover,footer a:hover{color:#d8c4e2}
 
+
+
+/* Readability pass — December 2026
+   Keep metadata compact, but make supporting copy comfortable to read. */
+body{font-size:16px;line-height:1.68}
+header .navlinks{gap:clamp(14px,1.8vw,25px)}
+header .navlinks a:not(.nav-cta){font-size:13px;line-height:1.45}
+header .navlinks .nav-cta{font-size:13px;line-height:1.35}
+main .eyebrow,main .kicker,main .tag,main .case-label{
+  font-size:11px;line-height:1.55;letter-spacing:.105em
+}
+main p,main li{font-size:15px;line-height:1.75}
+main .lead,main .hero-copy>p:not(.eyebrow){font-size:17px;line-height:1.75}
+main .quiet-link,main .text-link{font-size:13px;line-height:1.5}
+main .microproof span{font-size:11px;line-height:1.6}
+main .visual-sub{font-size:14px;line-height:1.75}
+main .visual-bottom{font-size:12px;line-height:1.55}
+main .ticker span{font-size:11px;line-height:1.55}
+main .stat span{font-size:12px;line-height:1.6}
+main .proof-card>p{font-size:14px;line-height:1.75}
+main .result-row span{font-size:13px;line-height:1.55}
+main .proof-caveat{font-size:11px;line-height:1.7}
+main .step p{font-size:14px;line-height:1.75}
+main .about-aside span{font-size:13px;line-height:1.7}
+main .credentials span{font-size:11px;line-height:1.5}
+main .service p,main .problem p{font-size:14px;line-height:1.8}
+main .portfolio-summary{font-size:14px;line-height:1.75}
+main .portfolio-result span,main .portfolio-support span{font-size:12px;line-height:1.6}
+main .portfolio-caveat,main .case-note{font-size:11px;line-height:1.7}
+footer .foot small{font-size:12px;line-height:1.6}
+footer .foot-links a{font-size:12px;line-height:1.6}
+@media(max-width:900px){
+  header .navlinks a:not(.nav-cta){font-size:12px}
+}
+@media(max-width:760px){
+  main p,main li{font-size:14px;line-height:1.75}
+  main .lead,main .hero-copy>p:not(.eyebrow){font-size:15px;line-height:1.72}
+  main .eyebrow,main .kicker,main .tag,main .case-label{font-size:10px}
+  main .visual-sub,main .proof-card>p,main .step p{font-size:13px}
+  main .microproof span{font-size:10px}
+  footer .foot small,footer .foot-links a{font-size:12px}
+}
