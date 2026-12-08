@@ -1849,3 +1849,65 @@ body.home-page footer{background:#111a30}
  body.home-page .tool-item,body.home-page .case-card,body.home-page .home-hero .button{transition:none!important}
  body.home-page .tool-item:hover,body.home-page .case-card:hover{transform:none!important}
 }
+
+
+/* CASE STUDIES — turn the strongest portfolio example into an editorial flagship. */
+body.home-page #evidence .case-grid{
+ display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;align-items:stretch
+}
+body.home-page #evidence .case-card{grid-column:span 2;min-width:0}
+body.home-page #evidence .case-card.featured{
+ grid-column:1/-1;display:grid;
+ grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
+ grid-template-areas:
+  "kicker kicker"
+  "title visual"
+  "description visual"
+  "metrics secondary"
+  "note secondary"
+  "links secondary"
+  "insight insight";
+ column-gap:clamp(24px,4vw,54px);row-gap:0;
+ padding:clamp(24px,3.2vw,38px);
+ align-items:start
+}
+body.home-page #evidence .case-card.featured>.case-kicker{grid-area:kicker;margin-bottom:24px}
+body.home-page #evidence .case-card.featured>h3{grid-area:title;margin:0 0 12px;max-width:560px;font-size:clamp(27px,3.1vw,39px);line-height:1.08;letter-spacing:-.06em}
+body.home-page #evidence .case-card.featured>p:nth-of-type(1){grid-area:description;max-width:520px;margin:0 0 20px;font-size:13px}
+body.home-page #evidence .case-card.featured>.case-visual{grid-area:visual;width:100%;align-self:stretch;margin:0 0 13px;min-height:0}
+body.home-page #evidence .case-card.featured>.case-visual img{width:100%;height:100%;max-height:250px;object-fit:contain}
+body.home-page #evidence .case-card.featured>.case-visual-secondary{grid-area:secondary;width:100%;margin:0 0 18px;align-self:start}
+body.home-page #evidence .case-card.featured>.case-visual-secondary img{width:100%;max-height:220px;object-fit:contain}
+body.home-page #evidence .case-card.featured>.case-metrics{grid-area:metrics;width:100%;margin:0 0 14px}
+body.home-page #evidence .case-card.featured>.case-note{grid-area:note;align-self:start;margin:0 0 16px!important}
+body.home-page #evidence .case-card.featured>a:nth-of-type(1){grid-area:links;justify-self:start;margin:0 12px 14px 0}
+body.home-page #evidence .case-card.featured>a:nth-of-type(2){grid-area:links;justify-self:start;margin:29px 0 0 0}
+body.home-page #evidence .case-card.featured>.case-insight{grid-area:insight;margin:10px 0 0;padding:17px 19px}
+body.home-page #evidence .case-card:not(.featured)>.case-visual{min-height:170px;display:flex;align-items:center;justify-content:center;margin:0 0 18px}
+body.home-page #evidence .case-card:not(.featured)>.case-visual img{max-height:190px;object-fit:contain}
+body.home-page #evidence .case-card:not(.featured)>.case-visual[role="img"]{min-height:190px}
+body.home-page #evidence .case-card:not(.featured)>.case-insight{margin-top:16px}
+body.home-page #evidence .case-card:not(.featured)>.case-kicker{min-height:22px}
+@media(max-width:980px){
+ body.home-page #evidence .case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body.home-page #evidence .case-card{grid-column:span 1}
+ body.home-page #evidence .case-card.featured{
+  grid-column:1/-1;column-gap:25px;
+  grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)
+ }
+}
+@media(max-width:700px){
+ body.home-page #evidence .case-grid{grid-template-columns:1fr;gap:14px}
+ body.home-page #evidence .case-card,body.home-page #evidence .case-card.featured{grid-column:1;display:flex;flex-direction:column;gap:0}
+ body.home-page #evidence .case-card.featured>.case-kicker{margin-bottom:18px}
+ body.home-page #evidence .case-card.featured>h3{font-size:26px;margin:0 0 10px}
+ body.home-page #evidence .case-card.featured>.case-visual{margin:0 0 12px}
+ body.home-page #evidence .case-card.featured>.case-visual img{max-height:210px}
+ body.home-page #evidence .case-card.featured>.case-visual-secondary{margin:0 0 16px}
+ body.home-page #evidence .case-card.featured>.case-visual-secondary img{max-height:180px}
+ body.home-page #evidence .case-card.featured>.case-metrics{margin:0 0 12px}
+ body.home-page #evidence .case-card.featured>a:nth-of-type(1){margin:0 0 9px}
+ body.home-page #evidence .case-card.featured>a:nth-of-type(2){margin:0 0 14px}
+ body.home-page #evidence .case-card.featured>.case-insight{margin-top:4px}
+ body.home-page #evidence .case-card:not(.featured)>.case-visual{min-height:145px}
+}
