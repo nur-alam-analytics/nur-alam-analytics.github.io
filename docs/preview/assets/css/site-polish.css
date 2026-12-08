@@ -1070,7 +1070,8 @@ main .button:focus-visible,main a.button:focus-visible{
  body.chart-motion-ready .track .fill,
  body.chart-motion-ready .bar-track i,
  body.chart-motion-ready .progress-fill,
- body.chart-motion-ready .viz-bar{
+ body.chart-motion-ready .viz-bar,
+ body.chart-motion-ready .viz-fill{
   transform:scaleX(0);transform-origin:left center;
   transition:transform 1.05s cubic-bezier(.2,.72,.22,1);
   will-change:transform;
@@ -1081,14 +1082,15 @@ main .button:focus-visible,main a.button:focus-visible{
  body.chart-motion-ready .track .fill.bar-motion-visible,
  body.chart-motion-ready .bar-track i.bar-motion-visible,
  body.chart-motion-ready .progress-fill.bar-motion-visible,
- body.chart-motion-ready .viz-bar.bar-motion-visible{transform:scaleX(1)}
+ body.chart-motion-ready .viz-bar.bar-motion-visible,
+ body.chart-motion-ready .viz-fill.bar-motion-visible{transform:scaleX(1)}
  .decision-proof-row:nth-child(2) i,.bar-row:nth-child(2) .fill,.visual-line:nth-child(2) .visual-track i{transition-delay:90ms}
  .decision-proof-row:nth-child(3) i,.bar-row:nth-child(3) .fill,.visual-line:nth-child(3) .visual-track i{transition-delay:180ms}
  .decision-proof-row:nth-child(4) i,.bar-row:nth-child(4) .fill,.visual-line:nth-child(4) .visual-track i{transition-delay:270ms}
  .decision-proof-row:nth-child(5) i,.bar-row:nth-child(5) .fill,.visual-line:nth-child(5) .visual-track i{transition-delay:360ms}
 }
 @media(prefers-reduced-motion:reduce){
- .decision-proof-track i,.model-bar i,.visual-track i,.track .fill,.bar-track i,.progress-fill,.viz-bar{transform:none!important;transition:none!important}
+ .decision-proof-track i,.model-bar i,.visual-track i,.track .fill,.bar-track i,.progress-fill,.viz-bar,.viz-fill{transform:none!important;transition:none!important}
 }
 
 
