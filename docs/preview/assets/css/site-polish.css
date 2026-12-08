@@ -906,3 +906,24 @@ main .button:focus-visible,main a.button:focus-visible{
 @keyframes signal-pulse-vertical{0%{transform:translateY(-14px);opacity:0}25%{opacity:1}100%{transform:translateY(30px);opacity:0}}
 @media(max-width:760px){.signal-story{padding:58px 0}.signal-story-heading{margin-bottom:26px}.signal-story-heading h2{font-size:32px}.signal-stage{padding:18px}.signal-story-foot{display:block;line-height:1.8}.signal-story-foot strong{display:block;margin-top:5px}}
 @media(prefers-reduced-motion:reduce){.signal-stage{opacity:1;transform:none;transition:none}.signal-story.is-active .signal-connector:before,.signal-story.is-active .diagnosis-line,.signal-story.is-active .diagnosis-point,.signal-story.is-active .signal-status,.signal-story.is-active .decision-action{animation:none!important}.diagnosis-line{stroke-dashoffset:0}.diagnosis-point{opacity:1}}
+
+
+/* Interactive commercial opportunity preview */
+.opportunity-preview{background:linear-gradient(145deg,#fff 0%,#fbf9ff 100%);border:1px solid #e6deed;box-shadow:0 18px 48px rgba(33,2,53,.07)}
+.opportunity-preview-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.preview-live{display:inline-flex;align-items:center;gap:6px;font:8px var(--data-font);letter-spacing:.07em;color:#6d6280}
+.preview-live i{width:6px;height:6px;border-radius:50%;background:#54b68e;box-shadow:0 0 0 4px rgba(84,182,142,.12)}
+.opportunity-proof{display:grid;grid-template-columns:minmax(135px,.8fr) 1.2fr;gap:18px;align-items:center;padding:18px;margin:22px 0 16px;border:1px solid #ebe4f1;border-radius:9px;background:rgba(255,255,255,.8)}
+.opportunity-metric{display:block;font:700 clamp(42px,5vw,58px)/.95 var(--brand-font);letter-spacing:-.065em;color:var(--ux-cosmos);font-variant-numeric:tabular-nums}
+.opportunity-metric span{font-size:.48em;color:var(--ux-sapphire);vertical-align:top;margin-left:2px}
+.opportunity-proof small{display:block;margin-top:8px;font:8px/1.5 var(--data-font);letter-spacing:.045em;color:#81758e}
+.opportunity-context>span,.opportunity-method>span{display:block;margin-bottom:10px;font:8px var(--data-font);letter-spacing:.08em;color:#887c95}
+#finder-signals{display:flex;flex-wrap:wrap;gap:6px}
+#finder-signals i{font:9px var(--brand-font);font-style:normal;color:#554968;padding:6px 8px;background:#f1edf7;border-radius:5px}
+.opportunity-method{padding:14px 0 2px;border-top:1px solid #eae4ee}
+#finder-method{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+#finder-method b{font:9px var(--data-font);color:var(--ux-purple)}
+#finder-method span{font:10px/1.45 var(--brand-font);font-weight:600;color:#44384f}
+.opportunity-disclosure{margin:15px 0 0!important;font:9px/1.6 var(--data-font)!important;color:#82798a!important}
+@media(max-width:560px){.opportunity-proof{grid-template-columns:1fr;gap:15px;padding:15px}.opportunity-metric{font-size:48px}#finder-method{gap:5px}#finder-method span{font-size:9px}}
+@media(prefers-reduced-motion:no-preference){.opportunity-preview .opportunity-metric{animation:opportunity-number .55s ease both}@keyframes opportunity-number{from{opacity:.35;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}}
