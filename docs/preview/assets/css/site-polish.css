@@ -1562,3 +1562,103 @@ main .radar-insight-primary{box-shadow:0 0 28px rgba(255,190,130,.07)}
  main .monitor-radar:before,main .monitor-radar:after,main .radar-ring,
  main .radar-sweep,main .radar-blip,main .radar-blip:after,main .radar-categories span{animation:none!important}
 }
+
+
+/* Compact white radar section */
+main .always-on-monitor{
+ background:#fff!important;color:#24213b!important;
+ border:0!important;border-radius:0!important;
+ padding:clamp(34px,5vw,58px) 0!important;
+ box-shadow:none!important;
+}
+main .always-on-monitor:before{display:none!important}
+main .always-on-monitor .monitor-heading{
+ max-width:880px;margin:0 auto 20px!important;
+ display:flex;align-items:end;justify-content:space-between;gap:22px
+}
+main .always-on-monitor .monitor-heading .eyebrow{color:#7565b7!important}
+main .always-on-monitor .monitor-heading h2{
+ color:#211b3b!important;font-size:clamp(27px,3.3vw,39px)!important;
+ line-height:1.04!important;letter-spacing:-.055em!important;max-width:480px
+}
+main .always-on-monitor .monitor-heading h2 em{color:#7055d9!important}
+main .always-on-monitor .monitor-heading>p{
+ color:#66627a!important;font-size:13px!important;max-width:255px;margin:0 0 3px!important
+}
+main .monitor-console-compact{
+ max-width:880px!important;margin:0 auto!important;
+ background:#fff!important;border:1px solid #e9e6f2!important;border-radius:13px!important;
+ box-shadow:0 12px 38px rgba(37,28,78,.065)!important;overflow:hidden
+}
+main .monitor-console-compact .monitor-console-head,
+main .monitor-console-compact .monitor-console-foot{
+ color:#77718b!important;border-color:#eeeaf5!important
+}
+main .monitor-console-compact .monitor-time{color:#9992ad!important}
+main .monitor-radar-layout{
+ grid-template-columns:210px minmax(0,1fr)!important;
+ gap:clamp(20px,4vw,42px)!important;padding:20px 26px!important
+}
+main .monitor-radar-panel{gap:11px!important}
+main .monitor-radar{
+ width:min(100%,190px)!important;
+ background-color:#fbfaff!important;
+ background-image:
+  linear-gradient(rgba(105,83,190,.075) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(105,83,190,.075) 1px,transparent 1px),
+  radial-gradient(circle at 50% 50%,#f0eaff 0%,#faf8ff 53%,#fff 100%)!important;
+ background-size:25% 25%,25% 25%,100% 100%!important;
+ border:1px solid #e1d9f4!important;
+ box-shadow:inset 0 0 28px rgba(122,91,213,.08),0 0 0 5px #f8f6fc!important
+}
+main .monitor-radar:before{border-color:rgba(112,83,195,.2)!important;box-shadow:0 0 15px rgba(128,99,215,.1)!important}
+main .monitor-radar:after{background:radial-gradient(circle,transparent 45%,rgba(128,100,214,.09) 72%,transparent 74%)!important}
+main .radar-ring{border-color:rgba(104,82,178,.25)!important;box-shadow:none!important}
+main .radar-cross{background:rgba(104,82,178,.16)!important}
+main .radar-sweep{
+ background:conic-gradient(from 0deg,transparent 0deg,transparent 278deg,rgba(126,96,213,.025) 292deg,rgba(126,96,213,.16) 318deg,rgba(117,82,215,.43) 350deg,rgba(117,82,215,.06) 360deg)!important;
+ filter:drop-shadow(0 0 5px rgba(119,88,213,.22))!important
+}
+main .radar-sweep:after{
+ background:linear-gradient(90deg,#7555d7,rgba(133,105,218,.72) 55%,transparent)!important;
+ box-shadow:0 0 7px rgba(117,85,211,.55),0 0 15px rgba(158,132,230,.3)!important
+}
+main .radar-blip{
+ background:#6547c6!important;
+ box-shadow:0 0 0 3px rgba(119,91,205,.14),0 0 10px 2px rgba(116,83,206,.45)!important
+}
+main .radar-blip:after{border-color:rgba(115,84,203,.55)!important}
+main .radar-center{background:#5536b7!important;box-shadow:0 0 0 4px rgba(108,77,196,.12),0 0 12px 3px rgba(116,82,204,.5)!important}
+main .radar-categories{color:#79718f!important;gap:12px!important;font-size:7px!important}
+main .monitor-radar-insights{gap:7px!important}
+main .radar-insight{
+ padding:10px 34px 9px 13px!important;border:1px solid #eeeaf5!important;
+ border-radius:7px!important;background:#fff!important
+}
+main .radar-insight>span,main .radar-next-step>span{font-size:7px!important;color:#8879b5!important;margin-bottom:3px!important}
+main .radar-insight strong{font-size:13px!important;color:#29243e!important}
+main .radar-insight small{font-size:10px!important;color:#777188!important;margin-top:2px!important}
+main .radar-insight>i{right:12px!important;color:#8065ca!important}
+main .radar-insight-primary{
+ background:#faf8ff!important;border-color:#ded5f3!important;
+ box-shadow:inset 2px 0 #8062d0!important
+}
+main .radar-insight-primary>span{color:#8b65ce!important}
+main .radar-next-step{
+ margin-top:1px!important;padding:9px 13px!important;
+ border-left:2px solid #8264d2!important;background:#f7f4fd!important
+}
+main .radar-next-step>span{color:#8973be!important}
+main .radar-next-step strong{font-size:11px!important;color:#30284a!important}
+main .monitor-console-compact .monitor-console-foot{margin-top:0!important;padding:10px 20px!important}
+main .monitor-console-foot strong{color:#55458a!important;font-size:11px!important}
+@media(max-width:760px){
+ main .always-on-monitor{padding:30px 0!important}
+ main .always-on-monitor .monitor-heading{display:block;margin-bottom:16px!important}
+ main .always-on-monitor .monitor-heading>p{max-width:420px;margin-top:8px!important}
+ main .monitor-radar-layout{grid-template-columns:1fr!important;gap:17px!important;padding:17px 15px!important}
+ main .monitor-radar{width:min(58vw,176px)!important}
+ main .monitor-radar-insights{grid-template-columns:1fr 1fr!important;gap:7px!important}
+ main .radar-next-step{grid-column:1/-1}
+ main .radar-insight{padding:9px 25px 8px 10px!important}
+}
