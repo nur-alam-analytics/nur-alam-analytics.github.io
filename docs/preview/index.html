@@ -239,7 +239,7 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 <div class="case-visual"><img src="https://raw.githubusercontent.com/nur-alam-analytics/stocksense/main/assets/forecast_vs_actual.png" alt="StockSense forecast versus actual demand chart" loading="lazy" decoding="async"></div>
 <figure class="case-visual-secondary"><img src="https://raw.githubusercontent.com/nur-alam-analytics/stocksense/main/assets/business_impact.png" alt="StockSense backtest comparison of estimated stockout losses and excess inventory value" loading="lazy" decoding="async"><figcaption>BACKTEST SCENARIO · ESTIMATED VALUE PROXIES, NOT REALISED SAVINGS</figcaption></figure>
 <h3>Can better forecasts reduce stockouts without hiding the inventory trade-off?</h3>
-<p>Built a SKU-level forecasting and reorder recommendation workflow, then backtested it against a last-month-average baseline across 10 products and three historical test windows per SKU.</p>
+<p>Forecasted demand and tested reorder recommendations across 10 products against a simple historical baseline.</p>
 <div class="case-metrics">
 <div class="case-metric"><strong>−38.5%</strong><span>Estimated lost sales from stockouts</span></div>
 <div class="case-metric"><strong>−9.9%</strong><span>Mean SKU-level WAPE versus baseline</span></div>
@@ -253,8 +253,8 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 <article class="case-card" id="case-cdnow">
 <div class="case-kicker"><span>02 / CUSTOMER VALUE</span><span>CDNOW · HISTORICAL DATA</span></div>
 <div class="case-visual" role="img" aria-label="Holdout revenue concentration: top-ranked 20 percent of customers captured 69.3 percent of revenue, compared with a 20 percent random-selection reference"><div class="viz-inner"><div class="viz-meta"><span>HOLDOUT REVENUE CONCENTRATION</span><span>TOP 20% RANKED</span></div><div class="viz-big">69.3%</div><div class="viz-sub">of holdout revenue captured by the top-ranked customer quintile</div><div class="viz-bars"><div class="viz-bar-row"><span>Ranked top 20%</span><div class="viz-track"><div class="viz-fill" style="width:69.3%"></div></div><b>69.3%</b></div><div class="viz-bar-row"><span>Random 20% ref.</span><div class="viz-track"><div class="viz-fill muted" style="width:20%"></div></div><b>20.0%</b></div></div><div class="viz-foot">OBSERVED HOLDOUT SHARE · NOT INCREMENTAL CAMPAIGN LIFT</div></div></div>
-<h3>Which customers account for future revenue in a defined holdout period?</h3>
-<p>Compared an RFM heuristic, BG/NBD with Gamma-Gamma and supervised models using a time-based calibration and 39-week holdout design across 23,570 customers.</p>
+<h3>Which customers are most likely to drive future revenue?</h3>
+<p>Compared RFM, probabilistic and machine-learning models across 23,570 customers, using a 39-week holdout.</p>
 <div class="case-metrics">
 <div class="case-metric"><strong>69.3%</strong><span>Holdout revenue captured by the top-ranked 20%</span></div>
 <div class="case-metric"><strong>3.5×</strong><span>Revenue share versus a 20% random-selection reference</span></div>
@@ -266,8 +266,8 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 <article class="case-card" id="case-zephyr">
 <div class="case-kicker"><span>03 / CUSTOMER RETENTION</span><span>ZEPHYR RETAIL · PORTFOLIO SCENARIO</span></div>
 <div class="case-visual" role="img" aria-label="Churn ranking holdout: top-scored 10 percent captured 45.5 percent of churn labels compared with 10 percent prevalence baseline"><div class="viz-inner"><div class="viz-meta"><span>HOLDOUT RANKING QUALITY</span><span>TOP SCORE DECILE</span></div><div class="viz-big">4.55×</div><div class="viz-sub">churn concentration versus the holdout prevalence baseline</div><div class="viz-bars"><div class="viz-bar-row"><span>Top score 10%</span><div class="viz-track"><div class="viz-fill" style="width:45.5%"></div></div><b>45.5%</b></div><div class="viz-bar-row"><span>Baseline 10%</span><div class="viz-track"><div class="viz-fill muted" style="width:10%"></div></div><b>10.0%</b></div></div><div class="viz-foot">45.5% OF CHURN LABELS IN TOP 10% OF SCORES</div></div></div>
-<h3>Can a limited review team prioritise customers with higher churn scores?</h3>
-<p>Built a leakage-conscious classification workflow, compared an interpretable Logistic Regression model with a Random Forest challenger, and evaluated ranking quality on a holdout sample.</p>
+<h3>Can churn scores help a small team focus its retention reviews?</h3>
+<p>Compared Logistic Regression and Random Forest to rank customers by churn risk on a holdout sample.</p>
 <div class="case-metrics">
 <div class="case-metric"><strong>0.784</strong><span>Holdout ROC-AUC</span></div>
 <div class="case-metric"><strong>45.5%</strong><span>Holdout churn labels captured in the top 10% of scores</span></div>
@@ -281,8 +281,8 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 <article class="case-card" id="case-rossmann">
 <div class="case-kicker"><span>04 / SALES FORECASTING</span><span>ROSSMANN · PUBLIC DATA</span></div>
 <div class="case-visual"><img src="https://raw.githubusercontent.com/nur-alam-analytics/sales-forecasting-rossmann/main/outputs/model_comparison.png" alt="Rossmann sales forecasting model comparison chart" loading="lazy" decoding="async"></div>
-<h3>How accurately can daily store sales be forecast—and what drives the result?</h3>
-<p>Compared linear regression, Random Forest and XGBoost using a rolling daily evaluation, then translated model diagnostics into operational questions about promotions, store formats and recent sales momentum.</p>
+<h3>How accurately can daily store sales be forecast?</h3>
+<p>Compared three forecasting models in a rolling daily evaluation and examined the operational drivers behind their predictions.</p>
 <div class="case-metrics">
 <div class="case-metric"><strong>13.2%</strong><span>XGBoost RMSPE on the evaluation sample</span></div>
 <div class="case-metric"><strong>~40%</strong><span>Lower RMSPE than the linear baseline</span></div>
@@ -299,8 +299,8 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 <section class="diagnostic-story" aria-labelledby="diagnostic-story-title">
  <div class="wrap diagnostic-wrap">
   <div class="diagnostic-heading">
-   <div><p class="eyebrow">COMMERCIAL DIAGNOSIS / IN PRACTICE</p><h2 id="diagnostic-story-title">A metric tells you <em>what moved.</em><br>The investigation tells you why.</h2></div>
-   <p>Revenue can move for very different reasons. Find the driver before choosing a response.</p>
+   <div><p class="eyebrow">COMMERCIAL DIAGNOSIS / IN PRACTICE</p><h2 id="diagnostic-story-title">A metric shows <em>what changed.</em><br>Analysis finds the driver.</h2></div>
+   <p>Find the driver before choosing the response.</p>
   </div>
   <div class="diagnostic-console">
    <div class="diagnostic-console-top"><span>ILLUSTRATIVE INVESTIGATION</span><span><i></i> FOUR EVIDENCE LENSES</span></div>
@@ -314,7 +314,7 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
     <div class="diagnostic-detail-main">
      <p class="eyebrow" id="diagnostic-kicker">01 / THE SIGNAL</p>
      <h3 id="diagnostic-title">Revenue has changed. The total does not explain the movement.</h3>
-     <p id="diagnostic-copy">Before choosing a response, establish whether the movement comes from order volume, average order value, returns or a shift in channel and product mix.</p>
+     <p id="diagnostic-copy">Separate the movement into order volume, average order value, returns and mix.</p>
      <div class="diagnostic-question"><span>THE QUESTION</span><strong id="diagnostic-question">What changed—and compared with which period or plan?</strong></div>
     </div>
     <div class="diagnostic-evidence">
@@ -332,10 +332,10 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 <section class="section wrap" id="services">
 <div class="section-head"><div><p class="eyebrow">HOW I CAN HELP</p></div><div><h2>From first review to ongoing analysis.</h2><p>Start with a review, move into a focused project, and continue with ongoing support when it adds value.</p></div></div>
 <div class="offer-list">
-<article class="offer"><div class="offer-top"><span class="num">01 / START HERE</span><span class="offer-tag">REVIEW</span></div><h3>Customer & Commercial Analytics Review</h3><h4>First, find out what is worth investigating.</h4><p>We start with the decision you need to make. I review the relevant data, definitions and metrics, identify what is reliable, and show where the gaps are. You leave with a clear assessment and a prioritised plan.</p><a class="quiet-link" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Start with a review ↗</a></article>
-<article class="offer"><div class="offer-top"><span class="num">02 / FOCUSED ENGAGEMENT</span><span class="offer-tag">PROJECT</span></div><h3>Analytics Project</h3><h4>One commercial question. A clear, evidence-based answer.</h4><p>We agree on one question—such as why customers stop buying, which channels generate profitable growth, or how demand is changing. I analyse the data, explain what the evidence shows and recommend what to do next.</p><a class="quiet-link" href="work-with-me/">Explore specialist services ↗</a></article>
+<article class="offer"><div class="offer-top"><span class="num">01 / START HERE</span><span class="offer-tag">REVIEW</span></div><h3>Customer & Commercial Analytics Review</h3><h4>First, find out what is worth investigating.</h4><p>I review your data, metrics and definitions, then identify what is reliable, what is missing and what to investigate next.</p><a class="quiet-link" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Start with a review ↗</a></article>
+<article class="offer"><div class="offer-top"><span class="num">02 / FOCUSED ENGAGEMENT</span><span class="offer-tag">PROJECT</span></div><h3>Analytics Project</h3><h4>One commercial question. A clear, evidence-based answer.</h4><p>We agree on one question, analyse the relevant data and turn the findings into practical next steps.</p><a class="quiet-link" href="work-with-me/">Explore specialist services ↗</a></article>
 <div class="engagement-path"><p class="eyebrow">HOW MOST ENGAGEMENTS DEVELOP</p><ol><li>Clarify the commercial question and data</li><li>Deliver a focused analytics project</li><li>Continue with ongoing analytical support where useful</li></ol></div>
-<article class="offer"><div class="offer-top"><span class="num">03 / ONGOING SUPPORT</span><span class="offer-tag">PARTNERSHIP</span></div><h3>Analytics Partnership</h3><h4>An analytical partner as the next questions come up.</h4><p>For teams that need more than a one-off project. Get ongoing support to monitor customer and commercial performance, investigate changes and make better-informed decisions as the business evolves.</p><a class="quiet-link" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Discuss ongoing support ↗</a></article>
+<article class="offer"><div class="offer-top"><span class="num">03 / ONGOING SUPPORT</span><span class="offer-tag">PARTNERSHIP</span></div><h3>Analytics Partnership</h3><h4>An analytical partner as the next questions come up.</h4><p>Ongoing analysis to monitor performance, investigate changes and support the decisions ahead.</p><a class="quiet-link" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Discuss ongoing support ↗</a></article>
 </div>
 </section>
 
