@@ -462,7 +462,7 @@ finderButtons.forEach(button=>button.addEventListener("click",()=>{
   const panel=root.querySelector('.diagnostic-detail');
   const show=index=>{
    const item=steps[index];if(!item)return;
-   root.querySelector('.diagnostic-steps')?.style.setProperty('--diagnostic-progress',String((index+1)/steps.length));
+   root.querySelector('.diagnostic-steps')?.style.setProperty('--diagnostic-width',((index+1)/steps.length*100)+'%');
    buttons.forEach((button,i)=>{button.classList.toggle('is-current',i===index);button.setAttribute('aria-pressed',String(i===index));});
    fields.kicker.textContent=item.kicker;fields.title.textContent=item.title;fields.copy.textContent=item.copy;fields.question.textContent=item.question;fields.output.textContent=item.output;
    fields.evidence.replaceChildren(...item.evidence.map(text=>{const li=document.createElement('li');li.textContent=text;return li;}));
