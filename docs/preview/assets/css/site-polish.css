@@ -2785,3 +2785,89 @@ body.home-page .home-portfolio .portfolio-card:hover{
  border-color:#c5a4ee;
  box-shadow:0 27px 60px rgba(9,3,23,.36),0 0 0 1px rgba(211,188,255,.32);
 }
+
+
+
+/* Commerce-inspired brand palette: Deep Cosmos, Electric Purple,
+   Vivid Sapphire and Sky Pulse — adapted to this site's own identity. */
+:root{
+ --brand-cosmos:#210235;
+ --brand-electric:#c231ff;
+ --brand-sapphire:#1f22b2;
+ --brand-sky:#5aaffe;
+}
+body.home-page .home-portfolio{
+ isolation:isolate;
+}
+body.home-page .home-portfolio:after{
+ background:
+  radial-gradient(ellipse at 13% 12%,rgba(194,49,255,.34),transparent 31%),
+  radial-gradient(ellipse at 88% 82%,rgba(90,175,254,.17),transparent 32%),
+  radial-gradient(ellipse at 62% 35%,rgba(31,34,178,.62),transparent 52%),
+  linear-gradient(112deg,#210235 0%,#321052 34%,#1f22b2 100%);
+}
+body.home-page .home-portfolio .portfolio-heading .eyebrow,
+body.home-page .home-portfolio .portfolio-label{color:#e9d8ff}
+body.home-page .home-portfolio .portfolio-heading .eyebrow:before,
+body.home-page .home-portfolio .portfolio-label:before{
+ background:var(--brand-electric);
+ box-shadow:0 0 15px rgba(194,49,255,.8);
+}
+body.home-page .home-portfolio .portfolio-heading h2{color:#fff}
+body.home-page .home-portfolio .portfolio-heading>div:last-child p{color:#e4d9f2}
+body.home-page .home-portfolio .portfolio-card{
+ border:1px solid rgba(255,255,255,.88);
+ background:linear-gradient(145deg,#fff 0%,#f8f2ff 57%,#eee5ff 100%);
+ box-shadow:0 16px 42px rgba(10,2,28,.3),inset 0 1px 0 rgba(255,255,255,.95);
+}
+body.home-page .home-portfolio .portfolio-card:before{
+ background:linear-gradient(90deg,#c231ff 0%,#8c4bff 48%,#5aaffe 100%);
+}
+body.home-page .home-portfolio .portfolio-card:after{
+ background:radial-gradient(circle,rgba(194,49,255,.24),rgba(90,175,254,0) 70%);
+}
+body.home-page .home-portfolio .portfolio-card:hover{
+ border-color:#cfa2ff;
+ box-shadow:0 28px 62px rgba(8,2,24,.4),0 0 0 1px rgba(194,49,255,.3);
+}
+body.home-page .home-portfolio .portfolio-card-top{color:#54217c}
+body.home-page .home-portfolio .portfolio-card-top span:last-child{color:#756482}
+body.home-page .home-portfolio .portfolio-image,
+body.home-page .home-portfolio .portfolio-visual{
+ border-color:#dfcef4;
+ background:linear-gradient(145deg,#fbf7ff 0%,#eee3ff 100%);
+}
+body.home-page .home-portfolio .portfolio-visual{
+ background:
+  radial-gradient(ellipse at 100% 0%,rgba(194,49,255,.2),transparent 48%),
+  linear-gradient(145deg,#fbf7ff 0%,#eee3ff 100%);
+}
+body.home-page .home-portfolio .portfolio-visual-head{color:#4e3765}
+body.home-page .home-portfolio .portfolio-bars i{background:#ded1ec}
+body.home-page .home-portfolio .portfolio-bars i b{
+ background:linear-gradient(90deg,#1f22b2 0%,#8a39df 55%,#c231ff 100%);
+}
+body.home-page .home-portfolio .portfolio-bars i b.neutral{background:#bcb0cb}
+body.home-page .home-portfolio .portfolio-result strong{color:#7625b7}
+body.home-page .home-portfolio .portfolio-caveat{
+ border-left-color:#c231ff;background:#f0e5fc;color:#4d3a5c;
+}
+body.home-page .home-portfolio .portfolio-card>a{color:#5c238e}
+body.home-page .home-portfolio .portfolio-card>a span{
+ border-color:#d7b9f2;background:#f8f1ff;color:#54217c;
+}
+body.home-page .home-portfolio .portfolio-card>a:hover span{
+ border-color:#c231ff;background:#c231ff;color:#210235;
+}
+body.home-page .home-portfolio .portfolio-footer{
+ border-color:rgba(226,205,255,.28);color:#e9def5;
+}
+body.home-page .home-portfolio .portfolio-footer a{color:#fff}
+body.home-page .home-portfolio .portfolio-footer a:hover{color:#5aaffe}
+@media(max-width:760px){
+ body.home-page .home-portfolio:after{
+  background:
+   radial-gradient(ellipse at 12% 8%,rgba(194,49,255,.32),transparent 34%),
+   linear-gradient(145deg,#210235 0%,#321052 45%,#1f22b2 100%);
+ }
+}
