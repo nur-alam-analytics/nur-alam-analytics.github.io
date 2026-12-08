@@ -1090,3 +1090,24 @@ main .button:focus-visible,main a.button:focus-visible{
 @media(prefers-reduced-motion:reduce){
  .decision-proof-track i,.model-bar i,.visual-track i,.track .fill,.bar-track i,.progress-fill,.viz-bar{transform:none!important;transition:none!important}
 }
+
+
+/* Subtle entrance for chart artwork and composed data visuals */
+@media(prefers-reduced-motion:no-preference){
+ body.visual-motion-ready .chart img,
+ body.visual-motion-ready .case-visual img,
+ body.visual-motion-ready .study-visual,
+ body.visual-motion-ready .diagnosis-visual,
+ body.visual-motion-ready .model-chart,
+ body.visual-motion-ready .opportunity-preview{
+  opacity:.55;transform:translateY(9px) scale(.985);
+  transition:opacity .72s cubic-bezier(.2,.72,.22,1),transform .72s cubic-bezier(.2,.72,.22,1);
+ }
+ body.visual-motion-ready .chart img.visual-motion-visible,
+ body.visual-motion-ready .case-visual img.visual-motion-visible,
+ body.visual-motion-ready .study-visual.visual-motion-visible,
+ body.visual-motion-ready .diagnosis-visual.visual-motion-visible,
+ body.visual-motion-ready .model-chart.visual-motion-visible,
+ body.visual-motion-ready .opportunity-preview.visual-motion-visible{opacity:1;transform:translateY(0) scale(1)}
+}
+@media(prefers-reduced-motion:reduce){.chart img,.case-visual img,.study-visual,.diagnosis-visual,.model-chart,.opportunity-preview{opacity:1!important;transform:none!important;transition:none!important}}
