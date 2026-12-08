@@ -44,3 +44,36 @@ document.addEventListener('DOMContentLoaded',()=>{
   }catch(_){}
  });
 });
+
+
+/* Lightweight, accessible scroll reveals for the shared preview site. */
+(()=>{
+ const initMotion=()=>{
+  const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce)return;
+  const targets=document.querySelectorAll(
+   'main>.hero .hero-copy,main>.hero .portrait-panel,main>.hero .hero-visual,'+
+   'main>section,main .section-head,main .grid>.card,main .grid>.study,'+
+   'main .grid>.tier,main .grid>.tool,main .case-card,main .feature,'+
+   'main .editorial-index-card,main .cta,footer .site-footer'
+  );
+  if(!targets.length||!('IntersectionObserver' in window))return;
+  targets.forEach((el,i)=>{
+   if(el.hasAttribute('data-reveal'))return;
+   el.setAttribute('data-reveal','');
+   if(el.matches('main .grid>*'))el.style.setProperty('--reveal-delay',(Math.min(i%4,3)*75)+'ms');
+  });
+  document.body.classList.add('motion-ready');
+  const observer=new IntersectionObserver((entries)=>{
+   entries.forEach(entry=>{
+    if(entry.isIntersecting){
+     entry.target.classList.add('is-visible');
+     observer.unobserve(entry.target);
+    }
+   });
+  },{threshold:.12,rootMargin:'0px 0px -45px 0px'});
+  targets.forEach(el=>observer.observe(el));
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initMotion,{once:true});
+ else initMotion();
+})();
