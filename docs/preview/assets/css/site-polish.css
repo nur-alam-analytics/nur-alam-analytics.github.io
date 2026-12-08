@@ -948,7 +948,7 @@ main .button:focus-visible,main a.button:focus-visible{
   .opportunity-preview.is-updating #finder-title,.opportunity-preview.is-updating #finder-copy,.opportunity-preview.is-updating .opportunity-proof,.opportunity-preview.is-updating .opportunity-method{animation:opportunity-refresh .38s cubic-bezier(.2,.7,.2,1) both}
   @keyframes opportunity-refresh{from{opacity:.35;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
   .model-explorer .model-result,.model-explorer .model-result *{transition:opacity .2s ease,transform .2s ease}
-  .model-explorer .model-result.is-updating{animation:opportunity-refresh .35s ease both}
+  .model-explorer-panel.is-updating{animation:opportunity-refresh .35s ease both}
   .signal-stage:hover{transform:translateY(-3px);box-shadow:0 20px 46px rgba(33,2,53,.1)}
 }
 @media(prefers-reduced-motion:reduce){
