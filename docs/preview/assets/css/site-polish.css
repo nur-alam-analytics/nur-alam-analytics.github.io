@@ -105,7 +105,7 @@ main .callout,main .note,main .disclaimer,main .limits{border-radius:10px}
 main .faq details{padding:20px 0}
 main .faq summary{line-height:1.5;padding-right:26px}
 main .field label,main label{font-weight:650}
-main .field input,main .field textarea,main .field select,main input,main textarea,main select{width:100%;padding:11px 13px;background:#fff;color:var(--ux-ink)}
+main .field input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),main .field textarea,main .field select,main input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),main textarea,main select{width:100%;padding:11px 13px;background:#fff;color:var(--ux-ink)}
 main .field textarea,main textarea{min-height:130px;resize:vertical}
 main .contact-form,main .calculator,main .tool{border-radius:14px}
 main .result{border-radius:12px;background:#f1f6ff;border:1px solid #d9e6f8}
