@@ -58,9 +58,36 @@ footer{background:#10264b;color:#d8e2f2;padding:28px 0}.foot{display:flex;justif
  .visual-line span:first-child{width:78px;flex-basis:78px}
  .study .metric-row{gap:14px}
 }
+
+/* Case-study index: larger, deliberate comparison visuals matching the homepage sample */
+.study-visual{min-height:150px;height:auto;padding:16px 18px;gap:11px;border-color:#e2e4f5;background:linear-gradient(135deg,#fafaff 0%,#f0f1fc 100%);border-radius:12px}
+.visual-line{gap:12px;font-size:10px;color:#59617e}
+.visual-line span:first-child{width:112px;flex:0 0 112px}
+.visual-track{height:32px!important;flex:1;background:#e9eaf7!important;border-radius:6px!important;border:1px solid rgba(98,88,232,.07)}
+.visual-track i{height:100%;border-radius:5px!important;background:linear-gradient(100deg,#4146c8 0%,#6258e8 58%,#9a72f2 100%)!important;box-shadow:0 3px 9px rgba(98,88,232,.13)}
+.visual-line b{font-size:11px;width:48px;color:#252b49}
+.visual-foot{margin-top:3px;font-size:9px;color:#6d7190}
+.visual-foot strong{color:#4146c8!important}
+.study-visual .visual-bars{height:76px;gap:9px}
+.study-visual .visual-bars i{border-radius:5px 5px 2px 2px!important}
+@media(prefers-reduced-motion:no-preference){
+ body.case-studies-index.chart-motion-ready .visual-track i{transition-duration:2.7s;transition-timing-function:cubic-bezier(.16,.72,.18,1)}
+ body.case-studies-index.chart-motion-ready .visual-line:nth-child(2) .visual-track i{transition-delay:260ms}
+ body.case-studies-index.chart-motion-ready .visual-bars i{transition-duration:1.65s;transition-timing-function:cubic-bezier(.16,.72,.18,1)}
+ body.case-studies-index.chart-motion-ready .visual-bars i:nth-child(2){transition-delay:150ms}
+ body.case-studies-index.chart-motion-ready .visual-bars i:nth-child(3){transition-delay:300ms}
+ body.case-studies-index.chart-motion-ready .visual-bars i:nth-child(4){transition-delay:450ms}
+ body.case-studies-index.chart-motion-ready .visual-bars i:nth-child(5){transition-delay:600ms}
+ body.case-studies-index.chart-motion-ready .visual-bars i:nth-child(6){transition-delay:750ms}
+ body.case-studies-index.chart-motion-ready .visual-bars i:nth-child(7){transition-delay:900ms}
+ body.case-studies-index.chart-motion-ready .visual-bars i:nth-child(8){transition-delay:1050ms}
+ body.case-studies-index.chart-motion-ready .visual-bars i:nth-child(9){transition-delay:1200ms}
+ body.case-studies-index.chart-motion-ready .visual-bars i:nth-child(10){transition-delay:1350ms}
+}
+@media(max-width:600px){.study-visual{min-height:146px;padding:13px 12px}.visual-line{gap:8px}.visual-line span:first-child{width:88px;flex-basis:88px}.visual-track{height:32px!important}.visual-foot{font-size:8px}}
 </style>
-<link rel="stylesheet" href="../assets/css/site-polish.css?v=20261208-sales-bars15"></head>
-<body><a class="skip-link" href="#top">Skip to content</a>
+<link rel="stylesheet" href="../assets/css/site-polish.css?v=20261208-study-visual32"></head>
+<body class="case-studies-index"><a class="skip-link" href="#top">Skip to content</a>
 <header><div class="wrap nav"><a class="brand" href="../">NUR A ALAM<span>.</span></a><button class="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainlinks">☰</button><nav class="links" id="mainlinks" aria-label="Main navigation"><a href="../">Home</a><a href="../work-with-me/">Work With Me</a><a href="./" aria-current="page">Case Studies</a><a href="../blog/">Blog</a><a href="../free-ecom-tools/">Free ecom tools</a><a href="../contact/">Contact</a><a href="https://www.linkedin.com/in/nur-a-alam-a5b293453/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></nav></div></header>
 <main id="top">
 <section class="wrap hero case-hero"><div><p class="eyebrow">SELECTED WORK / ANALYTICAL EVIDENCE</p><h1>Four business questions.<br><em>Evidence before opinion.</em></h1><p class="lead">Analysis built around the decisions behind customer value, retention, inventory and sales — not just model scores.</p><div class="hero-foot"><span>01 / CUSTOMER VALUE</span><span>02 / RETENTION</span><span>03 / DEMAND</span><span>04 / FORECASTING</span></div></div><aside class="portfolio-brief" aria-label="How each portfolio study is evaluated">
