@@ -156,7 +156,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 /* Reveal chart bars only when their own visual enters the viewport. */
 (()=>{
  const init=()=>{
-  const selector='.decision-proof-track i,.model-bar i,.visual-track i,.track .fill,.bar-track i,.progress-fill,.viz-bar,.viz-fill,.visual-bars i';
+  const selector='.decision-proof-track i,.model-bar i,.visual-track i,.track .fill,.bar-track i,.progress-fill,.viz-bar,.viz-fill,.visual-bars i,.portfolio-bars i b';
   const bars=[...document.querySelectorAll(selector)];
   if(!bars.length)return;
   const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -187,6 +187,25 @@ document.addEventListener('DOMContentLoaded',()=>{
   if(!('IntersectionObserver' in window)){visuals.forEach(el=>el.classList.add('visual-motion-visible'));return;}
   const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visual-motion-visible');observer.unobserve(entry.target);}}),{threshold:.12,rootMargin:'0px 0px -24px 0px'});
   visuals.forEach(el=>observer.observe(el));
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+
+
+/* Reveal the homepage investigation as a composed, one-time sequence. */
+(()=>{
+ const init=()=>{
+  const story=document.querySelector('.diagnostic-story');
+  if(!story)return;
+  const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce||!('IntersectionObserver' in window)){story.classList.add('is-in-view');return;}
+  document.body.classList.add('diagnostic-motion-ready');
+  const observer=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{
+    if(entry.isIntersecting){story.classList.add('is-in-view');observer.disconnect();}
+   });
+  },{threshold:.16,rootMargin:'0px 0px -35px 0px'});
+  observer.observe(story);
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
