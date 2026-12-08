@@ -894,9 +894,9 @@ main .button:focus-visible,main a.button:focus-visible{
 .signal-story.is-active .diagnosis-point{animation:signal-point .35s ease 1.9s forwards}
 .signal-story.is-active .signal-status{animation:status-pulse 1.6s ease-in-out infinite}
 .signal-story.is-active .decision-action{animation:action-arrive .45s ease both}
-.signal-story.is-active .decision-action:nth-child(2){animation-delay:.75s}
-.signal-story.is-active .decision-action:nth-child(3){animation-delay:.95s}
-.signal-story.is-active .decision-action:nth-child(4){animation-delay:1.15s}
+.signal-story.is-active .decision-action:nth-child(3){animation-delay:.75s}
+.signal-story.is-active .decision-action:nth-child(4){animation-delay:.95s}
+.signal-story.is-active .decision-action:nth-child(5){animation-delay:1.15s}
 @keyframes signal-pulse{0%{transform:translateX(-24px);opacity:0}25%{opacity:1}100%{transform:translateX(55px);opacity:0}}
 @keyframes draw-signal{to{stroke-dashoffset:0}}
 @keyframes signal-point{to{opacity:1}}
