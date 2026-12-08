@@ -1911,3 +1911,80 @@ body.home-page #evidence .case-card:not(.featured)>.case-kicker{min-height:22px}
  body.home-page #evidence .case-card.featured>.case-insight{margin-top:4px}
  body.home-page #evidence .case-card:not(.featured)>.case-visual{min-height:145px}
 }
+
+
+/* HERO → PROOF BRIDGE — separate credentials from portfolio-study evidence. */
+body.home-page .home-hero{
+ position:relative;z-index:1;padding-bottom:clamp(48px,5.5vw,68px);
+}
+body.home-page .home-hero:before{
+ bottom:-1px;
+ background:
+  radial-gradient(ellipse at 82% 48%,rgba(91,111,238,.12),transparent 32%),
+  radial-gradient(ellipse at 58% 5%,rgba(155,126,238,.075),transparent 28%),
+  linear-gradient(112deg,#fff 0%,#fbfcff 58%,#f3f5ff 100%);
+}
+body.home-page .proof-strip{
+ position:relative;z-index:2;
+ padding:clamp(30px,3.8vw,44px) 0 clamp(34px,4vw,48px);
+ background:linear-gradient(180deg,#f8f9fd 0%,#f5f6fb 100%);
+ border-top:1px solid #e6e9f2;border-bottom:1px solid #e8ebf3;
+}
+body.home-page .proof-strip:before{
+ content:"";position:absolute;top:0;left:0;right:0;height:2px;
+ background:linear-gradient(90deg,transparent 4%,#8d8be4 28%,#b7a7ee 72%,transparent 96%);
+ opacity:.65;
+}
+body.home-page .proof-strip-head{
+ display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.58fr);
+ gap:32px;align-items:end;margin-bottom:25px;
+}
+body.home-page .proof-strip-head .eyebrow{margin:0 0 7px;font-size:9px;letter-spacing:.15em}
+body.home-page .proof-strip-head h2{
+ max-width:570px;font-size:clamp(25px,2.8vw,35px);
+ line-height:1.08;letter-spacing:-.06em
+}
+body.home-page .proof-strip-head>p{
+ max-width:330px;margin:0 0 2px;padding-left:17px;
+ border-left:1px solid #d8dced;font-size:11px;line-height:1.7;color:#68738a
+}
+body.home-page .proof-metrics{
+ display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+ border-top:1px solid #dfe3ee;gap:0;
+}
+body.home-page .proof-metric{
+ min-width:0;padding:17px 19px 0 0;position:relative;
+}
+body.home-page .proof-metric+.proof-metric{
+ padding-left:20px;border-left:1px solid #e1e5ef
+}
+body.home-page .proof-metric small{
+ display:block;min-height:25px;margin-bottom:7px;
+ font:500 8px/1.5 "DM Mono",monospace;letter-spacing:.075em;color:#7b789b
+}
+body.home-page .proof-metric strong{
+ display:block;font-size:clamp(29px,3.2vw,41px);
+ line-height:1;letter-spacing:-.07em;font-weight:700;color:#5756ca
+}
+body.home-page .proof-metric span{
+ display:block;max-width:220px;margin-top:8px;
+ font-size:10px;line-height:1.6;color:#68738a
+}
+@media(max-width:900px){
+ body.home-page .proof-strip-head{grid-template-columns:1fr;gap:10px}
+ body.home-page .proof-strip-head>p{max-width:560px}
+}
+@media(max-width:700px){
+ body.home-page .home-hero{padding-bottom:30px}
+ body.home-page .proof-strip{padding:27px 0 30px}
+ body.home-page .proof-strip-head{margin-bottom:17px}
+ body.home-page .proof-strip-head h2{font-size:27px}
+ body.home-page .proof-strip-head>p{padding-left:12px;font-size:10px}
+ body.home-page .proof-metrics{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:17px}
+ body.home-page .proof-metric{padding:13px 12px 0 0}
+ body.home-page .proof-metric+.proof-metric{padding-left:12px}
+ body.home-page .proof-metric:nth-child(3){border-left:0;padding-left:0}
+ body.home-page .proof-metric small{font-size:7px;min-height:22px}
+ body.home-page .proof-metric strong{font-size:30px}
+ body.home-page .proof-metric span{font-size:9px}
+}
