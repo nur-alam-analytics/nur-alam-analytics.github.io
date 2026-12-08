@@ -164,7 +164,7 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 @media(prefers-reduced-motion:reduce){.monitor-live-dot,.scanner-sweep{animation:none!important}.scanner-sweep{opacity:.35}}
 
 </style>
-<link rel="stylesheet" href="assets/css/site-polish.css?v=20261208-commerce-motion1"><style>
+<link rel="stylesheet" href="assets/css/site-polish.css?v=20261208-interactive-portfolio1"><style>
 /* Homepage portfolio: compact proof, clear hierarchy, full-study depth one click away */
 .home-portfolio{padding-top:76px;padding-bottom:78px}
 .portfolio-heading{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:end;margin-bottom:27px}
@@ -266,12 +266,20 @@ body.home-page .home-hero .decision-proof-card{
 <figure class="portrait-panel">
 <img src="https://raw.githubusercontent.com/nur-alam-analytics/nur-alam-analytics.github.io/main/assets/nur-alam-professional-portrait-3507x4035-Photoroom.png" alt="Nur A Alam, ecommerce customer and commercial analytics consultant" fetchpriority="high" decoding="async" width="3507" height="4035">
 <figcaption><span>NUR A ALAM</span><span>CUSTOMER & COMMERCIAL ANALYTICS</span></figcaption>
-<div class="decision-proof-card portfolio-overview-card" role="group" aria-label="Four independent portfolio studies covering customer value, retention, demand planning and sales forecasting">
+<div class="decision-proof-card portfolio-overview-card" id="portfolio-selector" aria-label="Interactive selected portfolio studies">
 <div class="decision-proof-top"><span>PORTFOLIO / SELECTED WORK</span><span class="proof-status">04 STUDIES</span></div>
-<div class="decision-proof-number">04<span> / 04</span></div>
-<p class="decision-proof-caption">Commercial questions explored through four distinct analytical lenses.</p>
-<div class="portfolio-topic-list"><span><b>01</b> Customer value</span><span><b>02</b> Customer retention</span><span><b>03</b> Demand planning</span><span><b>04</b> Sales forecasting</span></div>
-<a href="case-studies/">Explore the studies <span>↗</span></a>
+<div class="portfolio-selector-head"><div class="decision-proof-number" id="portfolio-count" aria-live="polite">01<span> / 04</span></div><span class="portfolio-selector-hint">SELECT A LENS <span aria-hidden="true">↓</span></span></div>
+<div class="portfolio-topic-list" role="group" aria-label="Choose a portfolio study">
+<button type="button" class="portfolio-topic is-active" data-portfolio="value" aria-pressed="true"><b>01</b><span>Customer value</span><i aria-hidden="true">↗</i></button>
+<button type="button" class="portfolio-topic" data-portfolio="retention" aria-pressed="false"><b>02</b><span>Customer retention</span><i aria-hidden="true">↗</i></button>
+<button type="button" class="portfolio-topic" data-portfolio="demand" aria-pressed="false"><b>03</b><span>Demand planning</span><i aria-hidden="true">↗</i></button>
+<button type="button" class="portfolio-topic" data-portfolio="forecast" aria-pressed="false"><b>04</b><span>Sales forecasting</span><i aria-hidden="true">↗</i></button>
+</div>
+<div class="portfolio-selection" aria-live="polite" aria-atomic="true">
+<div class="portfolio-selection-copy"><span id="portfolio-study-name">CDNOW · CUSTOMER VALUE</span><strong id="portfolio-study-result">69.3%</strong><small id="portfolio-study-detail">Observed holdout revenue captured by the top-ranked 20% of customers.</small></div>
+<a id="portfolio-study-link" href="case-studies/cdnow/">Explore this study <span aria-hidden="true">↗</span></a>
+</div>
+<p class="portfolio-selector-note">Independent portfolio analyses · Not client engagements</p>
 </div>
 </figure>
 </section>
@@ -444,7 +452,7 @@ finderButtons.forEach(button=>button.addEventListener("click",()=>{
 }));
 
 </script>
-<script src="assets/js/site-polish.js?v=20261208-commerce-motion1" defer></script>
+<script src="assets/js/site-polish.js?v=20261208-interactive-portfolio1" defer></script>
 <script>
 /* Interactive commercial diagnosis walkthrough — illustrative, not live data. */
 (()=>{
