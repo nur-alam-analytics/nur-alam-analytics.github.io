@@ -33,10 +33,11 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(window.matchMedia('(min-width: 761px)').matches)close();
    });
   }
-  const path=location.pathname.replace(/index\\.html$/,'').replace(/\\/$/,'');
+  const cleanPath=value=>value.endsWith('/index.html')?value.slice(0,-10):(value.endsWith('/')?value.slice(0,-1):value);
+  const path=cleanPath(location.pathname);
   nav.querySelectorAll('a').forEach(link=>{
    try{
-    const target=new URL(link.href,location.href).pathname.replace(/index\\.html$/,'').replace(/\\/$/,'');
+    const target=cleanPath(new URL(link.href,location.href).pathname);
     const current=target===path||(path.includes('/case-studies/')&&target.endsWith('/case-studies'));
     if(current)link.setAttribute('aria-current','page');
     else if(link.getAttribute('aria-current')==='page')link.removeAttribute('aria-current');
