@@ -2871,3 +2871,97 @@ body.home-page .home-portfolio .portfolio-footer a:hover{color:#5aaffe}
    linear-gradient(145deg,#210235 0%,#321052 45%,#1f22b2 100%);
  }
 }
+
+
+
+/* Unified premium violet system across the preview site.
+   Violet is reserved for navigation, actions, data accents and focus states;
+   reading surfaces stay light and calm. */
+:root{
+ --brand-cosmos:#210235;
+ --brand-electric:#c231ff;
+ --brand-sapphire:#1f22b2;
+ --brand-sky:#5aaffe;
+ --brand-violet-ink:#472064;
+ --brand-violet-line:#e4d7f1;
+ --brand-violet-wash:#f7f2fc;
+}
+::selection{background:#ead5ff;color:#210235}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+ outline:3px solid rgba(194,49,255,.48);outline-offset:3px;
+}
+header{
+ border-bottom:1px solid #e9e0f2;
+ box-shadow:0 4px 20px rgba(33,2,53,.035);
+}
+header .brand span{color:var(--brand-electric)!important}
+header .navlinks a:not(.nav-cta){
+ color:#40344c;
+ text-decoration-color:transparent;
+ text-decoration-thickness:2px;
+ text-underline-offset:8px;
+ transition:color .18s ease,text-decoration-color .18s ease;
+}
+header .navlinks a:not(.nav-cta):hover,
+header .navlinks a:not(.nav-cta):focus-visible{
+ color:#7024a4;text-decoration-color:#c231ff;
+}
+header .navlinks .nav-cta{
+ color:#fff!important;
+ background:linear-gradient(112deg,#210235 0%,#43206f 48%,#1f22b2 100%);
+ border:1px solid rgba(194,49,255,.42);
+ box-shadow:0 7px 18px rgba(55,18,91,.16);
+ transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+header .navlinks .nav-cta:hover{
+ color:#fff!important;transform:translateY(-2px);
+ background:linear-gradient(112deg,#32104f 0%,#57258d 48%,#3438c9 100%);
+ box-shadow:0 11px 25px rgba(73,25,119,.25),0 0 0 3px rgba(194,49,255,.12);
+}
+header .menu{
+ color:#472064;border:1px solid #e4d7f1;background:#fbf8ff;
+}
+header .menu:hover{background:#f0e5fb;border-color:#c8a9e7}
+main .button,main .btn,main a.button,main .contact-btn{
+ border-color:transparent;
+}
+main .button:not(.secondary),main .btn:not(.secondary),main a.button:not(.secondary),main .contact-btn:not(.secondary){
+ color:#fff;
+ background:linear-gradient(112deg,#210235 0%,#492078 52%,#1f22b2 100%);
+ box-shadow:0 8px 22px rgba(57,19,91,.16);
+}
+main .button:not(.secondary):hover,main .btn:not(.secondary):hover,main a.button:not(.secondary):hover,main .contact-btn:not(.secondary):hover{
+ color:#fff;
+ background:linear-gradient(112deg,#32104f 0%,#60289b 52%,#3438c9 100%);
+ box-shadow:0 12px 28px rgba(57,19,91,.23),0 0 0 3px rgba(194,49,255,.1);
+}
+main .button.secondary,main .btn.secondary,main .contact-btn.secondary{
+ color:#55247b;background:#f7f2fc;border:1px solid #dfcdeb;
+}
+main .button.secondary:hover,main .btn.secondary:hover,main .contact-btn.secondary:hover{
+ color:#35114f;background:#eee2f8;border-color:#c8a9e7;
+}
+main a:not(.button):not(.btn):not(.quiet-link):not(.nav-cta){
+ text-decoration-color:rgba(126,67,164,.28);
+}
+main a:not(.button):not(.btn):not(.quiet-link):not(.nav-cta):hover{
+ color:#7024a4;text-decoration-color:#c231ff;
+}
+main .eyebrow:before{background:#a65bd0}
+main .metric strong,main .stat strong{color:#692da0}
+main .card,main .study,main .engagement,main .focus,main .deliverable,main .tool,main .feature,main .panel,main .hero-panel,main .hero-card,main .finder-result{
+ border-color:#e7deef;
+}
+main .card:hover,main .study:hover,main .engagement:hover,main .focus:hover,main .deliverable:hover{
+ border-color:#d1b8e7;
+ box-shadow:0 18px 38px rgba(49,19,76,.1);
+}
+footer{
+ background:linear-gradient(112deg,#210235 0%,#2e124d 48%,#1f22b2 100%);
+ border-top:3px solid #c231ff;
+}
+footer .foot-brand span{color:#cfa0ff!important}
+footer nav a:hover,footer a:hover{color:#cfa0ff}
+@media(prefers-reduced-motion:reduce){
+ header .navlinks .nav-cta,main .button,main .btn,main a.button,main .contact-btn{transition:none!important}
+}
