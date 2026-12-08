@@ -77,3 +77,26 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initMotion,{once:true});
  else initMotion();
 })();
+
+/* Interactive, evidence-led model comparison on the homepage. */
+(()=>{
+ const init=()=>{
+  const root=document.querySelector('.model-explorer');
+  if(!root)return;
+  const data={
+   xgboost:{name:'XGBoost',value:'69.3',delta:'+49.3 pp',copy:'The top-ranked 20% of customers accounted for 69.3% of observed revenue in the holdout period.'},
+   rf:{name:'Random Forest',value:'69.1',delta:'+49.1 pp',copy:'A near-identical result to XGBoost: the top-ranked fifth accounted for 69.1% of holdout revenue.'},
+   bgnbd:{name:'BG/NBD + Gamma-Gamma',value:'68.4',delta:'+48.4 pp',copy:'The probabilistic customer-value approach captured 68.4% of holdout revenue in its top-ranked fifth.'},
+   rfm:{name:'Naive RFM',value:'67.9',delta:'+47.9 pp',copy:'A simpler recency, frequency and monetary-value heuristic captured 67.9% of holdout revenue.'},
+   linear:{name:'Linear Regression',value:'65.4',delta:'+45.4 pp',copy:'The linear baseline still concentrated 65.4% of holdout revenue in the top-ranked fifth.'}
+  };
+  const buttons=root.querySelectorAll('.model-row');
+  const value=root.querySelector('#model-value'),name=root.querySelector('#model-name'),copy=root.querySelector('#model-copy'),delta=root.querySelector('#model-delta');
+  buttons.forEach(button=>button.addEventListener('click',()=>{
+   const item=data[button.dataset.model];if(!item)return;
+   buttons.forEach(row=>{const active=row===button;row.classList.toggle('is-selected',active);row.setAttribute('aria-pressed',String(active));});
+   value.innerHTML=item.value+'<span>%</span>';name.textContent=item.name;copy.textContent=item.copy;delta.textContent=item.delta;
+  }));
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
