@@ -3047,3 +3047,37 @@ body.home-page .home-hero>.portfolio-overview-card{
  body.home-page .home-hero .button,
  body.home-page .home-hero .quiet-link:after{transition:none!important}
 }
+
+
+/* Calm-motion pass: keep the homepage hero untouched; make the content below it immediate and still. */
+body.home-page main > :not(.home-hero),
+body.home-page main > :not(.home-hero) *,
+body:not(.home-page) main,
+body:not(.home-page) main *{
+ animation:none!important;
+ transition:none!important;
+ scroll-behavior:auto!important;
+}
+body.home-page .signal-story .signal-stage,
+body.home-page .signal-story .signal-diagnosis,
+body.home-page .signal-story .signal-decision,
+body.home-page .signal-story .signal-status,
+body.home-page .signal-story .diagnosis-line,
+body.home-page .signal-story .diagnosis-point,
+body.home-page .signal-story .decision-action{
+ opacity:1!important;
+ transform:none!important;
+ filter:none!important;
+}
+body.home-page .signal-story .signal-connector:before{
+ animation:none!important;
+}
+@media(prefers-reduced-motion:reduce){
+ body.home-page main > :not(.home-hero),
+ body.home-page main > :not(.home-hero) *,
+ body:not(.home-page) main,
+ body:not(.home-page) main *{
+  animation:none!important;
+  transition:none!important;
+ }
+}
