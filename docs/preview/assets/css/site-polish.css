@@ -491,3 +491,21 @@ footer .foot-bottom{font-size:12px!important}
  main p,main li,main dd{font-size:15px!important}
  footer nav a,footer a{font-size:13px!important}
 }
+
+/* Editorial page refinement + contrast correction for dark CTA surfaces */
+.insights-hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(270px,.75fr);align-items:center;gap:clamp(34px,6vw,82px)}
+.insights-intro h1{max-width:760px}
+.editorial-index-card{background:#10264b;color:#fff;padding:clamp(22px,3vw,30px);border-radius:14px;box-shadow:0 20px 46px rgba(16,38,75,.13)}
+.editorial-index-card .kicker{font:10px/1.5 "DM Mono",monospace;letter-spacing:.12em;color:#a9c9ff;margin-bottom:21px}
+.editorial-step{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;padding:14px 0;border-top:1px solid rgba(255,255,255,.16)}
+.editorial-step>span{font:11px/1.5 "DM Mono",monospace;color:#8db9ff;padding-top:2px}
+.editorial-step strong{display:block;color:#fff;font-size:18px;line-height:1.25}
+.editorial-step small{display:block;color:#c7d5e9;font-size:13px;line-height:1.5;margin-top:4px}
+.editorial-index-foot{border-top:1px solid rgba(255,255,255,.16);padding-top:14px;margin-top:8px;color:#b8c9e0;font-size:12px;line-height:1.55}
+.cta h2{color:#fff!important}
+.cta .eyebrow{color:#a9c9ff!important}
+.cta p{color:#d0dced!important}
+@media(max-width:760px){
+ .insights-hero .wrap{grid-template-columns:1fr;gap:28px}
+ .editorial-index-card{max-width:520px}
+}
