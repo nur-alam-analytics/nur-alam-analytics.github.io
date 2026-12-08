@@ -1111,3 +1111,77 @@ main .button:focus-visible,main a.button:focus-visible{
  body.visual-motion-ready .opportunity-preview.visual-motion-visible{opacity:1;transform:translateY(0) scale(1)}
 }
 @media(prefers-reduced-motion:reduce){.chart img,.case-visual img,.study-visual,.diagnosis-visual,.model-chart,.opportunity-preview{opacity:1!important;transform:none!important;transition:none!important}}
+
+
+/* Commerce performance chart system — consistent with the sales-plan benchmark.
+   Original implementation for this portfolio; no copied brand assets. */
+:root{
+ --chart-primary:#6258e8;
+ --chart-primary-deep:#4146c8;
+ --chart-secondary:#a7a9ed;
+ --chart-track:#e9eaf7;
+ --chart-ink:#252b49;
+}
+.decision-proof-track,.visual-track,.track,.bar-track,.model-bar,.progress-track{
+ background:var(--chart-track)!important;
+ border:1px solid rgba(98,88,232,.07);
+ border-radius:999px!important;
+ overflow:hidden;
+}
+.decision-proof-track i,
+.model-bar i,
+.visual-track i,
+.track .fill,
+.bar-track i,
+.progress-fill{
+ background:linear-gradient(90deg,var(--chart-primary-deep) 0%,#6258e8 58%,#9a72f2 100%)!important;
+ border-radius:999px!important;
+ box-shadow:0 1px 7px rgba(98,88,232,.16);
+}
+.visual-line:nth-child(2) .visual-track i,
+.decision-proof-row:nth-child(2) .decision-proof-track i,
+.bar-row:nth-child(2) .fill{
+ background:linear-gradient(90deg,#8992c9 0%,#b8bce5 100%)!important;
+ box-shadow:none;
+}
+.visual-line:nth-child(3) .visual-track i,
+.decision-proof-row:nth-child(3) .decision-proof-track i,
+.bar-row:nth-child(3) .fill{
+ background:linear-gradient(90deg,#766bdc 0%,#b09af0 100%)!important;
+}
+.visual-line:nth-child(4) .visual-track i,
+.decision-proof-row:nth-child(4) .decision-proof-track i,
+.bar-row:nth-child(4) .fill{
+ background:linear-gradient(90deg,#8a7be0 0%,#c0aaf5 100%)!important;
+}
+.visual-line b,.decision-proof-row b{color:var(--chart-ink)}
+.visual-foot strong{color:var(--chart-primary-deep)!important}
+.visual-bars{gap:8px}
+.visual-bars i{
+ background:linear-gradient(180deg,#9b82ef 0%,#6258e8 100%)!important;
+ border-radius:5px 5px 2px 2px!important;
+ box-shadow:0 3px 9px rgba(98,88,232,.12);
+}
+.visual-bars i:nth-child(3n+1){background:linear-gradient(180deg,#8175ed 0%,#4e50d2 100%)!important}
+.visual-bars i.accent{background:linear-gradient(180deg,#a78af2 0%,#7160df 100%)!important}
+.visual-bars i.muted{background:linear-gradient(180deg,#c8c9ed 0%,#9ea4d6 100%)!important}
+@media(prefers-reduced-motion:no-preference){
+ body.chart-motion-ready .visual-bars i{
+  transform:scaleY(0);transform-origin:center bottom;
+  transition:transform .92s cubic-bezier(.2,.72,.22,1);
+  will-change:transform;
+ }
+ body.chart-motion-ready .visual-bars i.bar-motion-visible{transform:scaleY(1)}
+ .visual-bars i:nth-child(2){transition-delay:55ms}
+ .visual-bars i:nth-child(3){transition-delay:110ms}
+ .visual-bars i:nth-child(4){transition-delay:165ms}
+ .visual-bars i:nth-child(5){transition-delay:220ms}
+ .visual-bars i:nth-child(6){transition-delay:275ms}
+ .visual-bars i:nth-child(7){transition-delay:330ms}
+ .visual-bars i:nth-child(8){transition-delay:385ms}
+ .visual-bars i:nth-child(9){transition-delay:440ms}
+ .visual-bars i:nth-child(10){transition-delay:495ms}
+}
+@media(prefers-reduced-motion:reduce){
+ .visual-bars i{transform:none!important;transition:none!important}
+}
