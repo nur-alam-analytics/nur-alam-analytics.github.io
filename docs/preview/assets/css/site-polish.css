@@ -269,3 +269,118 @@ footer .site-footer{width:min(var(--ux-page-max),calc(100% - 2 * var(--ux-page-g
   :root{--ux-page-gutter:18px}
   header .nav{gap:12px}
 }
+
+
+/* Benchmark art direction — December 2026
+   Editorial confidence, clear evidence, and a consistent solo-practice experience. */
+:root{
+  --ux-ink:#101d36;
+  --ux-navy:#10264b;
+  --ux-blue:#1769e0;
+  --ux-muted:#5c6a80;
+  --ux-line:#e2e8f0;
+  --ux-paper:#f5f8fc;
+  --ux-page-max:1160px;
+  --ux-page-gutter:30px;
+}
+html{scroll-padding-top:84px}
+body{font-family:"DM Sans",Arial,sans-serif;font-size:16px;line-height:1.68;color:var(--ux-ink);background:#fff}
+.wrap,footer .wrap{width:min(var(--ux-page-max),calc(100% - 2 * var(--ux-page-gutter)))!important;margin-inline:auto!important}
+header{background:rgba(255,255,255,.96);border-bottom:1px solid #e7ebf1}
+header .nav{height:72px!important;min-height:72px!important;padding-block:0!important;gap:24px}
+header .brand{font-size:15px!important;letter-spacing:.075em!important;font-weight:800!important}
+header .nav nav{gap:clamp(12px,1.45vw,21px)!important}
+header .nav nav a{font-family:"DM Sans",Arial,sans-serif;font-size:12px!important;font-weight:650!important;line-height:1.25;padding:10px 0}
+main{min-height:55vh}
+main .hero{
+  padding-top:clamp(54px,6vw,78px)!important;
+  padding-bottom:clamp(54px,6vw,78px)!important;
+  gap:clamp(34px,5vw,68px)!important;
+}
+main .hero h1{
+  font-family:"DM Sans",Arial,sans-serif!important;
+  font-size:clamp(44px,5.1vw,68px)!important;
+  line-height:1.035!important;
+  font-weight:700!important;
+  letter-spacing:-.062em!important;
+  max-width:760px;
+  text-wrap:balance;
+}
+main .hero h1 em{font-style:italic;font-weight:600!important;color:var(--ux-blue)}
+main .eyebrow,main .kicker{
+  font-family:"DM Mono",monospace!important;
+  font-size:10px!important;line-height:1.55;letter-spacing:.13em!important
+}
+main .hero-copy>p:not(.eyebrow),main .hero .lead{
+  max-width:60ch!important;font-size:16px!important;line-height:1.72!important;color:#58677d!important
+}
+main .hero-actions{gap:22px!important;margin-top:28px!important}
+main .button,main .btn,main a.button{
+  min-height:48px!important;padding:14px 21px!important;
+  font-family:"DM Sans",Arial,sans-serif!important;font-size:12px!important;
+  font-weight:700!important;letter-spacing:0!important;border-radius:999px!important
+}
+main .quiet-link{font-family:"DM Sans",Arial,sans-serif;font-size:12px!important}
+main .microproof{gap:12px 20px!important;margin-top:28px!important;padding-top:16px!important}
+main .microproof span{font-size:9px!important;line-height:1.6!important;color:#647187!important}
+main h2,main .section-head h2{
+  font-family:"DM Sans",Arial,sans-serif!important;
+  font-size:clamp(29px,3.4vw,43px)!important;
+  line-height:1.12!important;letter-spacing:-.047em!important;font-weight:650!important
+}
+main h3{font-family:"DM Sans",Arial,sans-serif!important;letter-spacing:-.03em}
+main p,main li{font-size:15px;line-height:1.72}
+main .section,main section.section{padding-top:clamp(66px,7vw,94px)!important;padding-bottom:clamp(66px,7vw,94px)!important}
+main .section-head{margin-bottom:clamp(26px,3.5vw,42px)}
+main .study,main .card,main .tier,main .tool,main .panel,main .engagement,main .focus,main .deliverable{
+  border-radius:14px!important;border-color:#e2e8f0!important;
+  box-shadow:0 8px 26px rgba(16,29,54,.045)
+}
+main .study:hover,main .card:hover,main .tier:hover,main .engagement:hover{
+  transform:translateY(-3px);box-shadow:0 16px 34px rgba(16,29,54,.085)
+}
+main input,main select,main textarea{font:14px "DM Sans",Arial,sans-serif}
+footer{margin-top:72px!important}
+footer .site-footer{padding-top:48px!important;padding-bottom:38px!important}
+footer nav a{font-size:13px!important;line-height:1.55}
+.decision-proof-card{
+  width:min(360px,84%)!important;
+  padding:22px 23px!important;
+  border-radius:13px!important;
+  box-shadow:0 22px 55px rgba(9,27,58,.24)!important;
+}
+.decision-proof-number{font-size:50px!important}
+.decision-proof-caption{font-size:12px!important;line-height:1.6!important}
+.decision-proof-row{font-size:9px!important}
+@media(max-width:1000px){
+  header .nav nav{gap:11px!important}
+  header .nav nav a{font-size:11px!important}
+  main .hero{gap:28px!important}
+  main .hero h1{font-size:clamp(42px,5.4vw,58px)!important}
+  .decision-proof-card{width:min(330px,86%)!important}
+}
+@media(max-width:760px){
+  :root{--ux-page-gutter:20px}
+  header .nav{height:auto!important;min-height:66px!important;padding-block:11px!important}
+  main .hero{grid-template-columns:1fr!important;gap:16px!important;padding-top:42px!important;padding-bottom:42px!important}
+  main .hero h1{font-size:clamp(40px,9.2vw,58px)!important;line-height:1.055!important;max-width:620px}
+  main .hero-copy>p:not(.eyebrow),main .hero .lead{font-size:15px!important}
+  main .hero-actions{gap:16px!important}
+  main .microproof{margin-top:23px!important}
+  main .section,main section.section{padding-top:58px!important;padding-bottom:58px!important}
+  main h2,main .section-head h2{font-size:clamp(28px,7vw,36px)!important}
+  main p,main li{font-size:14px}
+  .decision-proof-card{width:min(310px,88%)!important;left:0!important;bottom:12px!important}
+  footer{margin-top:54px!important}
+}
+@media(max-width:420px){
+  :root{--ux-page-gutter:18px}
+  main .hero h1{font-size:clamp(37px,9.5vw,46px)!important}
+  main .button,main .btn,main a.button{width:100%;justify-content:center}
+  main .hero-actions{align-items:stretch}
+  .decision-proof-card{padding:15px 16px!important;width:min(290px,88%)!important}
+  .decision-proof-number{font-size:42px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  main .study,main .card,main .tier,main .engagement{transition:none!important}
+}
