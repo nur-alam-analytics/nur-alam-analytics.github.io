@@ -2295,3 +2295,63 @@ body.home-page .home-hero>.portfolio-overview-card .portfolio-selection>a{
  body.home-page .home-hero>.portfolio-overview-card .portfolio-topic,
  body.home-page .home-hero>.portfolio-overview-card .portfolio-topic span{font-size:12px}
 }
+
+
+/* Case studies stripe: legibility-first type scale */
+body.home-page .home-hero>.portfolio-overview-card{
+ padding:22px 25px 20px;
+}
+body.home-page .home-hero>.portfolio-overview-card .decision-proof-top{
+ color:#fff;font-size:12px;letter-spacing:.13em;font-weight:800
+}
+body.home-page .home-hero>.portfolio-overview-card .proof-status{
+ color:#fff;background:rgba(255,255,255,.15);border-color:rgba(245,236,255,.65);
+ font-size:10px;font-weight:800;letter-spacing:.09em;padding:4px 8px
+}
+body.home-page .home-hero>.portfolio-overview-card .portfolio-selector-head{gap:10px}
+body.home-page .home-hero>.portfolio-overview-card .decision-proof-number{
+ color:#fff;font-size:44px;font-weight:800;letter-spacing:-.05em
+}
+body.home-page .home-hero>.portfolio-overview-card .decision-proof-number span{
+ color:#e5d6ff;font-size:18px;font-weight:650
+}
+body.home-page .home-hero>.portfolio-overview-card .portfolio-selector-hint{
+ color:#fff;font-size:11px;font-weight:800;letter-spacing:.1em
+}
+body.home-page .home-hero>.portfolio-overview-card .portfolio-topic{
+ min-height:64px;padding:10px 11px;gap:7px;
+ color:#fff;font-size:13px;font-weight:700;line-height:1.35
+}
+body.home-page .home-hero>.portfolio-overview-card .portfolio-topic b{
+ color:#e0caff;font-size:10px;font-weight:800
+}
+body.home-page .home-hero>.portfolio-overview-card .portfolio-topic span{
+ color:#fff;font-size:13px;font-weight:700;line-height:1.35
+}
+body.home-page .home-hero>.portfolio-overview-card .portfolio-topic i{color:#f1eaff;font-size:12px}
+body.home-page .home-hero>.portfolio-overview-card .portfolio-selection-copy>span{
+ color:#eadfff;font-size:10px;font-weight:800;letter-spacing:.1em;line-height:1.5
+}
+body.home-page .home-hero>.portfolio-overview-card .portfolio-selection-copy strong{
+ color:#fff;font-size:40px;font-weight:800;line-height:1.05
+}
+body.home-page .home-hero>.portfolio-overview-card .portfolio-selection-copy small{
+ display:block;max-width:300px;color:#fff;font-size:13px;line-height:1.55;font-weight:500
+}
+body.home-page .home-hero>.portfolio-overview-card .portfolio-selection>a{
+ color:#fff;font-size:12px;font-weight:800;text-decoration:underline;
+ text-decoration-color:rgba(235,219,255,.85);text-underline-offset:4px
+}
+@media(max-width:1050px){
+ body.home-page .home-hero>.portfolio-overview-card .portfolio-selection-copy small{max-width:560px}
+}
+@media(max-width:760px){
+ body.home-page .home-hero>.portfolio-overview-card{padding:19px 17px 17px}
+ body.home-page .home-hero>.portfolio-overview-card .decision-proof-top{font-size:11px}
+ body.home-page .home-hero>.portfolio-overview-card .portfolio-selector-hint{font-size:10px}
+ body.home-page .home-hero>.portfolio-overview-card .portfolio-topic{min-height:54px}
+ body.home-page .home-hero>.portfolio-overview-card .portfolio-topic,
+ body.home-page .home-hero>.portfolio-overview-card .portfolio-topic span{font-size:13px}
+ body.home-page .home-hero>.portfolio-overview-card .portfolio-selection-copy>span{font-size:10px}
+ body.home-page .home-hero>.portfolio-overview-card .portfolio-selection-copy small{font-size:13px}
+}
