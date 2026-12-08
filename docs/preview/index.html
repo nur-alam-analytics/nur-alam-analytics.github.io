@@ -164,7 +164,52 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 @media(prefers-reduced-motion:reduce){.monitor-live-dot,.scanner-sweep{animation:none!important}.scanner-sweep{opacity:.35}}
 
 </style>
-<link rel="stylesheet" href="assets/css/site-polish.css?v=20261208-nav-system3"></head>
+<link rel="stylesheet" href="assets/css/site-polish.css?v=20261208-nav-system3"><style>
+/* Homepage portfolio: compact proof, clear hierarchy, full-study depth one click away */
+.home-portfolio{padding-top:76px;padding-bottom:78px}
+.portfolio-heading{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:end;margin-bottom:27px}
+.portfolio-heading h2{font-size:clamp(32px,4vw,46px);line-height:1.08;letter-spacing:-.045em;margin:12px 0 0;max-width:640px}
+.portfolio-heading>div:last-child p{font-size:14px;line-height:1.7;color:var(--muted);margin:0 0 10px;max-width:470px}
+.portfolio-label{font:9px var(--mono);letter-spacing:.08em;color:#718096}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.portfolio-card{min-width:0;display:flex;flex-direction:column;padding:23px;border:1px solid var(--line);border-radius:11px;background:#fff}
+.portfolio-card-top{display:flex;justify-content:space-between;gap:12px;align-items:center;font:9px var(--mono);letter-spacing:.07em;color:var(--blue)}
+.portfolio-card-top span:last-child{color:#758195;text-align:right}
+.portfolio-image,.portfolio-visual{height:150px;margin:17px 0 3px;border:1px solid #e5eaf1;border-radius:7px;background:#f7f9fc;overflow:hidden}
+.portfolio-image{display:grid;place-items:center}
+.portfolio-image img{display:block;width:100%;height:100%;object-fit:contain}
+.portfolio-visual{padding:16px 17px;display:flex;flex-direction:column;justify-content:center}
+.portfolio-visual-head{display:flex;justify-content:space-between;gap:10px;font:8px var(--mono);letter-spacing:.07em;color:#64748b}
+.portfolio-bars{display:grid;gap:18px;margin-top:21px}
+.portfolio-bars>div{display:grid;grid-template-columns:105px minmax(0,1fr) 43px;gap:8px;align-items:center;font:9px var(--mono);color:#516078}
+.portfolio-bars>div strong{text-align:right;font-weight:500;color:var(--ink)}
+.portfolio-bars i{height:7px;display:block;border-radius:8px;background:#e2e8f0;overflow:hidden}
+.portfolio-bars i b{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,#1769e0,#7265df)}
+.portfolio-bars i b.neutral{background:#aebdd0}
+.portfolio-card h3{font-size:21px;line-height:1.22;letter-spacing:-.035em;margin:17px 0 7px;max-width:560px}
+.portfolio-summary{font-size:12px;line-height:1.65;color:var(--muted);margin:0 0 17px}
+.portfolio-result{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:13px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.portfolio-result strong{font:700 34px/1 var(--sans);letter-spacing:-.055em;color:var(--blue);white-space:nowrap}
+.portfolio-result span{font-size:11px;line-height:1.5;color:#526079}
+.portfolio-support{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px 0 3px}
+.portfolio-support>div+div{border-left:1px solid var(--line);padding-left:14px}
+.portfolio-support b{display:block;font-size:17px;line-height:1.2;letter-spacing:-.03em;color:var(--ink)}
+.portfolio-support span{display:block;font-size:10px;line-height:1.45;color:var(--muted);margin-top:4px}
+.portfolio-caveat{font-size:10px;line-height:1.55;color:#687587;margin:12px 0 14px}
+.portfolio-card>a{align-self:flex-start;margin-top:auto;padding-top:8px;color:var(--blue);font-size:11px;font-weight:700;text-decoration:none}
+.portfolio-card>a:hover,.portfolio-footer a:hover{color:#104fae}
+.portfolio-footer{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-top:19px;padding-top:17px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
+.portfolio-footer a{color:var(--blue);font-weight:700;text-decoration:none;white-space:nowrap}
+.portfolio-topic-list{display:grid;grid-template-columns:1fr 1fr;gap:9px 13px;padding-top:13px;border-top:1px solid rgba(255,255,255,.16)}
+.portfolio-topic-list span{font-size:10px;color:#e1e9f5}
+.portfolio-topic-list b{font:9px var(--mono);color:#8db7ff;margin-right:7px}
+.portfolio-overview-card .decision-proof-number{margin-top:13px}
+.portfolio-overview-card .decision-proof-number span{font-size:15px;color:#aebed5;vertical-align:baseline;letter-spacing:0}
+.portfolio-overview-card .decision-proof-caption{margin-bottom:13px}
+@media(max-width:760px){.portfolio-heading{grid-template-columns:1fr;gap:12px}.portfolio-grid{grid-template-columns:1fr}.portfolio-card{padding:19px}.portfolio-footer{align-items:flex-start;flex-direction:column;gap:8px}.home-portfolio{padding-top:54px;padding-bottom:58px}}
+@media(max-width:420px){.portfolio-bars>div{grid-template-columns:92px minmax(0,1fr) 39px;gap:6px}.portfolio-image,.portfolio-visual{height:135px}.portfolio-topic-list{gap:8px}}
+</style>
+</head>
 <body class="home-page"><a class="skip-link" href="#top">Skip to content</a>
 <div class="topline"></div>
 <header><div class="wrap nav"><a class="brand" href="./" aria-label="Nur A Alam home">NUR A ALAM<span>.</span></a><button class="menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation">☰</button><nav class="navlinks" id="site-navigation" aria-label="Main navigation"><a href="./work-with-me/">Work With Me</a><a href="./case-studies/">Case Studies</a><a href="./blog/">Insights</a><a href="./free-ecom-tools/">Free Tools</a><a href="./contact/">Contact</a><a class="nav-cta" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a fit review <span aria-hidden="true">↗</span></a></nav></div></header>
@@ -184,31 +229,17 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 <figure class="portrait-panel">
 <img src="https://raw.githubusercontent.com/nur-alam-analytics/nur-alam-analytics.github.io/main/assets/nur-alam-professional-portrait-3507x4035-Photoroom.png" alt="Nur A Alam, ecommerce customer and commercial analytics consultant" fetchpriority="high" decoding="async" width="3507" height="4035">
 <figcaption><span>NUR A ALAM</span><span>CUSTOMER & COMMERCIAL ANALYTICS</span></figcaption>
-<div class="decision-proof-card" role="group" aria-label="CDNOW portfolio study: top-ranked 20 percent of customers accounted for 69.3 percent of observed holdout revenue, compared with a 20 percent random-selection reference.">
-<div class="decision-proof-top"><span>PORTFOLIO INSIGHT / CDNOW</span><span class="proof-status">HOLDOUT</span></div>
-<div class="decision-proof-number">69.3<span>%</span></div>
-<p class="decision-proof-caption">of observed future revenue came from the top-ranked 20% of customers.</p>
-<div class="decision-proof-bars">
-<div class="decision-proof-row"><span>Ranked top 20%</span><div class="decision-proof-track"><i style="width:69.3%"></i></div><b>69.3%</b></div>
-<div class="decision-proof-row"><span>Random reference</span><div class="decision-proof-track"><i class="random" style="width:20%"></i></div><b>20.0%</b></div>
-</div>
-<div class="decision-proof-foot">OBSERVED REVENUE CONCENTRATION · NOT CAMPAIGN LIFT</div>
-<a href="case-studies/cdnow/">Explore the analysis <span>↗</span></a>
+<div class="decision-proof-card portfolio-overview-card" role="group" aria-label="Four independent portfolio studies covering customer value, retention, demand planning and sales forecasting">
+<div class="decision-proof-top"><span>PORTFOLIO / SELECTED WORK</span><span class="proof-status">04 STUDIES</span></div>
+<div class="decision-proof-number">04<span> / 04</span></div>
+<p class="decision-proof-caption">Commercial questions explored through four distinct analytical lenses.</p>
+<div class="portfolio-topic-list"><span><b>01</b> Customer value</span><span><b>02</b> Customer retention</span><span><b>03</b> Demand planning</span><span><b>04</b> Sales forecasting</span></div>
+<a href="case-studies/">Explore the studies <span>↗</span></a>
 </div>
 </figure>
 </section>
 
-<section class="proof-strip" aria-label="Selected portfolio evidence">
-<div class="wrap">
-<div class="proof-strip-head"><div><p class="eyebrow">SELECTED PORTFOLIO EVIDENCE</p><h2>Experience behind the work. Evidence within it.</h2></div><p>10+ years of commercial finance experience, alongside independent analytical studies.</p></div>
-<div class="proof-metrics">
-<div class="proof-metric"><small>PROFESSIONAL EXPERIENCE</small><strong>10+</strong><span>Years of commercial finance and analytical experience</span></div>
-<div class="proof-metric"><small>DEMAND PLANNING · SOURCE DATA</small><strong>541,909</strong><span>Source transactions analysed in the StockSense demand-planning project</span></div>
-<div class="proof-metric"><small>CUSTOMER VALUE · SOURCE DATA</small><strong>69,659</strong><span>Historical transactions in the CDNOW customer-value benchmark</span></div>
-<div class="proof-metric"><small>RETENTION · HOLDOUT RESULT</small><strong>4.55×</strong><span>Churn-ranking lift in the Zephyr holdout's top-decile review scenario</span></div>
-</div>
-</div>
-</section>
+
 
 <section class="tool-band" aria-label="Tools and technologies">
 <div class="wrap">
@@ -230,70 +261,60 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 </div>
 </section>
 
-<section class="section wrap" id="evidence">
-<div class="section-head"><div><p class="eyebrow">SELECTED CASE STUDIES</p></div><div><h2>Four commercial questions. Four analytical approaches.</h2><p>Four independent studies using public, historical or fictionalised data—not paid client engagements.</p></div></div>
-
-<div class="case-grid">
-<article class="case-card featured" id="case-stocksense">
-<div class="case-kicker"><span>01 / DEMAND PLANNING</span><span>STOCKSENSE · UCI DATA</span></div>
-<div class="case-visual"><img src="https://raw.githubusercontent.com/nur-alam-analytics/stocksense/main/assets/forecast_vs_actual.png" alt="StockSense forecast versus actual demand chart" loading="lazy" decoding="async"></div>
-<figure class="case-visual-secondary"><img src="https://raw.githubusercontent.com/nur-alam-analytics/stocksense/main/assets/business_impact.png" alt="StockSense backtest comparison of estimated stockout losses and excess inventory value" loading="lazy" decoding="async"><figcaption>BACKTEST SCENARIO · ESTIMATED VALUE PROXIES, NOT REALISED SAVINGS</figcaption></figure>
+<section class="section wrap home-portfolio" id="evidence">
+<div class="portfolio-heading">
+<div><p class="eyebrow">SELECTED PORTFOLIO WORK</p><h2>Commercial questions, tested with data.</h2></div>
+<div><p>Four independent studies across customer value, retention, inventory and sales forecasting.</p><span class="portfolio-label">PORTFOLIO ANALYSES · NOT CLIENT ENGAGEMENTS</span></div>
+</div>
+<div class="portfolio-grid">
+<article class="portfolio-card" id="case-stocksense">
+<div class="portfolio-card-top"><span>01 / DEMAND PLANNING</span><span>STOCKSENSE · UCI DATA</span></div>
+<div class="portfolio-image"><img src="https://raw.githubusercontent.com/nur-alam-analytics/stocksense/main/assets/forecast_vs_actual.png" alt="StockSense forecast compared with actual demand across tested products" loading="lazy" decoding="async"></div>
 <h3>Can better forecasts reduce stockouts without hiding the inventory trade-off?</h3>
-<p>Forecasted demand and tested reorder recommendations across 10 products against a simple historical baseline.</p>
-<div class="case-metrics">
-<div class="case-metric"><strong>−38.5%</strong><span>Estimated lost sales from stockouts</span></div>
-<div class="case-metric"><strong>−9.9%</strong><span>Mean SKU-level WAPE versus baseline</span></div>
-<div class="case-metric"><strong>9/10</strong><span>SKUs with improved forecast error</span></div>
-<div class="case-metric"><strong>+18.6%</strong><span>Excess-stock value proxy in the scenario</span></div>
-</div>
-<p class="case-note">Uses 541,909 historical source transactions. The inventory values are selling-price proxies, not verified savings, profit or acquisition cost. One low-volume SKU performed worse.</p>
-<a class="quiet-link" href="case-studies/stocksense/">Explore StockSense case study ↗</a> <a class="quiet-link" href="https://github.com/nur-alam-analytics/stocksense" target="_blank" rel="noopener noreferrer">View project code ↗</a>
-<div class="case-insight"><span>COMMERCIAL INTERPRETATION</span><strong>Fewer stockouts are not automatically better inventory economics.</strong><p>The result is a service-versus-stock trade-off. A retailer should compare lost contribution margin and replenishment cost—not selling-price proxies alone—before changing reorder policy.</p></div>
+<p class="portfolio-summary">A SKU-level forecast and reorder simulation tested against a simple historical baseline.</p>
+<div class="portfolio-result"><strong>−38.5%</strong><span>Estimated stockout lost-sales value versus baseline</span></div>
+<div class="portfolio-support"><div><b>−9.9%</b><span>Mean SKU-level WAPE</span></div><div><b>+18.6%</b><span>Excess-stock value proxy</span></div></div>
+<p class="portfolio-caveat">Selling-price proxies, not realised savings or profit. One low-volume SKU performed worse.</p>
+<a href="case-studies/stocksense/">Read the StockSense study <span aria-hidden="true">↗</span></a>
 </article>
-<article class="case-card" id="case-cdnow">
-<div class="case-kicker"><span>02 / CUSTOMER VALUE</span><span>CDNOW · HISTORICAL DATA</span></div>
-<div class="case-visual" role="img" aria-label="Holdout revenue concentration: top-ranked 20 percent of customers captured 69.3 percent of revenue, compared with a 20 percent random-selection reference"><div class="viz-inner"><div class="viz-meta"><span>HOLDOUT REVENUE CONCENTRATION</span><span>TOP 20% RANKED</span></div><div class="viz-big">69.3%</div><div class="viz-sub">of holdout revenue captured by the top-ranked customer quintile</div><div class="viz-bars"><div class="viz-bar-row"><span>Ranked top 20%</span><div class="viz-track"><div class="viz-fill" style="width:69.3%"></div></div><b>69.3%</b></div><div class="viz-bar-row"><span>Random 20% ref.</span><div class="viz-track"><div class="viz-fill muted" style="width:20%"></div></div><b>20.0%</b></div></div><div class="viz-foot">OBSERVED HOLDOUT SHARE · NOT INCREMENTAL CAMPAIGN LIFT</div></div></div>
+<article class="portfolio-card" id="case-cdnow">
+<div class="portfolio-card-top"><span>02 / CUSTOMER VALUE</span><span>CDNOW · HISTORICAL DATA</span></div>
+<div class="portfolio-visual" role="img" aria-label="The top-ranked 20 percent of customers accounted for 69.3 percent of observed holdout revenue, compared with a 20 percent random-selection reference">
+<div class="portfolio-visual-head"><span>HOLDOUT REVENUE CONCENTRATION</span><span>39-WEEK HOLDOUT</span></div>
+<div class="portfolio-bars"><div><span>Ranked top 20%</span><i><b style="width:69.3%"></b></i><strong>69.3%</strong></div><div><span>Random reference</span><i><b class="neutral" style="width:20%"></b></i><strong>20.0%</strong></div></div>
+</div>
 <h3>Which customers are most likely to drive future revenue?</h3>
-<p>Compared RFM, probabilistic and machine-learning models across 23,570 customers, using a 39-week holdout.</p>
-<div class="case-metrics">
-<div class="case-metric"><strong>69.3%</strong><span>Holdout revenue captured by the top-ranked 20%</span></div>
-<div class="case-metric"><strong>3.5×</strong><span>Revenue share versus a 20% random-selection reference</span></div>
-</div>
-<p class="case-note">Based on 69,659 historical transactions. This is observed revenue concentration, not incremental campaign revenue or marketing ROI. Model differences were modest.</p>
-<a class="quiet-link" href="https://github.com/nur-alam-analytics/Customer-Lifetime-Value-prediction-Marketing-ROI" target="_blank" rel="noopener noreferrer">Explore customer-value benchmark ↗</a>
-<div class="case-insight"><span>COMMERCIAL INTERPRETATION</span><strong>Simple targeting captured most of the observed advantage.</strong><p>The strongest model only modestly outperformed the heuristic. The practical lesson is to establish disciplined customer ranking first, then prove incremental value with a controlled campaign.</p></div>
+<p class="portfolio-summary">Compared RFM, probabilistic and machine-learning approaches across 23,570 customers.</p>
+<div class="portfolio-result"><strong>69.3%</strong><span>Observed holdout revenue from the top-ranked 20% of customers</span></div>
+<div class="portfolio-support"><div><b>23,570</b><span>Customers assessed</span></div><div><b>3.5×</b><span>Versus random share</span></div></div>
+<p class="portfolio-caveat">Revenue concentration is not incremental campaign revenue or marketing ROI. Model differences were modest.</p>
+<a href="case-studies/cdnow/">Read the CDNOW study <span aria-hidden="true">↗</span></a>
 </article>
-<article class="case-card" id="case-zephyr">
-<div class="case-kicker"><span>03 / CUSTOMER RETENTION</span><span>ZEPHYR RETAIL · PORTFOLIO SCENARIO</span></div>
-<div class="case-visual" role="img" aria-label="Churn ranking holdout: top-scored 10 percent captured 45.5 percent of churn labels compared with 10 percent prevalence baseline"><div class="viz-inner"><div class="viz-meta"><span>HOLDOUT RANKING QUALITY</span><span>TOP SCORE DECILE</span></div><div class="viz-big">4.55×</div><div class="viz-sub">churn concentration versus the holdout prevalence baseline</div><div class="viz-bars"><div class="viz-bar-row"><span>Top score 10%</span><div class="viz-track"><div class="viz-fill" style="width:45.5%"></div></div><b>45.5%</b></div><div class="viz-bar-row"><span>Baseline 10%</span><div class="viz-track"><div class="viz-fill muted" style="width:10%"></div></div><b>10.0%</b></div></div><div class="viz-foot">45.5% OF CHURN LABELS IN TOP 10% OF SCORES</div></div></div>
-<h3>Can churn scores help a small team focus its retention reviews?</h3>
-<p>Compared Logistic Regression and Random Forest to rank customers by churn risk on a holdout sample.</p>
-<div class="case-metrics">
-<div class="case-metric"><strong>0.784</strong><span>Holdout ROC-AUC</span></div>
-<div class="case-metric"><strong>45.5%</strong><span>Holdout churn labels captured in the top 10% of scores</span></div>
-<div class="case-metric"><strong>4.55×</strong><span>Lift over holdout churn prevalence</span></div>
-<div class="case-metric"><strong>5,015</strong><span>Raw customer records assessed</span></div>
+<article class="portfolio-card" id="case-zephyr">
+<div class="portfolio-card-top"><span>03 / CUSTOMER RETENTION</span><span>ZEPHYR RETAIL · SCENARIO</span></div>
+<div class="portfolio-visual" role="img" aria-label="45.5 percent of holdout churn labels appeared in the top 10 percent of customer risk scores">
+<div class="portfolio-visual-head"><span>CHURN LABELS IN TOP SCORE DECILE</span><span>HOLDOUT</span></div>
+<div class="portfolio-bars"><div><span>Top 10% of scores</span><i><b style="width:45.5%"></b></i><strong>45.5%</strong></div><div><span>All other scores</span><i><b class="neutral" style="width:54.5%"></b></i><strong>54.5%</strong></div></div>
 </div>
-<p class="case-note">Zephyr is a fictional scenario; dataset provenance is undocumented. No event dates or prediction horizon are available, so results do not establish advance warning or production readiness.</p>
-<a class="quiet-link" href="https://github.com/nur-alam-analytics/Zephyr_Retail_Churn_CLV_Analysis" target="_blank" rel="noopener noreferrer">Explore churn analysis ↗</a>
-<div class="case-insight"><span>COMMERCIAL INTERPRETATION</span><strong>A ranked review queue can focus limited retention capacity.</strong><p>The top-scored 10% contained 45.5% of holdout churn labels. This supports prioritising investigation in the dataset—not automated outreach or a claim of churn prevention.</p></div>
+<h3>Can a review team focus on higher-risk customers?</h3>
+<p class="portfolio-summary">Tested whether churn scores concentrated holdout churn labels near the top of a review queue.</p>
+<div class="portfolio-result"><strong>45.5%</strong><span>Holdout churn labels found in the top 10% of risk scores</span></div>
+<div class="portfolio-support"><div><b>0.784</b><span>Holdout ROC-AUC</span></div><div><b>4.55×</b><span>Lift over prevalence</span></div></div>
+<p class="portfolio-caveat">Fictionalised scenario; dataset provenance and event horizon are undocumented. Not evidence of churn prevention.</p>
+<a href="case-studies/zephyr/">Read the Zephyr study <span aria-hidden="true">↗</span></a>
 </article>
-<article class="case-card" id="case-rossmann">
-<div class="case-kicker"><span>04 / SALES FORECASTING</span><span>ROSSMANN · PUBLIC DATA</span></div>
-<div class="case-visual"><img src="https://raw.githubusercontent.com/nur-alam-analytics/sales-forecasting-rossmann/main/outputs/model_comparison.png" alt="Rossmann sales forecasting model comparison chart" loading="lazy" decoding="async"></div>
+<article class="portfolio-card" id="case-rossmann">
+<div class="portfolio-card-top"><span>04 / SALES FORECASTING</span><span>ROSSMANN · PUBLIC DATA</span></div>
+<div class="portfolio-image"><img src="https://raw.githubusercontent.com/nur-alam-analytics/sales-forecasting-rossmann/main/outputs/model_comparison.png" alt="Rossmann sales forecasting model comparison" loading="lazy" decoding="async"></div>
 <h3>How accurately can daily store sales be forecast?</h3>
-<p>Compared three forecasting models in a rolling daily evaluation and examined the operational drivers behind their predictions.</p>
-<div class="case-metrics">
-<div class="case-metric"><strong>13.2%</strong><span>XGBoost RMSPE on the evaluation sample</span></div>
-<div class="case-metric"><strong>~40%</strong><span>Lower RMSPE than the linear baseline</span></div>
-<div class="case-metric"><strong>100</strong><span>Stores sampled from the 1,115-store dataset</span></div>
-<div class="case-metric"><strong>42 days</strong><span>Rolling daily holdout evaluation window</span></div>
-</div>
-<p class="case-note">This is a rolling daily evaluation using newly observed sales as later lag inputs—not a single 42-day-ahead forecast. The observed promotion difference is not a causal lift estimate.</p>
-<a class="quiet-link" href="https://github.com/nur-alam-analytics/sales-forecasting-rossmann" target="_blank" rel="noopener noreferrer">Explore retail forecasting project ↗</a>
-<div class="case-insight"><span>COMMERCIAL INTERPRETATION</span><strong>Forecast refresh frequency matters as much as model choice.</strong><p>The rolling evaluation uses newly observed sales as later lag inputs. It supports daily forecast refreshes, not a fixed six-week forecast made once at the start.</p></div>
+<p class="portfolio-summary">Compared three models using a rolling daily evaluation across a 100-store sample.</p>
+<div class="portfolio-result"><strong>13.2%</strong><span>XGBoost RMSPE on the evaluation sample</span></div>
+<div class="portfolio-support"><div><b>~40%</b><span>Lower RMSPE than linear baseline</span></div><div><b>42 days</b><span>Rolling evaluation window</span></div></div>
+<p class="portfolio-caveat">Later predictions use newly observed sales. This is not one fixed 42-day-ahead forecast.</p>
+<a href="case-studies/rossmann/">Read the Rossmann study <span aria-hidden="true">↗</span></a>
 </article>
 </div>
+<div class="portfolio-footer"><span>Every result includes its assumptions, evaluation context and limitations.</span><a href="case-studies/">Explore all four case studies <span aria-hidden="true">↗</span></a></div>
 </section>
 
 <section class="diagnostic-story" aria-labelledby="diagnostic-story-title">
