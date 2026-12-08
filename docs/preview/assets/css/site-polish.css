@@ -67,3 +67,64 @@ img{max-width:100%}
 main[id],#main-content{scroll-margin-top:100px}
 @media(max-width:760px){header .nav nav{max-height:calc(100svh - 76px);overflow-y:auto;overscroll-behavior:contain}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Final art direction: calm editorial hierarchy, purposeful contrast, consistent rhythm */
+:root{--ux-ink:#101d36;--ux-navy:#10264b;--ux-blue:#1769e0;--ux-muted:#5d6b80;--ux-line:#e1e7ef;--ux-paper:#f5f8fc;--ux-radius:14px}
+body{font-feature-settings:"ss01" on;line-height:1.65}
+.wrap{width:min(1160px,calc(100% - 56px))}
+main{overflow:clip}
+main .hero{isolation:isolate}
+main .hero:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 88% 20%,rgba(23,105,224,.055),transparent 36%),linear-gradient(180deg,#fbfcfe 0%,#fff 88%)}
+main .hero h1{max-width:850px}
+main .hero .lead,main .hero p.lead{font-size:clamp(15px,1.45vw,18px);line-height:1.8;color:#52627a}
+main .eyebrow{display:inline-flex;align-items:center;gap:9px}
+main .eyebrow:before{content:"";display:inline-block;width:19px;height:1px;background:currentColor;opacity:.7}
+main .section{padding-top:clamp(68px,8vw,104px);padding-bottom:clamp(68px,8vw,104px)}
+main .section-head{margin-bottom:clamp(28px,4vw,46px)}
+main .section-head h2{max-width:760px}
+main .section-head p,main .section-intro{max-width:620px}
+main .soft,main .section.soft{background:linear-gradient(180deg,#f5f8fc 0%,#f1f5fa 100%)}
+main .card,main .study,main .engagement,main .focus,main .deliverable,main .tool,main .feature,main .panel,main .hero-panel,main .hero-card,main .finder-result{border:1px solid #e2e8f0;border-radius:14px;box-shadow:0 8px 28px rgba(16,29,54,.045)}
+main .card,main .study,main .engagement,main .focus,main .deliverable{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+main .card:hover,main .study:hover,main .engagement:hover,main .focus:hover,main .deliverable:hover{transform:translateY(-3px);border-color:#c8d8ee;box-shadow:0 18px 38px rgba(16,29,54,.09)}
+main .button,main .btn,main a.button{min-height:48px;padding:14px 21px;letter-spacing:.005em}
+main .button:hover,main .btn:hover,main a.button:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(23,105,224,.18)}
+main a:not(.button):not(.btn):not(.quiet-link){text-underline-offset:3px}
+main .hero-actions,main .actions{row-gap:12px}
+main .hero-panel,main .hero-card{background:rgba(255,255,255,.92);backdrop-filter:blur(10px)}
+main .metric strong,main .metric-row strong,main .case-metric strong,main .proof-metric strong,main .stat strong{font-variant-numeric:tabular-nums;letter-spacing:-.055em}
+main .case-grid{gap:20px}
+main .case-card{border-radius:14px;padding:clamp(22px,2.6vw,30px)}
+main .case-card h3{max-width:520px}
+main .case-visual{border-radius:10px;background:linear-gradient(135deg,#f6f9fd,#edf3fb)}
+main .study{padding:clamp(22px,2.8vw,30px);background:#fff}
+main .study .actions a,main .case-card .quiet-link{font-weight:700}
+main .chart,main .panel,main .proof-card{border-radius:12px}
+main .callout,main .note,main .disclaimer,main .limits{border-radius:10px}
+main .faq details{padding:20px 0}
+main .faq summary{line-height:1.5;padding-right:26px}
+main .field label,main label{font-weight:650}
+main .field input,main .field textarea,main .field select,main input,main textarea,main select{width:100%;padding:11px 13px;background:#fff;color:var(--ux-ink)}
+main .field textarea,main textarea{min-height:130px;resize:vertical}
+main .contact-form,main .calculator,main .tool{border-radius:14px}
+main .result{border-radius:12px;background:#f1f6ff;border:1px solid #d9e6f8}
+header .nav{min-height:76px}
+header .nav nav a{font-size:12px}
+header .nav nav a[aria-current=page]{font-weight:800}
+footer{margin-top:0!important;border-top:4px solid var(--ux-blue);background:linear-gradient(135deg,#10264b 0%,#0c1c37 100%)}
+footer .site-footer{padding-top:54px;padding-bottom:45px}
+footer .foot-brand{letter-spacing:.06em}
+footer .foot-bottom{font-variant-numeric:tabular-nums}
+.skip-link{border-radius:8px}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 36px)}
+ main .section{padding-top:64px;padding-bottom:64px}
+ main .hero h1{font-size:clamp(39px,10vw,54px)}
+ main .hero .lead,main .hero p.lead{font-size:15px}
+ main .case-card,main .study{padding:21px}
+ header .nav{min-height:68px}
+ footer .site-footer{padding-top:38px;padding-bottom:32px}
+}
+@media(hover:none){main .card:hover,main .study:hover,main .engagement:hover,main .focus:hover,main .deliverable:hover{transform:none;box-shadow:0 8px 28px rgba(16,29,54,.045)}}
+@media(prefers-reduced-motion:reduce){main .card,main .study,main .engagement,main .focus,main .deliverable{transition:none}}
