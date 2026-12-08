@@ -118,3 +118,38 @@ document.addEventListener('DOMContentLoaded',()=>{
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+/* Small, performance-conscious motion details shared across pages. */
+(()=>{
+ const init=()=>{
+  const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce)return;
+  let queued=false;
+  const update=()=>{
+   const root=document.documentElement;
+   const max=root.scrollHeight-window.innerHeight;
+   root.style.setProperty('--page-progress',max>0?String(Math.min(1,Math.max(0,window.scrollY/max))):'0');
+   queued=false;
+  };
+  window.addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(update)}},{passive:true});
+  update();
+  const opportunity=document.querySelector('.opportunity-preview');
+  if(opportunity){
+   const controls=document.querySelectorAll('.finder-option');
+   controls.forEach(control=>control.addEventListener('click',()=>{
+    opportunity.classList.remove('is-updating');
+    void opportunity.offsetWidth;
+    opportunity.classList.add('is-updating');
+   }));
+  }
+  const model=document.querySelector('.model-explorer');
+  if(model){
+   const panel=model.querySelector('.model-explorer-panel');
+   model.querySelectorAll('.model-row').forEach(control=>control.addEventListener('click',()=>{
+    if(!panel)return;
+    panel.classList.remove('is-updating');void panel.offsetWidth;panel.classList.add('is-updating');
+   }));
+  }
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
