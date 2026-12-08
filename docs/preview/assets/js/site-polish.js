@@ -243,3 +243,26 @@ document.addEventListener('DOMContentLoaded',()=>{
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+
+/* Stagger the four homepage case studies into view, without delaying content. */
+(()=>{
+ const init=()=>{
+  const section=document.querySelector('#evidence.home-portfolio');if(!section)return;
+  const targets=[section.querySelector('.portfolio-heading'),...section.querySelectorAll('.portfolio-card'),section.querySelector('.portfolio-footer')].filter(Boolean);
+  const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce||!('IntersectionObserver' in window)){targets.forEach(el=>el.classList.add('portfolio-visible'));return;}
+  targets.forEach((el,index)=>{
+   el.setAttribute('data-portfolio-reveal','');
+   if(el.classList.contains('portfolio-card'))el.style.setProperty('--portfolio-delay',(index*105)+'ms');
+  });
+  document.body.classList.add('motion-ready');
+  const observer=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('portfolio-visible');observer.unobserve(entry.target);}
+   });
+  },{threshold:.14,rootMargin:'0px 0px -38px 0px'});
+  targets.forEach(el=>observer.observe(el));
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
