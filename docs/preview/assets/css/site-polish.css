@@ -1185,3 +1185,8 @@ main .button:focus-visible,main a.button:focus-visible{
 @media(prefers-reduced-motion:reduce){
  .visual-bars i{transform:none!important;transition:none!important}
 }
+
+/* Homepage KPI comparison bars use the same benchmark palette and timing. */
+.viz-track{height:9px!important;background:var(--chart-track)!important;border-radius:999px!important;border:1px solid rgba(98,88,232,.07);overflow:hidden}
+.viz-fill{height:100%;background:linear-gradient(90deg,var(--chart-primary-deep),#6258e8 58%,#9a72f2)!important;border-radius:999px!important;box-shadow:0 1px 7px rgba(98,88,232,.16)}
+.viz-fill.muted{background:linear-gradient(90deg,#8992c9,#b8bce5)!important;box-shadow:none}
