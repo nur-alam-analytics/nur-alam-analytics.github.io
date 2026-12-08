@@ -153,3 +153,26 @@ document.addEventListener('DOMContentLoaded',()=>{
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+
+/* Reveal chart bars only when their own visual enters the viewport. */
+(()=>{
+ const init=()=>{
+  const selector='.decision-proof-track i,.model-bar i,.visual-track i,.track .fill,.bar-track i,.progress-fill,.viz-bar';
+  const bars=[...document.querySelectorAll(selector)];
+  if(!bars.length)return;
+  const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce){bars.forEach(bar=>bar.classList.add('bar-motion-visible'));return;}
+  document.body.classList.add('chart-motion-ready');
+  if(!('IntersectionObserver' in window)){bars.forEach(bar=>bar.classList.add('bar-motion-visible'));return;}
+  const groups=new Map();
+  bars.forEach(bar=>{const track=bar.parentElement||bar;if(!groups.has(track))groups.set(track,[]);groups.get(track).push(bar)});
+  const observer=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{
+    if(entry.isIntersecting){(groups.get(entry.target)||[]).forEach(bar=>bar.classList.add('bar-motion-visible'));observer.unobserve(entry.target);}
+   });
+  },{threshold:.18,rootMargin:'0px 0px -28px 0px'});
+  groups.forEach((items,track)=>observer.observe(track));
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
