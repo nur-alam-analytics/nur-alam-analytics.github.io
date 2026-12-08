@@ -100,3 +100,21 @@ document.addEventListener('DOMContentLoaded',()=>{
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+/* Trigger the homepage signal-flow animation once, when it enters view. */
+(()=> {
+ const init=()=>{
+  const story=document.querySelector('.signal-story');
+  if(!story)return;
+  const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduced||!('IntersectionObserver' in window)){story.classList.add('is-active');return;}
+  const observer=new IntersectionObserver(entries=>{
+   if(entries.some(entry=>entry.isIntersecting)){
+    story.classList.add('is-active');
+    observer.disconnect();
+   }
+  },{threshold:.22});
+  observer.observe(story);
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
