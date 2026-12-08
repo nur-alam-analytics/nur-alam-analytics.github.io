@@ -713,3 +713,107 @@ main .button:hover,main .btn:hover,main a.button:hover{
 @media(max-width:420px){
   :root{--type-display:40px;--type-section:29px}
 }
+
+
+/* CommerceIQ-inspired color and motion language, adapted for Nur A Alam.
+   Original palette application: no copied logos, assets, or proprietary animation. */
+:root{
+  --ux-cosmos:#210235;
+  --ux-purple:#c231ff;
+  --ux-sapphire:#1f22b2;
+  --ux-sky:#5aaffe;
+  --ux-blue:#315fe8;
+  --ux-navy:#210235;
+  --ux-ink:#171126;
+  --ux-line:#e8e3ed;
+  --ux-paper:#faf8fc;
+  --ux-shadow:0 18px 46px rgba(33,2,53,.10);
+}
+::selection{background:rgba(194,49,255,.2);color:#210235}
+header{border-bottom-color:rgba(33,2,53,.10)}
+header .brand span,header nav a:hover,header nav a[aria-current=page]{color:var(--ux-sapphire)!important}
+header nav a[aria-current=page]:after{background:linear-gradient(90deg,var(--ux-sapphire),var(--ux-purple))}
+header button.menu{border-color:#e4dbea;color:var(--ux-cosmos)}
+.topline{background:linear-gradient(90deg,var(--ux-cosmos),var(--ux-sapphire) 48%,var(--ux-purple) 78%,var(--ux-sky))}
+main .hero:before{
+ background:
+  radial-gradient(ellipse at 86% 18%,rgba(194,49,255,.10),transparent 34%),
+  radial-gradient(ellipse at 8% 82%,rgba(90,175,254,.10),transparent 32%),
+  linear-gradient(180deg,#fcfaff 0%,#fff 88%)!important;
+}
+main .eyebrow{color:var(--ux-sapphire)!important}
+main h1 em,main .hero h1 em{color:var(--ux-sapphire)!important}
+main .button,main .btn,main a.button,main .nav-cta{
+ background:var(--ux-cosmos)!important;
+ border:1px solid var(--ux-cosmos)!important;
+ color:#fff!important;
+ box-shadow:0 5px 16px rgba(33,2,53,.12);
+ transition:transform .22s ease,box-shadow .22s ease,background .22s ease!important;
+}
+main .button:hover,main .btn:hover,main a.button:hover,main .nav-cta:hover{
+ background:var(--ux-sapphire)!important;
+ border-color:var(--ux-sapphire)!important;
+ box-shadow:0 10px 24px rgba(31,34,178,.22)!important;
+}
+main .card,main .study,main .engagement,main .focus,main .deliverable,
+main .tool,main .feature,main .panel,main .hero-panel,main .hero-card,
+main .finder-result{
+ border-color:#e8e1ee;
+ box-shadow:0 8px 28px rgba(33,2,53,.045);
+}
+main .card:hover,main .study:hover,main .engagement:hover,
+main .focus:hover,main .deliverable:hover{
+ border-color:rgba(194,49,255,.34)!important;
+ box-shadow:0 20px 42px rgba(33,2,53,.11)!important;
+}
+main .soft,main .section.soft{
+ background:linear-gradient(135deg,#faf7fc 0%,#f3f6ff 58%,#f5faff 100%)!important;
+}
+footer{
+ background:linear-gradient(118deg,#210235 0%,#25104a 58%,#1f22b2 130%)!important;
+ border-top:3px solid transparent!important;
+ border-image:linear-gradient(90deg,#c231ff,#5aaffe) 1!important;
+}
+footer .foot-brand span{color:#cfa0ff!important}
+footer a:hover{color:#fff!important;text-decoration-color:#c231ff}
+main .live-dot,main .legend-dot{background:var(--ux-purple)}
+main .metric strong,main .metric-row strong,main .case-metric strong,
+main .proof-metric strong,main .decision-proof-number,main .viz-big{
+ color:var(--ux-cosmos);
+}
+main .chart,.chart{accent-color:var(--ux-sapphire)}
+main .button:focus-visible,main a.button:focus-visible{
+ outline-color:rgba(194,49,255,.55);
+}
+
+/* Restrained scroll reveals and tactile hover motion. Motion is disabled
+   automatically for visitors who request reduced motion. */
+@media(prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  body.motion-ready [data-reveal]{
+    opacity:0;
+    transform:translate3d(0,22px,0);
+    transition:opacity .65s cubic-bezier(.2,.7,.2,1),transform .65s cubic-bezier(.2,.7,.2,1);
+    transition-delay:var(--reveal-delay,0ms);
+    will-change:opacity,transform;
+  }
+  body.motion-ready [data-reveal].is-visible{
+    opacity:1;
+    transform:translate3d(0,0,0);
+    will-change:auto;
+  }
+  main .card,main .study,main .tier,main .tool,main .case-card,
+  main .feature,main .finder-result{
+    transition:transform .28s cubic-bezier(.2,.7,.2,1),box-shadow .28s ease,border-color .28s ease!important;
+  }
+  main .card:hover,main .study:hover,main .tier:hover,main .tool:hover,
+  main .case-card:hover,main .feature:hover,main .finder-result:hover{
+    transform:translateY(-4px);
+  }
+  main .button:active,main a.button:active{transform:translateY(0) scale(.985)}
+  header nav a:after{transition:transform .22s ease,opacity .22s ease}
+}
+@media(prefers-reduced-motion:reduce){
+  body.motion-ready [data-reveal]{opacity:1!important;transform:none!important}
+  *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}
