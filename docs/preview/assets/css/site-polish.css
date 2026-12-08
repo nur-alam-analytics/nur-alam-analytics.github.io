@@ -509,3 +509,54 @@ footer .foot-bottom{font-size:12px!important}
  .insights-hero .wrap{grid-template-columns:1fr;gap:28px}
  .editorial-index-card{max-width:520px}
 }
+
+
+/* Layout rhythm audit — consistent page geometry and section flow */
+:root{
+  --layout-max:1160px;
+  --layout-gutter:clamp(22px,4vw,48px);
+  --space-hero:clamp(68px,8vw,104px);
+  --space-section:clamp(72px,8vw,100px);
+  --space-section-compact:clamp(52px,6vw,72px);
+  --grid-gap:clamp(18px,2vw,24px);
+  --card-pad:clamp(22px,2.6vw,30px);
+}
+.wrap{width:min(var(--layout-max),calc(100% - (var(--layout-gutter) * 2)))!important;margin-inline:auto!important}
+header .nav{min-height:72px;gap:24px}
+main>.hero{padding-block:var(--space-hero)!important}
+main>.hero:has(+ .section){padding-bottom:clamp(58px,6vw,78px)!important}
+main>.section{padding-block:var(--space-section)!important}
+main>.section.soft,main>.section.alt{padding-block:var(--space-section)!important}
+main>.section:first-child{padding-top:var(--space-section)!important}
+main>.section+.section{border-top:0}
+main .section-head{margin-bottom:clamp(28px,3.5vw,42px)!important;gap:clamp(24px,4vw,54px)!important}
+main .section-head h2{max-width:17ch}
+main .section-head p,main .intro,main .section-intro{max-width:62ch}
+main .grid,main .focus-grid,main .principles,main .problem-grid,main .process-grid{column-gap:var(--grid-gap)!important;row-gap:var(--grid-gap)!important}
+main .card,main .study,main .tier,main .tool,main .feature{border-radius:12px}
+main .card,main .tier,main .tool{padding:var(--card-pad)}
+main .feature{gap:clamp(24px,3.5vw,42px);padding:clamp(24px,3.5vw,38px)}
+main .hero-grid,main .hero,main .case-hero,main .insights-hero .wrap{column-gap:clamp(30px,5vw,68px)}
+main .cta{padding-block:clamp(52px,6.5vw,76px)}
+main .cta-inner,main .cta-grid{gap:clamp(24px,4vw,44px)}
+main .cta h2{max-width:18ch}
+footer{padding-block:30px}
+footer .wrap{row-gap:28px}
+@media(max-width:900px){
+ :root{--space-hero:64px;--space-section:66px}
+ main .hero-grid,main .case-hero{gap:30px}
+}
+@media(max-width:760px){
+ :root{--layout-gutter:22px;--space-hero:54px;--space-section:56px;--space-section-compact:46px;--card-pad:22px;--grid-gap:14px}
+ header .nav{min-height:68px}
+ main>.hero{padding-block:var(--space-hero)!important}
+ main>.section,main>.section.soft,main>.section.alt{padding-block:var(--space-section)!important}
+ main .section-head{margin-bottom:26px!important}
+ main .feature{gap:20px;padding:22px}
+ main .cta{padding-block:48px}
+ footer{padding-block:26px}
+}
+@media(max-width:420px){
+ :root{--layout-gutter:18px;--space-hero:46px;--space-section:48px;--card-pad:19px}
+ main .grid,main .focus-grid,main .principles{row-gap:12px!important}
+}
