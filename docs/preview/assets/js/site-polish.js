@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(window.matchMedia('(min-width: 761px)').matches)close();
    });
   }
-  const cleanPath=value=>value.endsWith('/index.html')?value.slice(0,-10):(value.endsWith('/')?value.slice(0,-1):value);
+  const cleanPath=value=>{const path=value.endsWith('index.html')?value.slice(0,-10):value;return path.endsWith('/')?path.slice(0,-1):path;};
   const path=cleanPath(location.pathname);
   nav.querySelectorAll('a').forEach(link=>{
    try{
