@@ -1255,3 +1255,77 @@ main .button:focus-visible,main a.button:focus-visible{
  body.home-page.chart-motion-ready .bar-row:nth-child(5) .fill,
  body.home-page.chart-motion-ready .visual-line:nth-child(5) .visual-track i{transition-delay:880ms}
 }
+
+ 
+/* Contrast audit — preserve light text on dark feature surfaces.
+   These scoped rules intentionally outrank the global typography defaults above. */
+main .diagnostic-story h2,
+main .diagnostic-story h3{color:#fff!important}
+main .diagnostic-story .diagnostic-heading h2 em{color:#d0bdff!important}
+main .diagnostic-story .eyebrow,
+main .diagnostic-story .diagnostic-detail-main .eyebrow{color:#cbb7ff!important}
+main .diagnostic-story .diagnostic-heading>p,
+main .diagnostic-story .diagnostic-detail-main>p,
+main .diagnostic-story .diagnostic-question strong,
+main .diagnostic-story .diagnostic-evidence li{color:#e3dced!important}
+main .diagnostic-story .diagnostic-step{color:#e1d9eb!important}
+main .diagnostic-story .diagnostic-step>span{color:#c5b3df!important}
+main .diagnostic-story .diagnostic-step small{color:#c8bfd8!important}
+main .diagnostic-story .diagnostic-question span,
+main .diagnostic-story .diagnostic-evidence-label,
+main .diagnostic-story .diagnostic-output span,
+main .diagnostic-story .diagnostic-console-top,
+main .diagnostic-story .diagnostic-console-foot span,
+main .diagnostic-story .diagnostic-disclaimer{color:#c2b8d1!important}
+main .diagnostic-story .diagnostic-output strong{color:#d8c8ff!important}
+main .diagnostic-story .diagnostic-console-foot strong{color:#f1ecf8!important}
+
+/* Other dark dashboard and decision panels used across the preview pages. */
+main .monitor-console h2,
+main .monitor-console h3,
+main .decision-loop h2,
+main .decision-loop h3,
+main .portfolio-brief h2,
+main .portfolio-brief h3,
+main .hero-card h2,
+main .hero-card h3,
+main .editorial-index-card h2,
+main .editorial-index-card h3,
+main .feature-aside h2,
+main .feature-aside h3{color:#fff!important}
+main .monitor-console p,
+main .monitor-console li,
+main .monitor-console small,
+main .monitor-console .monitor-stage-label,
+main .monitor-console .monitor-console-head,
+main .monitor-console .monitor-console-foot,
+main .decision-loop p,
+main .decision-loop .loop-output,
+main .decision-loop .loop-no,
+main .portfolio-brief p,
+main .portfolio-brief small,
+main .portfolio-brief .eyebrow,
+main .hero-card p,
+main .hero-card small,
+main .hero-card .eyebrow,
+main .editorial-index-card p,
+main .editorial-index-card li,
+main .editorial-index-card small,
+main .editorial-index-card .eyebrow,
+main .feature-aside p,
+main .feature-aside li,
+main .feature-aside small,
+main .feature-aside .eyebrow{color:#d8e2f1!important}
+main .decision-loop .eyebrow,
+main .portfolio-brief .portfolio-brief-top,
+main .portfolio-brief .portfolio-live{color:#cbb7ff!important}
+main .decision-loop .loop-no{color:#b9d3ff!important}
+main .portfolio-brief-step>b,
+main .portfolio-brief-step>span{color:#c6b6df!important}
+
+/* Improve small supporting labels on the light commerce-signal cards. */
+.signal-stage-top,
+.signal-story-foot span,
+.signal-source small,
+.decision-action small,
+.diagnosis-axis{color:#625b70!important}
