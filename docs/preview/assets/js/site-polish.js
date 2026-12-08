@@ -219,7 +219,7 @@ document.addEventListener('DOMContentLoaded',()=>{
    value:{name:"CDNOW · CUSTOMER VALUE",metric:"69.3%",detail:"Observed holdout revenue captured by the top-ranked 20% of customers.",href:"case-studies/cdnow/"},
    retention:{name:"ZEPHYR RETAIL · CUSTOMER RETENTION",metric:"45.5%",detail:"Churn labels found within the top 10% of risk scores in a fictionalised portfolio scenario.",href:"case-studies/zephyr/"},
    demand:{name:"STOCKSENSE · DEMAND PLANNING",metric:"−38.5%",detail:"Estimated stockout lost-sales value versus baseline in a public-data simulation.",href:"case-studies/stocksense/"},
-   forecast:{name:"ROSSMANN · SALES FORECASTING",metric:"13.2%",detail:"XGBoost RMSPE on the public-data evaluation sample.",href:"case-studies/rossmann/"}
+   forecast:{name:"ROSSMANN · SALES FORECASTING",metric:"13.2%",detail:"XGBoost forecast error (RMSPE) on public Rossmann data.",href:"case-studies/rossmann/"}
   };
   const buttons=[...root.querySelectorAll('[data-portfolio]')];
   const count=root.querySelector('#portfolio-count'),name=root.querySelector('#portfolio-study-name');
