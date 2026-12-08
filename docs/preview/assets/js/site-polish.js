@@ -176,3 +176,19 @@ document.addEventListener('DOMContentLoaded',()=>{
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+
+/* Bring non-bar chart artwork into view with the same restrained timing. */
+(()=>{
+ const init=()=>{
+  const selector='.chart img,.case-visual img,.study-visual,.diagnosis-visual,.model-chart,.opportunity-preview';
+  const visuals=[...document.querySelectorAll(selector)];if(!visuals.length)return;
+  const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce){visuals.forEach(el=>el.classList.add('visual-motion-visible'));return;}
+  document.body.classList.add('visual-motion-ready');
+  if(!('IntersectionObserver' in window)){visuals.forEach(el=>el.classList.add('visual-motion-visible'));return;}
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visual-motion-visible');observer.unobserve(entry.target);}}),{threshold:.12,rootMargin:'0px 0px -24px 0px'});
+  visuals.forEach(el=>observer.observe(el));
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
