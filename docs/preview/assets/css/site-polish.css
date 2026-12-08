@@ -1981,9 +1981,9 @@ header .nav button.menu{
 /* CommerceIQ-inspired motion: make the investigation feel like a sequence of evidence,
    while keeping the interaction user-controlled and the visual system original. */
 @media(prefers-reduced-motion:no-preference){
- .diagnostic-steps{position:relative;--diagnostic-progress:.25}
+ .diagnostic-steps{position:relative;--diagnostic-width:25%}
  .diagnostic-steps:after{
-  content:"";position:absolute;left:22px;top:0;width:calc((100% - 44px)*var(--diagnostic-progress));
+  content:"";position:absolute;left:22px;top:0;width:var(--diagnostic-width);
   height:1px;background:linear-gradient(90deg,#8b78e8,#c5a4ff);opacity:.9;
   transition:width .55s cubic-bezier(.2,.75,.2,1);pointer-events:none
  }
