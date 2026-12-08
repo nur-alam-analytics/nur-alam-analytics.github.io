@@ -596,3 +596,120 @@ header button.menu{display:none;align-items:center;justify-content:center;width:
  header .brand{font-size:14px!important}
  header button.menu{width:40px;height:40px}
 }
+
+
+/* CommerceIQ-inspired enterprise typography direction — original Nur A Alam identity.
+   Borrow the clarity and hierarchy, not CommerceIQ's logo, copy, assets or exact brand system. */
+:root{
+  --brand-font:"Inter",Arial,sans-serif;
+  --data-font:"DM Mono",monospace;
+  --type-display:clamp(48px,5.25vw,70px);
+  --type-section:clamp(32px,3.35vw,43px);
+  --type-card:clamp(21px,2vw,25px);
+  --type-body:16px;
+}
+html{font-synthesis:none}
+body,button,input,select,textarea{
+  font-family:var(--brand-font)!important;
+}
+main h1,main h2,main h3,main h4,
+main .hero h1,main .section-head h2,
+main .card h3,main .study h3,main .case-card h3,
+main .tier h3,main .tool h3,
+footer,header .brand,header nav a{
+  font-family:var(--brand-font)!important;
+}
+main h1,main .hero h1{
+  font-size:var(--type-display)!important;
+  line-height:1.035!important;
+  font-weight:700!important;
+  letter-spacing:-.055em!important;
+  text-wrap:balance;
+}
+main h1 em,main .hero h1 em{
+  font-style:normal!important;
+  font-weight:700!important;
+  color:var(--ux-blue,#1769e0)!important;
+}
+main h2,main .section-head h2,main .section h2{
+  font-size:var(--type-section)!important;
+  line-height:1.12!important;
+  font-weight:650!important;
+  letter-spacing:-.042em!important;
+  text-wrap:balance;
+}
+main h3,main .card h3,main .study h3,main .case-card h3,
+main .tier h3,main .tool h3{
+  font-size:var(--type-card)!important;
+  line-height:1.2!important;
+  font-weight:650!important;
+  letter-spacing:-.028em!important;
+}
+main p,main li,main dd{
+  font-size:16px!important;
+  line-height:1.7!important;
+}
+main .hero-copy>p:not(.eyebrow),main .hero .lead,main .lead{
+  font-size:17px!important;
+  line-height:1.65!important;
+  max-width:61ch!important;
+}
+main .eyebrow,main .kicker,main .tag,main .case-label,
+main .visual-label,main .case-kicker,main .viz-meta,
+main .decision-proof-top,main .decision-proof-row,
+main .proof-card-head,main .service-no,main .num{
+  font-family:var(--data-font)!important;
+  font-size:10px!important;
+  line-height:1.5!important;
+  letter-spacing:.1em!important;
+}
+main .button,main .btn,main a.button,main button{
+  font-family:var(--brand-font)!important;
+  font-size:13px!important;
+  font-weight:650!important;
+  letter-spacing:-.005em!important;
+  border-radius:7px!important;
+}
+header .brand{
+  font-size:15px!important;
+  font-weight:750!important;
+  letter-spacing:.045em!important;
+}
+header nav a{
+  font-size:13px!important;
+  font-weight:600!important;
+}
+main .stat strong,main .metric strong,main .case-metric strong,
+main .proof-metric strong,main .decision-proof-number,
+main .viz-big{
+  font-family:var(--brand-font)!important;
+  font-variant-numeric:tabular-nums lining-nums;
+  font-weight:700!important;
+  letter-spacing:-.055em!important;
+}
+main .stat span,main .metric span,main .case-metric span,
+main .proof-metric span,main .caption,main figcaption,
+main .note,main .disclaimer{
+  font-size:12px!important;
+  line-height:1.55!important;
+}
+main .card,main .study,main .tier,main .tool,
+main .case-card,main .proof-card,main .finder-result{
+  border-radius:10px!important;
+}
+main .button:hover,main .btn:hover,main a.button:hover{
+  transform:translateY(-1px);
+}
+@media(max-width:760px){
+  :root{
+    --type-display:clamp(40px,9vw,54px);
+    --type-section:clamp(29px,7vw,36px);
+    --type-card:21px;
+  }
+  main p,main li,main dd{font-size:15px!important;line-height:1.68!important}
+  main .hero-copy>p:not(.eyebrow),main .hero .lead,main .lead{font-size:16px!important}
+  main .button,main .btn,main a.button,main button{font-size:14px!important}
+}
+@media(max-width:420px){
+  :root{--type-display:40px;--type-section:29px}
+}
