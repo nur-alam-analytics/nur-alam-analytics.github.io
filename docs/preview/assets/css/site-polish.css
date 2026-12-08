@@ -128,3 +128,55 @@ footer .foot-bottom{font-variant-numeric:tabular-nums}
 }
 @media(hover:none){main .card:hover,main .study:hover,main .engagement:hover,main .focus:hover,main .deliverable:hover{transform:none;box-shadow:0 8px 28px rgba(16,29,54,.045)}}
 @media(prefers-reduced-motion:reduce){main .card,main .study,main .engagement,main .focus,main .deliverable{transition:none}}
+
+
+/* Signature homepage art direction: make the analytical work visible at first glance */
+.home-hero{position:relative;min-height:650px;padding-top:82px;padding-bottom:76px;gap:clamp(38px,6vw,86px);isolation:isolate}
+.home-hero:before{content:"";position:absolute;z-index:-1;inset:0 -4vw;background:radial-gradient(ellipse at 82% 38%,rgba(23,105,224,.105),transparent 34%),linear-gradient(115deg,#fff 0%,#fbfcff 60%,#f3f7fd 100%)}
+.home-hero .hero-copy{position:relative;z-index:2}
+.home-hero .hero-copy>p:not(.eyebrow){max-width:570px;color:#53627a;font-size:16px;line-height:1.78}
+.home-hero h1{max-width:680px;font-size:clamp(48px,6vw,80px);line-height:.99;letter-spacing:-.065em;margin:24px 0 25px}
+.home-hero h1 em{font-weight:600;color:var(--ux-blue)}
+.home-hero .portrait-panel{min-height:590px;align-self:stretch;overflow:visible}
+.home-hero .portrait-panel img{max-height:620px;object-fit:contain;filter:drop-shadow(0 22px 35px rgba(16,29,54,.10))}
+.home-hero .button{box-shadow:0 9px 22px rgba(16,29,54,.16)}
+.home-hero .microproof{gap:12px 18px;margin-top:30px;padding-top:17px}
+.home-hero .microproof span{font-size:9px;color:#5e6c82}
+.decision-proof-card{position:absolute;z-index:3;left:-34px;bottom:34px;width:min(318px,86%);padding:19px 20px 17px;background:#10264b;color:#fff;border:1px solid rgba(255,255,255,.15);border-radius:12px;box-shadow:0 22px 50px rgba(16,38,75,.25)}
+.decision-proof-top{display:flex;justify-content:space-between;align-items:center;gap:12px;font:9px "DM Mono",monospace;letter-spacing:.09em;color:#c4d5ed}
+.proof-status{padding:4px 7px;border:1px solid rgba(255,255,255,.25);border-radius:4px;color:#9bc0ff}
+.decision-proof-number{font:700 48px/.98 "DM Sans",sans-serif;letter-spacing:-.065em;color:#fff;margin-top:17px}
+.decision-proof-number span{font-size:25px;color:#8db7ff;vertical-align:top;margin-left:2px}
+.decision-proof-caption{font-size:11px;line-height:1.55;color:#d4dfef;margin:8px 0 16px;max-width:250px}
+.decision-proof-bars{display:grid;gap:10px;border-top:1px solid rgba(255,255,255,.16);padding-top:13px}
+.decision-proof-row{display:grid;grid-template-columns:94px 1fr 43px;align-items:center;gap:7px;font:9px "DM Mono",monospace;color:#d2deee}
+.decision-proof-row b{text-align:right;font-weight:500;color:#fff}
+.decision-proof-track{height:6px;background:rgba(255,255,255,.15);border-radius:9px;overflow:hidden}
+.decision-proof-track i{display:block;height:100%;background:#67a3ff;border-radius:9px}
+.decision-proof-track i.random{background:#9aaac0}
+.decision-proof-foot{font:8px/1.5 "DM Mono",monospace;letter-spacing:.055em;color:#a9bad2;margin-top:13px}
+.decision-proof-card>a{display:inline-flex;gap:9px;align-items:center;margin-top:14px;color:#fff;font-size:10px;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:3px}
+.decision-proof-card>a:hover{color:#9bc0ff}
+@media(max-width:900px){
+ .home-hero{gap:24px;min-height:0;padding-top:70px;padding-bottom:62px}
+ .home-hero .portrait-panel{min-height:480px}
+ .home-hero .portrait-panel img{max-height:520px}
+ .decision-proof-card{left:-12px;bottom:20px;width:min(300px,88%)}
+}
+@media(max-width:760px){
+ .home-hero{grid-template-columns:1fr;gap:12px;padding-top:62px!important;padding-bottom:42px!important}
+ .home-hero h1{font-size:clamp(44px,11vw,64px);max-width:610px}
+ .home-hero .hero-copy>p:not(.eyebrow){font-size:15px}
+ .home-hero .portrait-panel{min-height:420px;max-height:490px;margin-top:0}
+ .home-hero .portrait-panel img{max-height:490px;width:100%}
+ .decision-proof-card{left:0;bottom:14px;width:min(310px,88%)}
+ .home-hero .microproof{margin-top:24px}
+}
+@media(max-width:420px){
+ .home-hero .portrait-panel{min-height:370px}
+ .home-hero .portrait-panel img{max-height:420px}
+ .decision-proof-card{padding:15px 16px;width:290px;max-width:88%;bottom:10px}
+ .decision-proof-number{font-size:42px;margin-top:12px}
+ .decision-proof-caption{margin-bottom:12px}
+}
+@media(prefers-reduced-motion:reduce){.decision-proof-card>a{transition:none}}
