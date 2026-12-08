@@ -1225,3 +1225,32 @@ main .button:focus-visible,main a.button:focus-visible{
  .bar-list .bar-row{grid-template-columns:minmax(112px,1fr) minmax(72px,1.2fr) 48px;column-gap:9px;min-height:28px}
  .bar-list .track{height:28px!important}
 }
+
+
+/* Homepage chart pacing: slower, deliberate sales-plan-style progression */
+@media(prefers-reduced-motion:no-preference){
+ body.home-page.chart-motion-ready .decision-proof-track i,
+ body.home-page.chart-motion-ready .model-bar i,
+ body.home-page.chart-motion-ready .visual-track i,
+ body.home-page.chart-motion-ready .track .fill,
+ body.home-page.chart-motion-ready .bar-track i,
+ body.home-page.chart-motion-ready .progress-fill,
+ body.home-page.chart-motion-ready .viz-bar,
+ body.home-page.chart-motion-ready .viz-fill,
+ body.home-page.chart-motion-ready .visual-bars i{
+  transition-duration:2.7s;
+  transition-timing-function:cubic-bezier(.16,.72,.18,1);
+ }
+ body.home-page.chart-motion-ready .decision-proof-row:nth-child(2) i,
+ body.home-page.chart-motion-ready .bar-row:nth-child(2) .fill,
+ body.home-page.chart-motion-ready .visual-line:nth-child(2) .visual-track i{transition-delay:220ms}
+ body.home-page.chart-motion-ready .decision-proof-row:nth-child(3) i,
+ body.home-page.chart-motion-ready .bar-row:nth-child(3) .fill,
+ body.home-page.chart-motion-ready .visual-line:nth-child(3) .visual-track i{transition-delay:440ms}
+ body.home-page.chart-motion-ready .decision-proof-row:nth-child(4) i,
+ body.home-page.chart-motion-ready .bar-row:nth-child(4) .fill,
+ body.home-page.chart-motion-ready .visual-line:nth-child(4) .visual-track i{transition-delay:660ms}
+ body.home-page.chart-motion-ready .decision-proof-row:nth-child(5) i,
+ body.home-page.chart-motion-ready .bar-row:nth-child(5) .fill,
+ body.home-page.chart-motion-ready .visual-line:nth-child(5) .visual-track i{transition-delay:880ms}
+}
