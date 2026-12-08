@@ -459,6 +459,177 @@ body.home-page .monitor-live-dot{animation:none!important}
 body.home-page .scanner-sweep{animation:none!important;display:none!important}
 </style>
 
+
+<style id="homepage-human-editorial">
+/* A quieter editorial treatment below the hero: fewer interface-like containers. */
+body.home-page .tool-band{
+  background:#fff;
+  border-top:1px solid #eceaf2;
+  border-bottom:1px solid #eceaf2;
+  padding-top:23px;
+  padding-bottom:24px;
+}
+body.home-page .tool-band .eyebrow{
+  color:#777287;
+  font-size:10px;
+  letter-spacing:.09em;
+  margin-bottom:13px;
+}
+body.home-page .tool-logos{gap:10px 28px}
+body.home-page .tool-item{
+  min-height:34px;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  gap:8px;
+}
+body.home-page .tool-icon{
+  width:20px;height:20px;
+  border:0;border-radius:0;
+  background:transparent;
+}
+body.home-page .tool-icon img{max-width:18px;max-height:18px}
+body.home-page .tool-name{font-size:12px;color:#555266;font-weight:500}
+body.home-page .home-portfolio .portfolio-heading{align-items:end}
+body.home-page .home-portfolio .portfolio-heading .portfolio-label{
+  display:inline-block;
+  margin-top:10px;
+  color:#777287;
+  font-size:9px;
+  letter-spacing:.08em;
+}
+body.home-page .home-portfolio .portfolio-card{
+  border:0;
+  border-top:1px solid #e7e4ed;
+  border-radius:0;
+  box-shadow:none;
+  padding:23px 8px 25px;
+  background:transparent;
+}
+body.home-page .home-portfolio .portfolio-card:before{display:none}
+body.home-page .home-portfolio .portfolio-card-top{
+  color:#777287;
+  font-size:9px;
+  letter-spacing:.07em;
+}
+body.home-page .home-portfolio .portfolio-image,
+body.home-page .home-portfolio .portfolio-visual{
+  border:0;
+  border-radius:3px;
+  background:#f7f6fa;
+  box-shadow:none;
+}
+body.home-page .home-portfolio .portfolio-result strong{color:#6852bd}
+body.home-page .home-portfolio .portfolio-bars i b{background:#7963c7}
+body.home-page .home-portfolio .portfolio-caveat{color:#777287}
+body.home-page .home-portfolio .portfolio-card>a,
+body.home-page .home-portfolio .portfolio-footer a{color:#624eb2}
+body.home-page .home-portfolio .portfolio-footer{
+  border-top:1px solid #e7e4ed;
+  padding-top:18px;
+}
+body.home-page .diagnostic-story{
+  background:#fff;
+  border-top:1px solid #eceaf2;
+  border-bottom:1px solid #eceaf2;
+}
+body.home-page .diagnostic-heading{max-width:760px}
+body.home-page .diagnostic-console{
+  background:transparent;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  overflow:visible;
+}
+body.home-page .diagnostic-console-top{
+  padding:0 0 15px;
+  background:transparent;
+  border:0;
+  color:#777287;
+  font-size:9px;
+}
+body.home-page .diagnostic-console-top i{display:none}
+body.home-page .diagnostic-steps{
+  border-top:1px solid #e7e4ed;
+  border-bottom:1px solid #e7e4ed;
+  gap:0;
+}
+body.home-page .diagnostic-step{
+  background:transparent;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  padding:17px 14px 17px 0;
+}
+body.home-page .diagnostic-step[aria-pressed="true"]{
+  background:transparent;
+  border-color:transparent;
+  box-shadow:inset 0 -2px 0 #7963c7;
+}
+body.home-page .diagnostic-step>span{color:#7963c7}
+body.home-page .diagnostic-detail{
+  background:transparent;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  padding:30px 0 22px;
+}
+body.home-page .diagnostic-output{
+  background:#f7f6fa;
+  border-left:2px solid #7963c7;
+}
+body.home-page .diagnostic-console-foot{
+  background:transparent;
+  border-top:1px solid #e7e4ed;
+  padding:14px 0 0;
+}
+body.home-page .diagnostic-disclaimer{color:#777287}
+body.home-page #services .offer-tag{
+  background:transparent;
+  border:0;
+  border-radius:0;
+  padding:0;
+  color:#777287;
+  letter-spacing:.07em;
+}
+body.home-page #why-work-with-me .problem-grid,
+body.home-page #free-tools .problem-grid{gap:26px}
+body.home-page #why-work-with-me .problem,
+body.home-page #free-tools .problem{
+  background:transparent;
+  border:0;
+  border-top:1px solid #e7e4ed;
+  border-radius:0;
+  box-shadow:none;
+  padding:20px 8px 8px 0;
+}
+body.home-page #why-work-with-me .problem+.problem,
+body.home-page #free-tools .problem+.problem{border-left:0}
+body.home-page #why-work-with-me .problem .num,
+body.home-page #free-tools .problem .num{
+  color:#777287;
+  font-size:9px;
+  letter-spacing:.07em;
+}
+body.home-page #why-work-with-me .problem h3,
+body.home-page #free-tools .problem h3{margin-top:13px}
+body.home-page #why-work-with-me .problem p,
+body.home-page #free-tools .problem p{max-width:340px}
+body.home-page .section-head .eyebrow,
+body.home-page .portfolio-heading .eyebrow{color:#7963c7}
+@media(max-width:760px){
+  body.home-page .tool-logos{gap:12px 18px}
+  body.home-page .home-portfolio .portfolio-card{padding:20px 0 23px}
+  body.home-page .diagnostic-step{padding:14px 8px 14px 0}
+  body.home-page .diagnostic-detail{padding:23px 0 18px}
+  body.home-page #why-work-with-me .problem-grid,
+  body.home-page #free-tools .problem-grid{gap:0}
+  body.home-page #why-work-with-me .problem,
+  body.home-page #free-tools .problem{padding:18px 0 20px}
+}
+</style>
 </head>
 <body class="home-page"><a class="skip-link" href="#top">Skip to content</a>
 <div class="topline"></div>
