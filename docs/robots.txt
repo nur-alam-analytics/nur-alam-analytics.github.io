@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nur-alam-analytics.github.io/sitemap.xml
+Sitemap: https://nuralamanalytics.com/sitemap.xml
