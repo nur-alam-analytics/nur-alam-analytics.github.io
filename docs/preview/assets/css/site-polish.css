@@ -2965,3 +2965,85 @@ footer nav a:hover,footer a:hover{color:#cfa0ff}
 @media(prefers-reduced-motion:reduce){
  header .navlinks .nav-cta,main .button,main .btn,main a.button,main .contact-btn{transition:none!important}
 }
+
+
+
+/* Homepage hero — premium violet art direction.
+   Keep the canvas light; let the headline, portrait lighting and primary action
+   carry the stronger brand colour. */
+body.home-page .home-hero:before{
+ background:
+  radial-gradient(ellipse at 84% 42%,rgba(194,49,255,.13),transparent 29%),
+  radial-gradient(ellipse at 68% 4%,rgba(90,175,254,.12),transparent 27%),
+  radial-gradient(ellipse at 44% 100%,rgba(31,34,178,.055),transparent 36%),
+  linear-gradient(112deg,#fff 0%,#fcf9ff 54%,#f5f2fc 100%);
+}
+body.home-page .home-hero .eyebrow{
+ color:#632b8c;
+}
+body.home-page .home-hero .eyebrow:before{
+ width:28px;height:2px;border-radius:2px;
+ background:linear-gradient(90deg,#c231ff,#5aaffe);
+}
+body.home-page .home-hero h1{
+ color:#210235;
+}
+body.home-page .home-hero h1 em{
+ color:#7024a4;
+ background:linear-gradient(100deg,#8b27c4 0%,#c231ff 43%,#4546c9 100%);
+ -webkit-background-clip:text;background-clip:text;
+ -webkit-text-fill-color:transparent;
+}
+body.home-page .home-hero .hero-copy>p:not(.eyebrow){
+ color:#554b63;
+}
+body.home-page .home-hero .button{
+ color:#fff;
+ background:linear-gradient(112deg,#210235 0%,#542078 50%,#1f22b2 100%);
+ border:1px solid rgba(194,49,255,.3);
+ box-shadow:0 11px 27px rgba(48,12,76,.19);
+}
+body.home-page .home-hero .button:hover{
+ color:#fff;
+ background:linear-gradient(112deg,#32104f 0%,#7526a8 50%,#3438c9 100%);
+ box-shadow:0 15px 32px rgba(48,12,76,.25),0 0 0 4px rgba(194,49,255,.09);
+}
+body.home-page .home-hero .quiet-link{color:#542477}
+body.home-page .home-hero .quiet-link:after{
+ background:linear-gradient(90deg,#c231ff,#5aaffe);
+}
+body.home-page .home-hero .microproof{
+ border-top-color:#e8dff0;
+}
+body.home-page .home-hero .microproof span{color:#65556f}
+body.home-page .home-hero .portrait-panel{
+ background:
+  radial-gradient(ellipse at 52% 50%,rgba(194,49,255,.17),transparent 38%),
+  radial-gradient(ellipse at 60% 78%,rgba(31,34,178,.1),transparent 55%);
+}
+body.home-page .home-hero .portrait-panel:before{
+ border-color:rgba(130,62,178,.22);
+ box-shadow:
+  0 0 0 24px rgba(194,49,255,.035),
+  0 0 0 48px rgba(90,175,254,.035),
+  0 0 0 72px rgba(31,34,178,.018);
+}
+body.home-page .home-hero .portrait-panel img{
+ filter:drop-shadow(0 26px 34px rgba(33,2,53,.17));
+}
+body.home-page .home-hero>.portfolio-overview-card{
+ border-color:rgba(220,197,241,.82);
+ box-shadow:0 18px 48px rgba(33,2,53,.13),inset 0 1px 0 rgba(255,255,255,.8);
+}
+@media(max-width:900px){
+ body.home-page .home-hero:before{
+  background:
+   radial-gradient(ellipse at 82% 35%,rgba(194,49,255,.12),transparent 32%),
+   radial-gradient(ellipse at 24% 5%,rgba(90,175,254,.1),transparent 28%),
+   linear-gradient(150deg,#fff 0%,#faf6ff 100%);
+ }
+}
+@media(prefers-reduced-motion:reduce){
+ body.home-page .home-hero .button,
+ body.home-page .home-hero .quiet-link:after{transition:none!important}
+}
