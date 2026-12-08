@@ -158,7 +158,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 /* Reveal chart bars only when their own visual enters the viewport. */
 (()=>{
  const init=()=>{
-  const selector='.decision-proof-track i,.model-bar i,.visual-track i,.track .fill,.bar-track i,.progress-fill,.viz-bar';
+  const selector='.decision-proof-track i,.model-bar i,.visual-track i,.track .fill,.bar-track i,.progress-fill,.viz-bar,.visual-bars i';
   const bars=[...document.querySelectorAll(selector)];
   if(!bars.length)return;
   const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
