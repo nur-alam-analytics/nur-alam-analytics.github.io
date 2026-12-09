@@ -1,0 +1,63 @@
+/* Homepage-aligned visual foundation for the About and FAQ pages.
+   Keep each page's content grid and components intact; unify type, colour and finish. */
+:root{
+  --page-ink:#101d36;
+  --page-navy:#10264b;
+  --page-blue:#1769e0;
+  --page-muted:#5d6b80;
+  --page-line:#dfe6ef;
+  --page-soft:#f5f8fc;
+}
+body:has(.about-main),body:has(.page-main){
+  color:var(--page-ink);
+  font-family:"DM Sans",Arial,sans-serif;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body:has(.about-main) .site-header,
+body:has(.page-main) .site-header{font-family:"DM Sans",Arial,sans-serif}
+body:has(.about-main) .primary-nav a,
+body:has(.page-main) .primary-nav a{font-family:"DM Sans",Arial,sans-serif!important}
+.about-main .ak,.page-main .eyebrow{
+  color:var(--page-blue);
+  font-family:"DM Mono",monospace;
+  letter-spacing:.12em;
+}
+.about-main .ahero h1,.about-main .ahead h2,
+.page-main .page-hero h1,.page-main h2{
+  color:var(--page-ink);
+  font-family:"DM Sans",Arial,sans-serif;
+  letter-spacing:-.05em;
+  text-wrap:balance;
+}
+.about-main .ahero h1 span{color:var(--page-blue)}
+.about-main .alead,.page-main .page-hero p:not(.eyebrow){
+  color:#52627a;
+}
+.about-main .aproof,.about-main .agrey,
+.page-main .page-hero{background:var(--page-soft);border-color:var(--page-line)}
+.about-main .ablue{background:#edf4ff}
+.about-main .acap,.about-main .aquote,.about-main .aprinciple,
+.page-main .page-panel,.page-main .faq-list details{
+  border-color:var(--page-line);
+  box-shadow:0 8px 28px rgba(16,29,54,.045);
+}
+.about-main .acap{border-top-color:var(--page-blue)}
+.about-main .aprinciple,.about-main .ahonesty{border-left-color:var(--page-blue)}
+.about-main .acap-no,.about-main .astep-no{color:var(--page-blue)}
+.about-main a,.page-main a{ text-underline-offset:4px }
+.about-main a:not(.button-primary),.page-main a:not(.button-primary){color:var(--page-blue)}
+.page-main .page-cta{background:var(--page-navy);color:#fff}
+.page-main .page-cta h2{color:#fff}
+.page-main .page-cta p{color:#dce6f5}
+.page-main .faq-list summary{color:var(--page-ink);line-height:1.5}
+.page-main .faq-list details p,.page-main .page-panel p,
+.page-main .page-panel li{color:#52627a}
+@media(max-width:700px){
+  .about-main .aw{width:min(100% - 36px,1160px)}
+  .page-main .page-hero{padding-top:58px;padding-bottom:38px}
+}
+@media(prefers-reduced-motion:reduce){
+  body:has(.about-main),body:has(.page-main){scroll-behavior:auto}
+}
