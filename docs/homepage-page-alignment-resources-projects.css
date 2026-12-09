@@ -1,0 +1,131 @@
+/* Homepage-aligned visual layer for Resources, Sample Reports and Projects.
+   Scoped overrides preserve each page's content, layout and working tools. */
+:root{
+  --home-ink:#14213b;
+  --home-navy:#10264b;
+  --home-blue:#245fce;
+  --home-muted:#647188;
+  --home-line:#e2e8f0;
+  --home-soft:#f5f7fb;
+}
+body:has(.hero.shell),body:has(.sr-hero),body:has(.cs-hero){
+  color:var(--home-ink);
+  font-family:"DM Sans",Arial,sans-serif;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body:has(.hero.shell) .site-header,
+body:has(.sr-hero) .site-header,
+body:has(.cs-hero) .site-header{font-family:"DM Sans",Arial,sans-serif}
+body:has(.hero.shell) .primary-nav a,
+body:has(.sr-hero) .primary-nav a,
+body:has(.cs-hero) .primary-nav a{font-family:"DM Sans",Arial,sans-serif!important}
+body:has(.hero.shell) .eyebrow,
+body:has(.hero.shell) .section-kicker,
+body:has(.hero.shell) .tool-label,
+body:has(.sr-hero) .sr-eyebrow,
+body:has(.sr-hero) .sr-index,
+body:has(.cs-hero) .cs-eyebrow,
+body:has(.cs-hero) .cs-card-top,
+body:has(.cs-hero) .cs-kicker,
+body:has(.cs-hero) .cs-metric-pair span,
+body:has(.cs-hero) .cs-decision>span{
+  color:var(--home-blue);
+  font-family:"DM Mono",monospace;
+  letter-spacing:.1em;
+}
+body:has(.hero.shell) .hero h1,
+body:has(.sr-hero) .sr-hero h1,
+body:has(.cs-hero) .cs-hero h1,
+body:has(.hero.shell) .section-heading,
+body:has(.hero.shell) .tool-title,
+body:has(.sr-hero) .sr-card h2,
+body:has(.cs-hero) .cs-section-heading h2,
+body:has(.cs-hero) .cs-card h3{
+  color:var(--home-ink);
+  font-family:"DM Sans",Arial,sans-serif;
+  letter-spacing:-.045em;
+  text-wrap:balance;
+}
+body:has(.hero.shell) .hero h1 span,
+body:has(.sr-hero) .sr-hero h1 span,
+body:has(.cs-hero) .cs-hero h1 span{color:var(--home-blue)}
+body:has(.hero.shell) .hero-copy,
+body:has(.sr-hero) .sr-lede,
+body:has(.cs-hero) .cs-lede,
+body:has(.cs-hero) .cs-section-heading>p{color:#596981}
+body:has(.hero.shell) .stat-strip,
+body:has(.hero.shell) .question-table,
+body:has(.hero.shell) .tool-section,
+body:has(.sr-hero) .sr-grid,
+body:has(.cs-hero) .cs-metrics,
+body:has(.cs-hero) .cs-section,
+body:has(.cs-hero) .cs-evaluate{border-color:var(--home-line)}
+body:has(.hero.shell) .stat strong,
+body:has(.hero.shell) .question-table a,
+body:has(.hero.shell) .tool-aside .action,
+body:has(.hero.shell) .closing-actions a,
+body:has(.sr-hero) .sr-card .sr-cta a,
+body:has(.sr-hero) .sr-card a,
+body:has(.sr-hero) .sr-back{color:var(--home-blue)}
+body:has(.hero.shell) .tool-aside,
+body:has(.hero.shell) .closing,
+body:has(.sr-hero) .sr-disclosure,
+body:has(.cs-hero) .cs-hero-proof,
+body:has(.cs-hero) .cs-decision,
+body:has(.cs-hero) .cs-disclaimer{background:var(--home-soft);border-color:var(--home-line)}
+body:has(.hero.shell) .tool-aside{border-top:3px solid var(--home-blue)}
+body:has(.hero.shell) .tool-aside .action,
+body:has(.hero.shell) .closing-actions a,
+body:has(.sr-hero) .sr-card .sr-cta a{
+  background:var(--home-navy);
+  border-color:var(--home-navy);
+  color:#fff;
+  border-radius:5px;
+}
+body:has(.hero.shell) .tool-aside .action:hover,
+body:has(.hero.shell) .closing-actions a:hover,
+body:has(.sr-hero) .sr-card .sr-cta a:hover{background:var(--home-blue);border-color:var(--home-blue)}
+body:has(.hero.shell) .closing-actions a.secondary{background:transparent;color:var(--home-blue);border-color:var(--home-line)}
+body:has(.sr-hero) .sr-card{
+  border:1px solid var(--home-line);
+  border-radius:10px;
+  box-shadow:0 8px 26px rgba(16,29,54,.045);
+  padding:26px;
+}
+body:has(.sr-hero) .sr-card h2{font-size:clamp(20px,2.2vw,24px)}
+body:has(.sr-hero) .sr-card .sr-cta{border-color:var(--home-line)}
+body:has(.sr-hero) .sr-disclosure{border-left-color:var(--home-blue);border-radius:0 8px 8px 0}
+body:has(.cs-hero) .cs-card{
+  border:1px solid var(--home-line);
+  border-radius:10px;
+  box-shadow:0 8px 26px rgba(16,29,54,.045);
+  background:#fff;
+}
+body:has(.cs-hero) .cs-card-top{border-color:var(--home-line)}
+body:has(.cs-hero) .cs-metric strong,
+body:has(.cs-hero) .cs-metric-pair strong,
+body:has(.cs-hero) .cs-hero-proof strong{color:var(--home-blue)}
+body:has(.cs-hero) .cs-button{
+  background:var(--home-navy);
+  border-color:var(--home-navy);
+  border-radius:5px;
+}
+body:has(.cs-hero) .cs-button:hover{background:var(--home-blue);border-color:var(--home-blue)}
+body:has(.cs-hero) .cs-text-link,
+body:has(.cs-hero) .cs-project-link{color:var(--home-blue)}
+body:has(.cs-hero) .cs-visual{border-radius:7px;overflow:hidden}
+body:has(.cs-hero) .cs-tags span{border-color:var(--home-line);border-radius:4px}
+body:has(.cs-hero) .cs-steps>li{border-color:var(--home-line)}
+body:has(.cs-hero) .cs-steps>li>span{color:var(--home-blue)}
+body:has(.hero.shell) a,
+body:has(.sr-hero) a,
+body:has(.cs-hero) a{text-underline-offset:4px}
+@media(max-width:700px){
+  body:has(.sr-hero) .sr-card{padding:21px}
+  body:has(.cs-hero) .cs-card{border-radius:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  body:has(.hero.shell),body:has(.sr-hero),body:has(.cs-hero){scroll-behavior:auto}
+}
