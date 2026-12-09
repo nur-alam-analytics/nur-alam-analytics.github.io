@@ -86,8 +86,120 @@ footer{background:#10264b;color:#d8e2f2;padding:28px 0}.foot{display:flex;justif
  body.case-studies-index.chart-motion-ready .visual-bars i:nth-child(10){transition-delay:1350ms}
 }
 @media(max-width:600px){.study-visual{min-height:146px;padding:13px 12px}.visual-line{gap:8px}.visual-line span:first-child{width:88px;flex-basis:88px}.visual-track{height:32px!important}.visual-foot{font-size:8px}}
+
+/* Homepage alignment — preserve the case-study content, unify its visual language. */
+:root{
+  --ink:#24172f;
+  --navy:#32104f;
+  --blue:#7963c7;
+  --green:#7963c7;
+  --muted:#62596a;
+  --line:#e7e4ed;
+  --paper:#fff;
+}
+body.case-studies-index{background:#fff;color:#24172f;line-height:1.68}
+body.case-studies-index .wrap{width:min(1180px,calc(100% - 64px))}
+body.case-studies-index header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(16px)}
+body.case-studies-index .brand{font-size:17px;letter-spacing:-.06em}
+body.case-studies-index .brand span{color:#7963c7}
+body.case-studies-index .navlinks{display:flex;align-items:center;gap:clamp(14px,1.8vw,25px)}
+body.case-studies-index .navlinks a:not(.nav-cta){font-size:13px;line-height:1.45;color:#40344c}
+body.case-studies-index .navlinks a[aria-current=page]{color:#68447f}
+body.case-studies-index .nav-cta{font-size:13px;line-height:1.35}
+body.case-studies-index .hero{padding:82px 0 58px}
+body.case-studies-index .eyebrow{font-size:11px;line-height:1.55;letter-spacing:.105em;color:#7963c7}
+body.case-studies-index .hero h1{color:#24172f}
+body.case-studies-index .hero h1 em{color:#7963c7}
+body.case-studies-index .lead{font-size:17px;line-height:1.75;color:#62596a}
+body.case-studies-index .hero-foot span{font-size:11px;color:#777287}
+body.case-studies-index .hero-aside{border-color:#e7e4ed;color:#62596a}
+body.case-studies-index .hero-aside strong{color:#24172f}
+body.case-studies-index .stats{
+  border:0;border-top:1px solid #e7e4ed;border-bottom:1px solid #e7e4ed;
+  border-radius:0;box-shadow:none;background:transparent;overflow:visible;margin-bottom:56px
+}
+body.case-studies-index .stat{padding:22px 22px 22px 0;border-right:1px solid #e7e4ed}
+body.case-studies-index .stat:last-child{border-right:0}
+body.case-studies-index .stat strong{font-size:31px;color:#68447f}
+body.case-studies-index .stat span{font-size:12px;line-height:1.6;color:#62596a}
+body.case-studies-index .section-head h2{font-weight:700;color:#24172f}
+body.case-studies-index .section-head p{font-size:14px;line-height:1.75;color:#62596a}
+body.case-studies-index .grid{gap:22px}
+body.case-studies-index .study,
+body.case-studies-index .study.featured{
+  min-height:0;padding:26px!important;border:1px solid #e7e4ed;border-top:1px solid #e7e4ed;
+  border-radius:0;background:#fff;box-shadow:none
+}
+body.case-studies-index .study h3{color:#24172f}
+body.case-studies-index .kicker{font-size:10px;color:#7963c7}
+body.case-studies-index .study .question{font-size:14px;line-height:1.75;color:#62596a}
+body.case-studies-index .study-visual{
+  min-height:150px;height:auto;padding:16px 18px;gap:11px;
+  border:1px solid #ece7ef;border-radius:0;background:#f8f6fa
+}
+body.case-studies-index .visual-line{font-size:10px;color:#62596a}
+body.case-studies-index .visual-track{height:9px!important;background:#e6e1e9!important;border:0;border-radius:0!important}
+body.case-studies-index .visual-track i{border-radius:0!important;background:#7963c7!important;box-shadow:none}
+body.case-studies-index .visual-line b{color:#302638}
+body.case-studies-index .visual-foot{color:#777287}
+body.case-studies-index .visual-foot strong{color:#68447f!important}
+body.case-studies-index .visual-bars i,
+body.case-studies-index .visual-bars i:nth-child(3n+1),
+body.case-studies-index .visual-bars i.accent{background:#7963c7}
+body.case-studies-index .visual-bars i.muted{background:#c8c1cd}
+body.case-studies-index .study .metric-row{border-color:#e7e4ed}
+body.case-studies-index .study .metric strong{color:#68447f}
+body.case-studies-index .study .metric span,
+body.case-studies-index .study .note{color:#62596a}
+body.case-studies-index .study .takeaway{color:#62596a}
+body.case-studies-index .study .takeaway b{color:#24172f}
+body.case-studies-index .actions a{color:#68447f;font-size:12px}
+body.case-studies-index .disclaimer{
+  border:1px solid #e7e4ed;border-radius:0;background:#f7f6fa;
+  color:#62596a;font-size:13px;line-height:1.75
+}
+body.case-studies-index .disclaimer strong{color:#24172f}
+body.case-studies-index footer{background:#24172f;color:#f5f1f7;border-top:2px solid #80618f}
+body.case-studies-index .foot small{font-size:12px;line-height:1.6}
+body.case-studies-index .foot-links a{font-size:12px;line-height:1.6}
+@media(max-width:900px){
+  body.case-studies-index .wrap{width:min(100% - 40px,700px)}
+  body.case-studies-index .navlinks{gap:13px}
+  body.case-studies-index .navlinks a:not(.nav-cta){font-size:12px}
+}
+@media(max-width:760px){
+  body.case-studies-index .wrap{width:calc(100% - 36px)}
+  body.case-studies-index .nav{min-height:67px}
+  body.case-studies-index .menu{display:block}
+  body.case-studies-index .navlinks{
+    display:none;position:absolute;top:67px;left:0;right:0;background:#fff;
+    padding:20px 22px 25px;border-bottom:1px solid #e7e4ed;
+    flex-direction:column;align-items:flex-start;gap:18px
+  }
+  body.case-studies-index .navlinks.open{display:flex}
+  body.case-studies-index .navlinks a:not(.nav-cta){font-size:13px}
+  body.case-studies-index .hero{padding:58px 0 40px}
+  body.case-studies-index .lead{font-size:15px;line-height:1.72}
+  body.case-studies-index .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.case-studies-index .stat{padding:18px 14px 18px 0}
+  body.case-studies-index .stat:nth-child(2){border-right:0}
+  body.case-studies-index .stat:nth-child(-n+2){border-bottom:1px solid #e7e4ed}
+  body.case-studies-index .grid{grid-template-columns:1fr}
+  body.case-studies-index .section-head{display:block}
+  body.case-studies-index .section-head p{margin-top:10px}
+  body.case-studies-index .study{padding:22px!important}
+  body.case-studies-index .foot{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:480px){
+  body.case-studies-index .wrap{width:calc(100% - 30px)}
+  body.case-studies-index .hero h1{font-size:43px}
+  body.case-studies-index .study-visual{min-height:140px;padding:13px 12px}
+}
+
 </style>
-<link rel="stylesheet" href="../assets/css/site-polish.css?v=20261208-editorial1"></head>
+<link rel="stylesheet" href="../assets/css/site-polish.css?v=20261209-readable1">
+<link rel="stylesheet" href="../site-unified-polish.css?v=20261209-audit6">
+</head>
 <body class="case-studies-index"><a class="skip-link" href="#top">Skip to content</a>
 <header><div class="wrap nav"><a class="brand" href="../" aria-label="Nur A Alam home">NUR A ALAM<span>.</span></a><button class="menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation">☰</button><nav class="navlinks" id="site-navigation" aria-label="Main navigation"><a href="../">Home</a><a href="../work-with-me/">Work With Me</a><a href="../case-studies/">Case Studies</a><a href="../blog/">Insights</a><a href="../free-ecom-tools/">Free Tools</a><a href="../contact/">Contact</a><a class="nav-cta" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a fit review <span aria-hidden="true">↗</span></a></nav></div></header>
 <main id="top">
@@ -114,6 +226,6 @@ footer{background:#10264b;color:#d8e2f2;padding:28px 0}.foot{display:flex;justif
 <div class="disclaimer"><strong>How to read this work.</strong> These are independent portfolio studies using historical public datasets or explicitly fictionalised scenarios. Results demonstrate analytical approach and should not be interpreted as paid client engagements, guaranteed outcomes or causal business impact.</div>
 </section>
 </main>
-<footer><div class="wrap site-footer"><div class="foot-brand-block"><div class="foot-brand">NUR A ALAM<span>.</span></div><small>Customer & commercial analytics<br>Independent practice</small><p class="foot-note">Clearer evidence. Better commercial decisions.</p></div><div><div class="foot-heading">Explore</div><nav aria-label="Explore"><a href="../">Home</a><a href="../work-with-me/">Work With Me</a><a href="../case-studies/">Case Studies</a></nav></div><div><div class="foot-heading">Resources</div><nav aria-label="Resources"><a href="../blog/">Insights & notes</a><a href="../free-ecom-tools/">Free ecommerce tools</a><a href="../privacy/">Privacy</a></nav></div><div><div class="foot-heading">Connect</div><nav aria-label="Connect"><a href="../contact/">Contact</a><a href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a fit review ↗</a><a href="https://www.linkedin.com/in/nur-a-alam-a5b293453/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/nur-alam-analytics" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav></div></div><div class="wrap foot-bottom"><span>© 2026 Nur A Alam · Commercial Analytics</span><span>Independent portfolio & practice</span></div></footer>
+<footer><div class="wrap site-footer"><div class="foot-brand-block"><div class="foot-brand">NUR A ALAM<span>.</span></div><small>Customer & commercial analytics<br>Independent practice</small><p class="foot-note">Customer and commercial analytics for Shopify and DTC businesses.</p></div><div><div class="foot-heading">Explore</div><nav aria-label="Explore"><a href="../">Home</a><a href="../work-with-me/">Work With Me</a><a href="../case-studies/">Case Studies</a></nav></div><div><div class="foot-heading">Resources</div><nav aria-label="Resources"><a href="../blog/">Insights & notes</a><a href="../free-ecom-tools/">Free ecommerce tools</a><a href="../privacy/">Privacy</a></nav></div><div><div class="foot-heading">Connect</div><nav aria-label="Connect"><a href="../contact/">Contact</a><a href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a fit review ↗</a><a href="https://www.linkedin.com/in/nur-a-alam-a5b293453/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/nur-alam-analytics" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav></div></div><div class="wrap foot-bottom"><span>© 2026 Nur A Alam · Commercial Analytics</span><span>Independent portfolio & practice</span></div></footer>
 <script>/* Shared navigation behaviour is handled by site-polish.js. */</script>
 <script src="../assets/js/site-polish.js?v=20261208-calm-motion4" defer></script></body></html>
