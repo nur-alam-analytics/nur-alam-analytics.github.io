@@ -384,3 +384,10 @@ body.home-page a:focus-visible,body.home-page button:focus-visible{outline:3px s
  body.home-page .navlinks a:not(.nav-cta){padding:12px 10px!important;border-bottom:1px solid #E4EAE6!important}
  body.home-page .navlinks .nav-cta{margin-top:10px!important;justify-content:center!important}
 }
+
+body.home-page .language-link{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ padding:7px 2px!important;color:#52676B!important;font:600 12px var(--sans)!important;
+ text-decoration:none!important;white-space:nowrap!important;
+}
+body.home-page .language-link:hover{color:var(--blue)!important;text-decoration:underline!important;text-underline-offset:4px!important}
