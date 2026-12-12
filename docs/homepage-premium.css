@@ -366,3 +366,21 @@ body.home-page a:focus-visible,body.home-page button:focus-visible{outline:3px s
  body.home-page .final-cta{padding:57px 0!important}
 }
 @media(prefers-reduced-motion:reduce){body.home-page *,body.home-page *:before,body.home-page *:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* Tablet navigation: prevent the full desktop menu from compressing
+   or wrapping awkwardly between tablet and desktop widths. */
+@media (min-width:701px) and (max-width:900px){
+ body.home-page .nav{position:relative}
+ body.home-page .menu{display:block!important;color:var(--ink)!important;font-size:25px!important}
+ body.home-page .navlinks{
+  display:none!important;position:absolute!important;top:100%!important;right:0!important;left:auto!important;
+  width:min(340px,calc(100vw - 44px))!important;padding:12px!important;
+  flex-direction:column!important;align-items:stretch!important;gap:0!important;
+  background:#F7F7F3!important;border:1px solid #DFE7E2!important;border-radius:8px!important;
+  box-shadow:0 16px 34px rgba(24,51,61,.13)!important;z-index:30!important;
+ }
+ body.home-page .navlinks.open{display:flex!important}
+ body.home-page .navlinks a:not(.nav-cta){padding:12px 10px!important;border-bottom:1px solid #E4EAE6!important}
+ body.home-page .navlinks .nav-cta{margin-top:10px!important;justify-content:center!important}
+}
