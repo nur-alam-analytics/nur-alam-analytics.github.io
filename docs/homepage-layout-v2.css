@@ -1,0 +1,131 @@
+/* HOMEPAGE STRUCTURAL REDESIGN */
+body.home-page{background:#F5F7F3!important;color:#18333D!important}
+body.home-page .wrap{width:min(1220px,calc(100% - 72px))!important}
+body.home-page .home-hero{
+ display:grid!important;grid-template-columns:minmax(0,1.08fr) minmax(350px,.92fr)!important;
+ align-items:center!important;column-gap:clamp(38px,6vw,82px)!important;row-gap:26px!important;
+ padding-top:66px!important;padding-bottom:48px!important
+}
+body.home-page .home-hero .hero-copy{max-width:650px!important}
+body.home-page .home-hero h1{font-size:clamp(48px,5.2vw,70px)!important;line-height:1.02!important;letter-spacing:-.065em!important;margin:22px 0!important}
+body.home-page .home-hero .hero-copy>p:not(.eyebrow){max-width:590px!important;font-size:15px!important;line-height:1.78!important}
+body.home-page .home-hero .portrait-panel{
+ position:relative!important;width:100%!important;max-width:none!important;height:clamp(420px,42vw,540px)!important;
+ min-height:0!important;margin:0!important;padding:18px 18px 0!important;overflow:hidden!important;
+ display:flex!important;align-items:flex-end!important;justify-content:center!important;
+ border:1px solid #DCE8E1!important;border-radius:18px!important;
+ background:linear-gradient(145deg,#EAF1EC 0%,#DFEBE5 58%,#D4E4DD 100%)!important
+}
+body.home-page .home-hero .portrait-panel:before{
+ content:"SHOPIFY & DTC / CUSTOMER AND COMMERCIAL ANALYTICS";
+ position:absolute;top:20px;left:22px;z-index:2;
+ font:500 9px "IBM Plex Mono",monospace;letter-spacing:.1em;color:#607873
+}
+body.home-page .home-hero .portrait-panel img{
+ width:100%!important;height:100%!important;max-height:none!important;min-height:0!important;
+ object-fit:contain!important;object-position:center bottom!important;
+ filter:drop-shadow(0 12px 18px rgba(24,51,61,.10))!important
+}
+body.home-page .home-hero .portrait-panel figcaption{
+ display:flex!important;position:absolute!important;z-index:3!important;right:18px!important;bottom:18px!important;left:auto!important;
+ flex-direction:column!important;gap:4px!important;min-width:190px!important;padding:13px 16px!important;
+ border:1px solid rgba(255,255,255,.8)!important;border-radius:8px!important;background:rgba(255,255,255,.92)!important;
+ box-shadow:0 8px 24px rgba(24,51,61,.10)!important;color:#18333D!important;
+ font:600 10px "Inter",sans-serif!important;letter-spacing:.04em!important;backdrop-filter:blur(8px)!important
+}
+body.home-page .home-hero .portrait-panel figcaption span+span{color:#71817F!important;font:500 8px "IBM Plex Mono",monospace!important;letter-spacing:.08em!important}
+body.home-page .home-hero>.portfolio-overview-card{
+ grid-column:1/-1!important;display:grid!important;grid-template-columns:225px minmax(0,1fr)!important;
+ align-items:stretch!important;margin:0!important;padding:0!important;border:1px solid #DCE5E0!important;
+ border-radius:12px!important;background:#fff!important;box-shadow:0 12px 28px rgba(24,51,61,.045)!important;overflow:hidden!important
+}
+body.home-page .portfolio-stripe-intro{
+ display:flex!important;flex-direction:column!important;justify-content:center!important;gap:12px!important;
+ padding:20px 24px!important;background:#F0F4F0!important;border-right:1px solid #DCE5E0!important
+}
+body.home-page .portfolio-selector-head{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:3px!important}
+body.home-page .portfolio-topic-list{grid-template-columns:repeat(4,minmax(0,1fr))!important;border:0!important}
+body.home-page .portfolio-topic{
+ min-height:100px!important;padding:18px 15px!important;display:flex!important;flex-direction:column!important;
+ align-items:flex-start!important;justify-content:center!important;gap:10px!important;
+ border:0!important;border-right:1px solid #E5EBE7!important;background:#fff!important;text-align:left!important
+}
+body.home-page .portfolio-topic:last-child{border-right:0!important}
+body.home-page .portfolio-topic i{margin:0 0 0 auto!important}
+body.home-page .portfolio-topic[aria-pressed="true"]{background:#F3F8F5!important;box-shadow:inset 0 -3px 0 #167C80!important}
+body.home-page .tool-band{padding:22px 0 24px!important;background:#EAF0EB!important}
+body.home-page .home-portfolio{padding-top:86px!important;padding-bottom:92px!important;background:#fff!important}
+body.home-page .home-portfolio .portfolio-heading{
+ grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr)!important;align-items:end!important;gap:60px!important;margin-bottom:38px!important
+}
+body.home-page .home-portfolio .portfolio-heading h2{font-size:clamp(38px,4.2vw,56px)!important;line-height:1.04!important}
+body.home-page .home-portfolio .portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px!important}
+body.home-page .home-portfolio .portfolio-card{
+ display:flex!important;flex-direction:column!important;min-width:0!important;min-height:100%!important;padding:25px!important;
+ border:1px solid #DDE6E0!important;border-radius:12px!important;background:#FBFCFA!important;
+ box-shadow:0 5px 18px rgba(24,51,61,.035)!important
+}
+body.home-page .home-portfolio .portfolio-card-top{padding-bottom:13px!important;border-bottom:1px solid #E6ECE8!important}
+body.home-page .home-portfolio .portfolio-visual,body.home-page .home-portfolio .portfolio-image{
+ margin:18px 0 20px!important;min-height:155px!important;background:#F0F4F0!important;
+ border:1px solid #E0E8E2!important;border-radius:8px!important
+}
+body.home-page .home-portfolio .portfolio-card h3{font-size:23px!important;line-height:1.2!important}
+body.home-page .home-portfolio .portfolio-result{display:grid!important;grid-template-columns:auto 1fr!important;align-items:center!important;gap:15px!important;margin:13px 0!important;padding:13px 0!important;border-block:1px solid #E4EBE6!important}
+body.home-page .home-portfolio .portfolio-result strong{font-size:32px!important;white-space:nowrap!important}
+body.home-page .home-portfolio .portfolio-caveat{margin-top:auto!important;padding-top:14px!important}
+body.home-page .diagnostic-story{padding:86px 0!important;background:#EDF2EE!important}
+body.home-page .diagnostic-console{border-radius:12px!important;box-shadow:0 18px 42px rgba(24,51,61,.07)!important}
+body.home-page #services,body.home-page #why-work-with-me,body.home-page #free-tools{
+ width:100%!important;max-width:none!important;padding:84px max(36px,calc((100% - 1220px)/2)) 90px!important
+}
+body.home-page #services{background:#F5F7F3!important}
+body.home-page #why-work-with-me{background:#EAF0EB!important}
+body.home-page #free-tools{background:#fff!important}
+body.home-page #services .section-head,body.home-page #why-work-with-me .section-head,body.home-page #free-tools .section-head{
+ grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)!important;gap:65px!important;margin-bottom:38px!important
+}
+body.home-page #services .offer-list{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:18px!important}
+body.home-page #services .offer{min-height:320px!important;padding:25px!important;border:1px solid #DCE5E0!important;border-radius:12px!important;background:#fff!important;box-shadow:0 8px 22px rgba(24,51,61,.035)!important}
+body.home-page #why-work-with-me .problem-grid,body.home-page #free-tools .problem-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:18px!important}
+body.home-page #why-work-with-me .problem,body.home-page #free-tools .problem{
+ min-height:190px!important;padding:24px!important;border:1px solid #DCE5E0!important;border-radius:10px!important;background:#fff!important
+}
+body.home-page .final-cta{padding:82px 0!important}
+@media(max-width:980px){
+ body.home-page .home-hero{grid-template-columns:minmax(0,1fr) minmax(290px,.85fr)!important;column-gap:30px!important}
+ body.home-page .home-hero .portrait-panel{height:440px!important}
+ body.home-page .home-hero>.portfolio-overview-card{grid-template-columns:190px minmax(0,1fr)!important}
+ body.home-page #services,body.home-page #why-work-with-me,body.home-page #free-tools{padding-left:36px!important;padding-right:36px!important}
+}
+@media(max-width:760px){
+ body.home-page .wrap{width:calc(100% - 36px)!important}
+ body.home-page .home-hero{grid-template-columns:1fr!important;padding-top:42px!important;row-gap:24px!important}
+ body.home-page .home-hero h1{font-size:clamp(42px,11vw,56px)!important}
+ body.home-page .home-hero .portrait-panel{height:420px!important;max-width:500px!important}
+ body.home-page .home-hero>.portfolio-overview-card{grid-template-columns:1fr!important}
+ body.home-page .portfolio-stripe-intro{border-right:0!important;border-bottom:1px solid #DCE5E0!important;padding:16px 18px!important}
+ body.home-page .portfolio-selector-head{flex-direction:row!important;align-items:center!important;justify-content:space-between!important}
+ body.home-page .portfolio-topic-list{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ body.home-page .portfolio-topic{min-height:74px!important;border-bottom:1px solid #E5EBE7!important}
+ body.home-page .portfolio-topic:nth-child(2){border-right:0!important}
+ body.home-page .portfolio-topic:nth-child(3),body.home-page .portfolio-topic:nth-child(4){border-bottom:0!important}
+ body.home-page .home-portfolio{padding-top:60px!important;padding-bottom:64px!important}
+ body.home-page .home-portfolio .portfolio-heading{grid-template-columns:1fr!important;gap:15px!important}
+ body.home-page .home-portfolio .portfolio-grid{grid-template-columns:1fr!important;gap:14px!important}
+ body.home-page .home-portfolio .portfolio-card{padding:19px!important}
+ body.home-page #services,body.home-page #why-work-with-me,body.home-page #free-tools{padding:62px 18px!important}
+ body.home-page #services .section-head,body.home-page #why-work-with-me .section-head,body.home-page #free-tools .section-head{grid-template-columns:1fr!important;gap:14px!important}
+ body.home-page #services .offer-list,body.home-page #why-work-with-me .problem-grid,body.home-page #free-tools .problem-grid{grid-template-columns:1fr!important;gap:12px!important}
+ body.home-page #services .offer,body.home-page #why-work-with-me .problem,body.home-page #free-tools .problem{min-height:0!important;padding:20px!important}
+ body.home-page .diagnostic-story{padding:62px 0!important}
+ body.home-page .diagnostic-steps{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ body.home-page .diagnostic-detail{grid-template-columns:1fr!important;gap:18px!important;padding:20px!important}
+ body.home-page .final-cta{padding:60px 0!important}
+ body.home-page .cta-inner{display:block!important}
+ body.home-page .cta-inner .button{margin-top:24px!important}
+}
+@media(max-width:420px){
+ body.home-page .home-hero .portrait-panel{height:360px!important;padding:12px 10px 0!important}
+ body.home-page .home-hero .portrait-panel figcaption{right:10px!important;bottom:10px!important;min-width:165px!important}
+}
