@@ -129,3 +129,55 @@ body.home-page .final-cta{padding:82px 0!important}
  body.home-page .home-hero .portrait-panel{height:360px!important;padding:12px 10px 0!important}
  body.home-page .home-hero .portrait-panel figcaption{right:10px!important;bottom:10px!important;min-width:165px!important}
 }
+
+
+/* CASE-STUDY GRID POLISH: consistent visual windows and aligned card rhythm */
+body.home-page .home-portfolio .portfolio-card{
+ transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease!important;
+}
+body.home-page .home-portfolio .portfolio-card:hover{
+ transform:translateY(-4px)!important;border-color:#B8D0C8!important;
+ box-shadow:0 16px 34px rgba(24,51,61,.085)!important;
+}
+body.home-page .home-portfolio .portfolio-image,
+body.home-page .home-portfolio .portfolio-visual{
+ height:166px!important;min-height:166px!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ padding:12px!important;box-sizing:border-box!important;
+}
+body.home-page .home-portfolio .portfolio-image img{
+ display:block!important;width:100%!important;height:100%!important;
+ max-height:140px!important;object-fit:contain!important;object-position:center!important;
+}
+body.home-page .home-portfolio .portfolio-visual{
+ flex-direction:column!important;align-items:stretch!important;
+}
+body.home-page .home-portfolio .portfolio-card h3{
+ min-height:2.45em!important;margin-bottom:10px!important;
+}
+body.home-page .home-portfolio .portfolio-card .portfolio-summary{
+ min-height:3.5em!important;margin-bottom:12px!important;
+}
+body.home-page .home-portfolio .portfolio-result{
+ min-height:78px!important;box-sizing:border-box!important;
+}
+body.home-page .home-portfolio .portfolio-support{
+ min-height:58px!important;align-items:center!important;
+}
+body.home-page .home-portfolio .portfolio-card>a{
+ margin-top:auto!important;padding-top:16px!important;
+}
+body.home-page a:focus-visible,
+body.home-page button:focus-visible{
+ outline:3px solid #167C80!important;outline-offset:4px!important;
+}
+@media(max-width:760px){
+ body.home-page .home-portfolio .portfolio-card h3,
+ body.home-page .home-portfolio .portfolio-card .portfolio-summary{min-height:0!important}
+ body.home-page .home-portfolio .portfolio-image,
+ body.home-page .home-portfolio .portfolio-visual{height:150px!important;min-height:150px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ body.home-page .home-portfolio .portfolio-card{transition:none!important}
+ body.home-page .home-portfolio .portfolio-card:hover{transform:none!important}
+}
