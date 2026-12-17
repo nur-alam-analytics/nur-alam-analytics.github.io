@@ -643,6 +643,162 @@ body.home-page .portfolio-heading .eyebrow{color:#0F62FE}
 <link rel="stylesheet" href="/site-unified-polish.css?v=20261209-audit6">
 <link rel="stylesheet" href="/homepage-premium.css?v=20261212-premium5">
 <link rel="stylesheet" href="/homepage-layout-v2.css?v=20261212-artdirection3">
+<style id="homepage-hero-finish">
+/* Final hero composition: clear offer, confident portrait, and one restrained proof panel. */
+body.home-page .home-hero{
+  grid-template-columns:minmax(0,1.08fr) minmax(360px,.92fr);
+  column-gap:clamp(42px,6vw,82px);
+  row-gap:34px;
+  padding-top:clamp(58px,6.2vw,78px);
+  padding-bottom:clamp(48px,5vw,64px);
+}
+body.home-page .home-hero .hero-copy{max-width:640px}
+body.home-page .home-hero .eyebrow{font-size:10px;letter-spacing:.105em;color:#0F62FE}
+body.home-page .home-hero h1{
+  max-width:640px;
+  margin:22px 0 21px;
+  font-size:clamp(48px,5.25vw,70px);
+  line-height:1.035;
+  letter-spacing:-.058em;
+}
+body.home-page .home-hero h1 em{color:#0F62FE;font-style:normal;font-weight:600}
+body.home-page .home-hero .hero-copy>p:not(.eyebrow){
+  max-width:570px;
+  color:#4c586b;
+  font-size:16px;
+  line-height:1.75;
+}
+body.home-page .home-hero .hero-actions{margin-top:27px;gap:19px}
+body.home-page .home-hero .hero-actions .button{
+  min-height:50px;padding:14px 20px;background:#0F62FE;
+  border-radius:3px;box-shadow:0 5px 14px rgba(15,98,254,.16);
+}
+body.home-page .home-hero .hero-actions .button:hover{background:#0043ce}
+body.home-page .home-hero .quiet-link{border-bottom-color:#aab4c3;color:#26364e}
+body.home-page .home-hero .hero-reassurance{flex-basis:100%;margin:0!important}
+body.home-page .home-hero .microproof{
+  margin-top:25px;padding-top:16px;gap:10px 19px;border-top-color:#e5e9f0;
+}
+body.home-page .home-hero .microproof span{
+  color:#5d6879;font-size:9px;letter-spacing:.035em;line-height:1.6;
+}
+body.home-page .home-hero .portrait-panel{
+  width:100%;max-width:510px;min-height:0;justify-self:end;
+  align-self:center;display:flex;align-items:flex-end;justify-content:center;
+  padding:0 10px 0;background:
+    radial-gradient(ellipse at 52% 42%,rgba(15,98,254,.075),transparent 66%);
+}
+body.home-page .home-hero .portrait-panel img{
+  width:100%;max-height:555px;height:auto;object-fit:contain;
+  object-position:center bottom;
+}
+body.home-page .home-hero>.portfolio-overview-card{
+  grid-column:1/-1;display:grid;
+  grid-template-columns:minmax(145px,.62fr) minmax(0,1.65fr) minmax(250px,1fr);
+  align-items:center;gap:clamp(20px,3vw,38px);
+  width:100%;max-width:none;margin:2px 0 0;padding:23px 29px;
+  background:#10264b;color:#fff;border:1px solid #1c3967;border-radius:5px;
+  box-shadow:0 12px 30px rgba(16,38,75,.09);
+}
+body.home-page .portfolio-stripe-intro{min-width:0}
+body.home-page .portfolio-overview-card .decision-proof-top{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  color:#d8e5fa;font:500 9px/1.5 var(--mono);letter-spacing:.12em;
+}
+body.home-page .portfolio-overview-card .proof-status{
+  color:#9dbcf0;font-size:8px;letter-spacing:.08em;
+}
+body.home-page .portfolio-overview-card .portfolio-selector-head{
+  display:flex;align-items:end;gap:12px;margin-top:12px;
+}
+body.home-page .portfolio-overview-card .decision-proof-number{
+  margin:0;color:#fff;font:600 38px/1 var(--sans);letter-spacing:-.06em;
+}
+body.home-page .portfolio-overview-card .decision-proof-number span{
+  color:#9db0cb;font:400 13px/1 var(--mono);letter-spacing:0;
+}
+body.home-page .portfolio-overview-card .portfolio-selector-hint{
+  padding-bottom:3px;color:#b9c9df;font:9px/1.4 var(--mono);letter-spacing:.08em;
+}
+body.home-page .portfolio-overview-card .portfolio-topic-list{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;
+  padding:0;border:0;
+}
+body.home-page .portfolio-overview-card .portfolio-topic{
+  display:flex;align-items:center;gap:10px;min-width:0;
+  padding:13px 4px;border:0;border-bottom:1px solid rgba(255,255,255,.14);
+  border-radius:0;background:transparent;color:#e5edf8;text-align:left;
+  cursor:pointer;transition:color .18s,border-color .18s,background .18s;
+}
+body.home-page .portfolio-overview-card .portfolio-topic b{
+  flex:0 0 auto;margin:0;color:#8fb8ff;font:10px var(--mono);
+}
+body.home-page .portfolio-overview-card .portfolio-topic span{
+  min-width:0;color:#e5edf8;font-size:12px;line-height:1.4;
+}
+body.home-page .portfolio-overview-card .portfolio-topic i{
+  margin-left:auto;color:#9dbcf0;font-style:normal;font-size:14px;
+}
+body.home-page .portfolio-overview-card .portfolio-topic:hover,
+body.home-page .portfolio-overview-card .portfolio-topic.is-active{
+  background:rgba(255,255,255,.055);border-bottom-color:#0F62FE;
+}
+body.home-page .portfolio-overview-card .portfolio-topic.is-active span{color:#fff}
+body.home-page .portfolio-overview-card .portfolio-selection{
+  min-width:0;padding-left:23px;border-left:1px solid rgba(255,255,255,.17);
+}
+body.home-page .portfolio-overview-card .portfolio-selection-copy{
+  display:grid;grid-template-columns:1fr auto;gap:7px 12px;align-items:end;
+}
+body.home-page .portfolio-overview-card #portfolio-study-name{
+  grid-column:1/-1;color:#b9c9df;font:9px/1.5 var(--mono);letter-spacing:.09em;
+}
+body.home-page .portfolio-overview-card #portfolio-study-result{
+  color:#fff;font:600 35px/1 var(--sans);letter-spacing:-.05em;
+}
+body.home-page .portfolio-overview-card #portfolio-study-detail{
+  color:#d0dced;font-size:10px;line-height:1.55;
+}
+body.home-page .portfolio-overview-card #portfolio-study-link{
+  display:inline-flex;margin-top:13px;color:#a9caff;font-size:10px;font-weight:700;
+}
+body.home-page .portfolio-overview-card #portfolio-study-link:hover{color:#fff}
+@media(max-width:900px){
+  body.home-page .home-hero{grid-template-columns:minmax(0,1fr) minmax(280px,.8fr);column-gap:30px}
+  body.home-page .home-hero .portrait-panel{max-width:420px}
+  body.home-page .home-hero>.portfolio-overview-card{
+    grid-template-columns:140px minmax(0,1fr);gap:18px 24px;
+  }
+  body.home-page .portfolio-overview-card .portfolio-selection{
+    grid-column:1/-1;padding:16px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.17);
+  }
+}
+@media(max-width:700px){
+  body.home-page .home-hero{grid-template-columns:1fr;padding-top:43px;padding-bottom:30px;row-gap:22px}
+  body.home-page .home-hero .hero-copy{max-width:100%}
+  body.home-page .home-hero h1{font-size:clamp(42px,10.5vw,54px);margin:16px 0}
+  body.home-page .home-hero .hero-copy>p:not(.eyebrow){font-size:14px;line-height:1.72}
+  body.home-page .home-hero .hero-actions{margin-top:21px;gap:15px}
+  body.home-page .home-hero .portrait-panel{width:min(100%,420px);max-width:420px;margin:0 auto;padding:0}
+  body.home-page .home-hero .portrait-panel img{max-height:390px}
+  body.home-page .home-hero .microproof{margin-top:19px}
+  body.home-page .home-hero>.portfolio-overview-card{
+    grid-template-columns:1fr;padding:20px;gap:15px;
+  }
+  body.home-page .portfolio-overview-card .portfolio-selector-head{margin-top:8px}
+  body.home-page .portfolio-overview-card .decision-proof-number{font-size:32px}
+  body.home-page .portfolio-overview-card .portfolio-selection{grid-column:auto;padding-top:14px}
+  body.home-page .portfolio-overview-card .portfolio-topic-list{gap:0 12px}
+  body.home-page .portfolio-overview-card .portfolio-topic{padding:12px 2px}
+}
+@media(max-width:420px){
+  body.home-page .home-hero .hero-actions .button{width:100%}
+  body.home-page .home-hero .quiet-link{margin-top:3px}
+  body.home-page .portfolio-overview-card .portfolio-topic-list{grid-template-columns:1fr}
+  body.home-page .portfolio-overview-card .portfolio-selection-copy{grid-template-columns:1fr}
+  body.home-page .portfolio-overview-card #portfolio-study-detail{max-width:280px}
+}
+</style>
 </head>
 <body class="home-page"><a class="skip-link" href="#top">Skip to content</a>
 <div class="topline"></div>
@@ -651,9 +807,9 @@ body.home-page .portfolio-heading .eyebrow{color:#0F62FE}
 <main id="top">
 <section class="wrap hero home-hero">
 <div class="hero-copy">
-<p class="eyebrow">SHOPIFY &amp; DTC CUSTOMER AND COMMERCIAL ANALYTICS</p>
+<p class="eyebrow">SHOPIFY &amp; DTC ANALYTICS · CUSTOMER · MARKETING · INVENTORY</p>
 <h1>Know what drives growth. <em>Know what it costs.</em></h1>
-<p>I help Shopify and DTC teams connect customer, order, marketing and inventory data to answer four costly questions: who comes back, which customers contribute, what marketing pays back and what to reorder. I use commercial analysis, Python and SQL to turn the evidence into decisions your team can act on.</p>
+<p>I help Shopify and DTC teams understand which customers drive value, where marketing earns its spend and what inventory needs attention. I connect customer, order and product data with commercial analysis, Python and SQL—so your next decision is based on evidence, not guesswork.</p>
 <div class="hero-actions">
 <a class="button" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a 30-minute consultation <span>↗</span></a>
 <a class="quiet-link" href="#evidence">Explore case studies ↓</a>
