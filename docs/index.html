@@ -19,9 +19,9 @@
 <meta name="description" content="Independent e-commerce analytics for Shopify and DTC brands. Improve decisions about customer retention, lifetime value, marketing profitability and demand planning with Python and SQL.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#ffffff;--white:#f5f7fa;--ink:#101d36;--muted:#586579;--line:#dce2ea;--green:#dceaff;--deep:#10264b;--blue:#1769e0;--mono:"DM Mono",monospace;--sans:"DM Sans",sans-serif;--serif:"DM Sans",sans-serif}
+:root{--paper:#ffffff;--white:#f5f7fa;--ink:#101d36;--muted:#586579;--line:#dce2ea;--green:#dceaff;--deep:#10264b;--blue:#0F62FE;--mono:"DM Mono",monospace;--sans:"DM Sans",sans-serif;--serif:"DM Sans",sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:#fff;color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit}button,a{-webkit-tap-highlight-color:transparent}.wrap{width:min(1180px,calc(100% - 64px));margin:auto}.topline{height:4px;background:var(--blue)}header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(24,34,31,.1)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:700;font-size:17px;letter-spacing:-.06em;text-decoration:none;white-space:nowrap}.brand span{color:var(--blue)}.navlinks{display:flex;align-items:center;gap:29px}.navlinks a{font-size:12px;font-weight:600;text-decoration:none;color:#4d5a68}.navlinks a:hover{color:var(--blue)}.navlinks a{white-space:nowrap}.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:13px;padding:14px 18px;background:var(--ink);color:white;text-decoration:none;font-size:12px;font-weight:700;transition:transform .2s,background .2s}.nav-cta:hover,.button:hover{background:var(--blue);transform:translateY(-2px)}.nav-cta span,.button span{font-size:17px}.menu{display:none;border:0;background:none;font-size:25px;color:var(--ink)}
 .hero{padding:94px 0 76px;display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}.eyebrow{font:500 10px/1.6 var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--blue)}.hero h1{font:700 clamp(46px,5.8vw,76px)/1.02 var(--serif);letter-spacing:-.055em;margin:25px 0 24px;max-width:690px}.hero h1 em{color:var(--blue);font-weight:400}.hero-copy>p:not(.eyebrow){max-width:620px;color:#59665f;font-size:16px;line-height:1.85}.hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:32px}.quiet-link{font-size:12px;font-weight:700;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:4px}.microproof{display:flex;gap:20px;flex-wrap:wrap;margin-top:36px;padding-top:19px;border-top:1px solid var(--line)}.microproof span{font:10px var(--mono);color:#66736c;text-transform:uppercase;letter-spacing:.04em}.portrait-panel{margin:0;position:relative;display:flex;align-items:flex-end;justify-content:center;min-height:520px;background:transparent;overflow:visible;border:0}.portrait-panel img{display:block;width:100%;height:auto;min-height:0;max-height:650px;object-fit:contain;object-position:center bottom}.portrait-panel figcaption{display:none}.visual:before,.visual:after{display:none}.visual-head{display:flex;justify-content:space-between;gap:12px;position:relative;z-index:1}.visual-label{font:10px var(--mono);letter-spacing:.12em;color:#52627a}.live-dot{width:7px;height:7px;border-radius:50%;background:var(--blue);display:inline-block;margin-right:7px}.visual h2{font:700 34px/1.12 var(--sans);letter-spacing:-.04em;max-width:340px;margin:38px 0 8px;position:relative;z-index:1}.visual-sub{font-size:12px;line-height:1.7;color:#586579;max-width:330px}.chart{position:relative;z-index:1;margin-top:25px;padding:15px 0 0;border-top:1px solid var(--line)}.chart svg{width:100%;height:auto;display:block}.chart-legend{display:flex;gap:18px;margin-top:10px;font:9px var(--mono);color:#52627a}.legend-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px}.visual-bottom{display:flex;justify-content:space-between;gap:12px;margin-top:24px;padding-top:17px;border-top:1px solid var(--line);font-size:10px;color:#52627a}.visual-bottom strong{display:block;font-size:22px;color:var(--blue);font-weight:700;margin-bottom:3px}
 .ticker{background:#edf4ff;padding:17px 0;overflow:hidden}.ticker-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.ticker span{font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#33435b}.ticker b{font-size:16px;font-weight:500}
@@ -364,7 +364,7 @@ body.home-page .tool-band{
   border-top:1px solid #eeebff;border-bottom:1px solid #e9e6fb;
   padding-top:31px;padding-bottom:34px;
 }
-body.home-page .tool-band .eyebrow{color:#6654c8;letter-spacing:.14em}
+body.home-page .tool-band .eyebrow{color:#0F62FE;letter-spacing:.14em}
 body.home-page .tool-item{
   background:rgba(255,255,255,.88);border-color:#e7e2fa;border-radius:10px;
   box-shadow:0 3px 12px rgba(50,37,105,.035);
@@ -377,14 +377,14 @@ body.home-page .home-portfolio .portfolio-card{
 }
 body.home-page .home-portfolio .portfolio-card:before{
   content:"";position:absolute;left:0;right:0;top:0;height:3px;
-  background:linear-gradient(90deg,#7658d6,#9b83ef 58%,#c6b8fb);
+  background:linear-gradient(90deg,#0F62FE,#0F62FE 58%,#0F62FE);
   border-radius:13px 13px 0 0;
 }
-body.home-page .home-portfolio .portfolio-card-top{color:#6954c9}
-body.home-page .home-portfolio .portfolio-result strong{color:#6954c9}
-body.home-page .home-portfolio .portfolio-bars i b{background:#8066dc}
+body.home-page .home-portfolio .portfolio-card-top{color:#0F62FE}
+body.home-page .home-portfolio .portfolio-result strong{color:#0F62FE}
+body.home-page .home-portfolio .portfolio-bars i b{background:#0F62FE}
 body.home-page .home-portfolio .portfolio-card>a,
-body.home-page .home-portfolio .portfolio-footer a{color:#6652c4}
+body.home-page .home-portfolio .portfolio-footer a{color:#0F62FE}
 body.home-page .home-portfolio .portfolio-image,
 body.home-page .home-portfolio .portfolio-visual{
   background:linear-gradient(145deg,#faf9ff,#f4f5fc);
@@ -393,30 +393,30 @@ body.home-page .home-portfolio .portfolio-visual{
 body.home-page .diagnostic-story{
   background:#f8f7fc;border-top:1px solid #eeebf7;border-bottom:1px solid #eeebf7;
 }
-body.home-page .diagnostic-heading h2 em{color:#7058ce}
+body.home-page .diagnostic-heading h2 em{color:#0F62FE}
 body.home-page .diagnostic-console{
   background:#fff;border:1px solid #e7e2f3;border-radius:13px;
   box-shadow:0 8px 28px rgba(38,28,85,.045);overflow:hidden;
 }
 body.home-page .diagnostic-console-top{
-  background:#f4f1fc;color:#6755b9;border-bottom:1px solid #e9e4f6;
+  background:#f4f1fc;color:#0F62FE;border-bottom:1px solid #e9e4f6;
 }
-body.home-page .diagnostic-console-top i{background:#8068d8;box-shadow:none}
+body.home-page .diagnostic-console-top i{background:#0F62FE;box-shadow:none}
 body.home-page .diagnostic-step{
   background:#fff;color:#313047;border-color:#eeeaf6;
 }
-body.home-page .diagnostic-step>span{color:#8068d8}
+body.home-page .diagnostic-step>span{color:#0F62FE}
 body.home-page .diagnostic-step[aria-pressed="true"]{
-  background:#f4f1fc;border-color:#cfc3f2;box-shadow:inset 3px 0 0 #8068d8;
+  background:#f4f1fc;border-color:#cfc3f2;box-shadow:inset 3px 0 0 #0F62FE;
 }
 body.home-page .diagnostic-step small{color:#77748a}
 body.home-page .diagnostic-detail{background:#fff}
 body.home-page .diagnostic-detail .eyebrow,
 body.home-page .diagnostic-evidence-label,
 body.home-page .diagnostic-question>span,
-body.home-page .diagnostic-output>span{color:#7058c7}
+body.home-page .diagnostic-output>span{color:#0F62FE}
 body.home-page .diagnostic-output{
-  background:#f6f3fd;border-left-color:#8068d8;
+  background:#f6f3fd;border-left-color:#0F62FE;
 }
 body.home-page .diagnostic-console-foot{
   background:#faf9fd;border-top:1px solid #eeeaf6;color:#77748a;
@@ -425,14 +425,14 @@ body.home-page .diagnostic-console-foot strong{color:#4b4566}
 body.home-page .diagnostic-disclaimer{color:#77748a}
 body.home-page #services .offer-list{border-top-color:#e8e4f2}
 body.home-page #services .offer{border-bottom-color:#e8e4f2}
-body.home-page #services .offer .num{color:#7058c7}
+body.home-page #services .offer .num{color:#0F62FE}
 body.home-page #services .offer-tag{
   color:#6d5ac0;background:#f4f1fc;border:1px solid #e8e1f7;
   border-radius:999px;padding:7px 10px;
 }
 body.home-page #services .quiet-link,
 body.home-page #why-work-with-me .quiet-link,
-body.home-page #free-tools .quiet-link{color:#6652c4}
+body.home-page #free-tools .quiet-link{color:#0F62FE}
 body.home-page #why-work-with-me .problem-grid,
 body.home-page #free-tools .problem-grid{
   border:0;gap:14px;
@@ -447,7 +447,7 @@ body.home-page #free-tools .problem+.problem{border-left:1px solid #ece8f5}
 body.home-page #why-work-with-me .problem h3,
 body.home-page #free-tools .problem h3{margin-top:14px}
 body.home-page #why-work-with-me .problem .num,
-body.home-page #free-tools .problem .num{color:#7058c7}
+body.home-page #free-tools .problem .num{color:#0F62FE}
 body.home-page .home-portfolio .portfolio-card,
 body.home-page .tool-item,
 body.home-page #why-work-with-me .problem,
@@ -531,11 +531,11 @@ body.home-page .home-portfolio .portfolio-visual{
   background:#f7f6fa;
   box-shadow:none;
 }
-body.home-page .home-portfolio .portfolio-result strong{color:#6852bd}
-body.home-page .home-portfolio .portfolio-bars i b{background:#7963c7}
+body.home-page .home-portfolio .portfolio-result strong{color:#0F62FE}
+body.home-page .home-portfolio .portfolio-bars i b{background:#0F62FE}
 body.home-page .home-portfolio .portfolio-caveat{color:#777287}
 body.home-page .home-portfolio .portfolio-card>a,
-body.home-page .home-portfolio .portfolio-footer a{color:#624eb2}
+body.home-page .home-portfolio .portfolio-footer a{color:#0F62FE}
 body.home-page .home-portfolio .portfolio-footer{
   border-top:1px solid #e7e4ed;
   padding-top:18px;
@@ -576,9 +576,9 @@ body.home-page .diagnostic-step{
 body.home-page .diagnostic-step[aria-pressed="true"]{
   background:transparent;
   border-color:transparent;
-  box-shadow:inset 0 -2px 0 #7963c7;
+  box-shadow:inset 0 -2px 0 #0F62FE;
 }
-body.home-page .diagnostic-step>span{color:#7963c7}
+body.home-page .diagnostic-step>span{color:#0F62FE}
 body.home-page .diagnostic-detail{
   background:transparent;
   border:0;
@@ -588,7 +588,7 @@ body.home-page .diagnostic-detail{
 }
 body.home-page .diagnostic-output{
   background:#f7f6fa;
-  border-left:2px solid #7963c7;
+  border-left:2px solid #0F62FE;
 }
 body.home-page .diagnostic-console-foot{
   background:transparent;
@@ -628,7 +628,7 @@ body.home-page #free-tools .problem h3{margin-top:13px}
 body.home-page #why-work-with-me .problem p,
 body.home-page #free-tools .problem p{max-width:340px}
 body.home-page .section-head .eyebrow,
-body.home-page .portfolio-heading .eyebrow{color:#7963c7}
+body.home-page .portfolio-heading .eyebrow{color:#0F62FE}
 @media(max-width:760px){
   body.home-page .tool-logos{gap:12px 18px}
   body.home-page .home-portfolio .portfolio-card{padding:20px 0 23px}
@@ -663,7 +663,7 @@ body.home-page .portfolio-heading .eyebrow{color:#7963c7}
 </div>
 <figure class="portrait-panel">
 <img src="https://raw.githubusercontent.com/nur-alam-analytics/nur-alam-analytics.github.io/main/assets/nur-alam-professional-portrait-3507x4035-Photoroom.png" alt="Nur A Alam, ecommerce customer and commercial analytics consultant" fetchpriority="high" decoding="async" width="3507" height="4035">
-<figcaption><span>NUR A ALAM</span><span>CUSTOMER & COMMERCIAL ANALYTICS</span></figcaption>
+
 </figure>
 <div class="decision-proof-card portfolio-overview-card" id="portfolio-selector" aria-label="Interactive selected portfolio studies">
 <div class="portfolio-stripe-intro">
