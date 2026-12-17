@@ -173,6 +173,90 @@ footer{padding:28px 0;background:#111a17;color:#dce4dd}.foot{display:flex;justif
 @media(max-width:620px){.always-on-monitor{padding:68px 0}.monitor-heading h2{font-size:42px}.monitor-console-head,.monitor-console-foot{padding:14px 16px;align-items:flex-start;flex-direction:column}.monitor-console-foot strong{text-align:left}.monitor-stage{padding:21px 17px}.monitor-alerts{grid-template-columns:1fr}.monitor-alert{padding-right:34px}.monitor-alert>i{display:block}.monitor-signal-list{grid-template-columns:1fr 1fr}.monitor-time{font-size:8px}}
 @media(prefers-reduced-motion:reduce){.monitor-live-dot,.scanner-sweep{animation:none!important}.scanner-sweep{opacity:.35}}
 
+
+/* DataSense8-inspired homepage typography and visual system */
+:root{
+ --paper:#fff;--white:#f7f8fa;--ink:#171b22;--muted:#626b75;
+ --line:#e5e7eb;--blue:#2457a6;--deep:#171b22;
+ --sans:Inter,Arial,sans-serif;--serif:Inter,Arial,sans-serif;
+}
+html{scroll-padding-top:82px}
+body{font-family:Inter,Arial,sans-serif;color:#171b22;background:#fff;font-size:16px;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1160px,calc(100% - 64px))}
+header{background:rgba(255,255,255,.97);border-bottom:1px solid #e8eaed;backdrop-filter:blur(12px)}
+.nav{height:76px}
+.brand{font-size:16px;font-weight:700;letter-spacing:-.035em;color:#171b22}
+.navlinks{gap:27px}
+.navlinks a{font:500 13px/1.4 Inter,Arial,sans-serif;color:#4c535c}
+.nav-cta,.button{background:#171b22;color:#fff;border-radius:2px;padding:14px 19px;font:600 13px/1.2 Inter,Arial,sans-serif;letter-spacing:0;transition:background .2s,transform .2s}
+.nav-cta:hover,.button:hover{background:#2457a6}
+.eyebrow,.num,.offer-tag,.case-kicker,.service-no,.service-note,.proof-card-head,.viz-meta,.viz-foot,.portfolio-card-top,.portfolio-label{
+ font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.09em;color:#68717d
+}
+.hero{padding:82px 0 68px;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.hero h1{font:700 clamp(43px,4.8vw,60px)/1.08 Inter,Arial,sans-serif;letter-spacing:-.045em;color:#171b22;margin:20px 0 20px;max-width:620px}
+.hero h1 em{font-style:normal;color:#2457a6;font-weight:700}
+.hero-copy>p:not(.eyebrow){font:400 16px/1.75 Inter,Arial,sans-serif;color:#626b75;max-width:590px}
+.hero-actions{gap:22px;margin-top:28px}
+.quiet-link{font:600 13px/1.4 Inter,Arial,sans-serif;color:#171b22;border-color:#aeb4bc}
+.microproof{margin-top:30px;padding-top:17px;gap:17px}
+.microproof span{font:500 9px/1.5 "IBM Plex Mono",monospace;color:#68717d;letter-spacing:.06em}
+.portrait-panel{min-height:440px;max-height:500px;overflow:hidden;align-items:flex-end}
+.portrait-panel img{max-height:500px;width:100%;object-fit:contain;object-position:center bottom}
+.section{padding:78px 0}
+.section-head{grid-template-columns:.7fr 1.3fr;gap:54px;margin-bottom:38px}
+.section-head h2{font:700 clamp(32px,3.5vw,44px)/1.14 Inter,Arial,sans-serif;letter-spacing:-.04em;color:#171b22}
+.section-head p{font:400 15px/1.75 Inter,Arial,sans-serif;color:#626b75}
+.problem-grid{border-color:#e5e7eb}
+.problem{padding:25px 25px 27px 0}
+.problem+.problem{border-color:#e5e7eb}
+.problem h3{font:650 20px/1.3 Inter,Arial,sans-serif;letter-spacing:-.02em;color:#171b22}
+.problem p,.offer p,.service p,.step p,.about-copy p{font:400 14px/1.75 Inter,Arial,sans-serif;color:#626b75}
+.dark-section{background:#171b22;color:#fff}
+.dark-section .section-head h2,.dark-section .service h3{color:#fff}
+.service{border-color:#3a414b}
+.service h3{font:650 22px/1.25 Inter,Arial,sans-serif;letter-spacing:-.025em}
+.service p{color:#c2c7ce}
+.proof-copy h2,.about-copy h2,.cta-inner h2{font:700 clamp(34px,4vw,49px)/1.1 Inter,Arial,sans-serif;letter-spacing:-.04em;color:#171b22}
+.proof-copy>p{font:400 14px/1.8 Inter,Arial,sans-serif;color:#626b75}
+.proof-card{background:#f7f8fa;border-color:#e5e7eb}
+.proof-card h3{font:650 24px/1.25 Inter,Arial,sans-serif;color:#171b22}
+.result-row strong,.stat strong{font-family:Inter,Arial,sans-serif;font-weight:700}
+.process{background:#f7f8fa}
+.step h3{font:650 20px/1.3 Inter,Arial,sans-serif;color:#171b22}
+.about-aside strong{font:700 27px/1.2 Inter,Arial,sans-serif}
+.about-copy h2{font-size:clamp(32px,3.8vw,45px)}
+.about-copy p{font-size:14px}
+.credentials span{font:500 10px/1.4 "IBM Plex Mono",monospace;color:#535d68;border-color:#e0e4e8}
+.final-cta{background:#f3f5f7}
+.cta-inner h2{font-size:clamp(35px,4.5vw,54px)}
+.cta-inner p{font:400 14px/1.75 Inter,Arial,sans-serif;color:#626b75}
+footer{background:#171b22;color:#f3f4f6}
+.foot-links a,.site-footer a{font:400 12px/1.6 Inter,Arial,sans-serif}
+@media(max-width:900px){
+ .wrap{width:min(100% - 40px,700px)}
+ .hero{grid-template-columns:1fr;gap:30px;padding-top:60px}
+ .hero h1{font-size:clamp(42px,7vw,58px)}
+ .portrait-panel{min-height:380px;max-height:430px}
+ .portrait-panel img{max-height:430px}
+ .section-head{grid-template-columns:1fr;gap:14px}
+}
+@media(max-width:650px){
+ .wrap{width:calc(100% - 36px)}
+ .nav{height:67px}
+ .navlinks{gap:17px}
+ .navlinks a{font-size:13px}
+ .hero{padding:48px 0 48px;gap:22px}
+ .hero h1{font-size:clamp(39px,11vw,50px);line-height:1.08}
+ .hero-copy>p:not(.eyebrow){font-size:14px;line-height:1.75}
+ .portrait-panel{min-height:320px;max-height:360px}
+ .portrait-panel img{max-height:360px}
+ .section{padding:62px 0}
+ .section-head h2{font-size:36px}
+ .problem h3{font-size:19px}
+ .cta-inner h2{font-size:39px}
+}
+
 </style>
 <link rel="stylesheet" href="assets/css/site-polish.css?v=20261209-readable1"><style>
 /* Homepage portfolio: compact proof, clear hierarchy, full-study depth one click away */
