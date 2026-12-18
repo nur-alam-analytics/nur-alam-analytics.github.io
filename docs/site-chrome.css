@@ -1105,3 +1105,32 @@ body.site-footer-in-view #growth-chat-launcher{
 /* Close the homepage content cleanly against its shared conversion section. */
 body.home-page main{margin-bottom:0!important;padding-bottom:0!important}
 body.home-page main>.faq-section:last-child{margin-bottom:0!important}
+
+
+/* Nuralam Analytics shared footer — white, editorial, high-contrast theme. */
+.carbon-site-footer{
+ background:#fff!important;
+ color:#161616!important;
+ border-top:1px solid #e0e0e0!important;
+ box-shadow:none!important;
+}
+.carbon-footer-wordmark{color:#161616!important}
+.carbon-footer-wordmark span{color:#0f62fe!important}
+.carbon-footer-brand p{color:#525252!important}
+.carbon-footer-column h2{color:#161616!important}
+.carbon-footer-column a{color:#525252!important}
+.carbon-footer-column a:hover{color:#0f62fe!important}
+.carbon-footer-bottom{
+ border-top:1px solid #e0e0e0!important;
+ color:#525252!important;
+}
+.carbon-footer-bottom a{color:#525252!important}
+.carbon-footer-bottom a:hover{color:#0f62fe!important}
+.carbon-site-footer :where(a):focus-visible{
+ outline:2px solid #0f62fe!important;
+ outline-offset:4px!important;
+}
+.carbon-footer-disclosure{color:#525252!important}
+@media(prefers-reduced-motion:reduce){
+ .carbon-site-footer *{transition:none!important}
+}
