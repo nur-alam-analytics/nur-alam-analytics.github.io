@@ -58,7 +58,7 @@
  document.querySelectorAll('body > footer').forEach(node=>node.remove());
  const hasMainBookingAction=!!document.querySelector('main a[href^="https://calendar.app.google/"]');
  const hasExistingClosingCta=!!document.querySelector('main .closing, main .cta');
- const showGlobalCta=!!cta&&!hasExistingClosingCta&&pagePath!=='/contact/'&&!pagePath.startsWith('/privacy/')&&!pagePath.startsWith('/404')&&!pagePath.startsWith('/home/');
+ const showGlobalCta=!!header&&!!cta&&!hasExistingClosingCta&&pagePath!=='/contact/'&&!pagePath.startsWith('/privacy/')&&!pagePath.startsWith('/404')&&!pagePath.startsWith('/home/');
  if(showGlobalCta){
   const main=document.querySelector('main');
   if(main)main.insertAdjacentElement('afterend',cta);
